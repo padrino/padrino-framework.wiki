@@ -26,17 +26,13 @@ class SimpleApp < Padrino::Application
 end
 </code></pre>
 
-This will instruct Padrino to autoload these files (and reload them when changes are detected). By default, the load path 
-contains certain paths known to contain important files such as controllers, mailers, models, urls, and helpers. 
+This will instruct Padrino to autoload these files (and reload them when changes are detected). By default, the load path contains certain paths known to contain important files such as controllers, mailers, models, urls, and helpers. 
 
-Initializers are automatically required and 'registered' during the application startup process. Note that
-the name of the module must be the name of the file appended with 'Initializer' (i.e sample.rb => SampleInitializer)
+Initializers are automatically required and 'registered' during the application startup process. Note that the name of the module must be the name of the file appended with 'Initializer' (i.e sample.rb => SampleInitializer)
 
 h1. Application Logging
 
-Padrino also supports robust logging capabilities. By default, logging information will
-go to the STDOUT in development (for use in a console) and in an environment-specific log file <tt>log/development.log</tt>
-in test and production environments.
+Padrino also supports robust logging capabilities. By default, logging information will go to the STDOUT in development (for use in a console) and in an environment-specific log file <tt>log/development.log</tt> in test and production environments.
 
 You can modify the logging behavior or disable logging altogether:
 
@@ -47,8 +43,7 @@ class SimpleApp < Padrino::Application
 end
 </code></pre>
 
-To use the logger within a Padrino application, simply refer to the <tt>logger</tt> method accessible
-within your app and any controller or views:
+To use the logger within a Padrino application, simply refer to the <tt>logger</tt> method accessible within your app and any controller or views:
 
 <pre><code># controllers/example.rb
 SimpleApp.controllers do
@@ -61,12 +56,9 @@ For more information about the logger, check out the {Logger RDOC}[http://www.ru
 
 h1. Development Reloader
 
-Padrino applications also have the enabled ability to automatically reload all changing application files without
-the need to restart the server. Through the use of a customized Rack middleware, all files on the 'load path'
-are monitored and reloaded whenever changes are applied. 
+Padrino applications also have the enabled ability to automatically reload all changing application files without the need to restart the server. Through the use of a customized Rack middleware, all files on the 'load path' are monitored and reloaded whenever changes are applied. 
 
-This makes rapid development much easier and provides a better alternative to 'shotgun' or 'rerun' 
-which require the application server to be restarted which makes requests take much longer to complete.
+This makes rapid development much easier and provides a better alternative to 'shotgun' or 'rerun'  which require the application server to be restarted which makes requests take much longer to complete.
 
 An application can explicitly enable / disable reloading through the use of options:
 
@@ -106,8 +98,7 @@ Browse http://localhost:3000 edit your file and refresh your page for see change
 
 h1. Terminal Commands
 
-Padrino also comes equipped with multiple useful terminal commands which can be activated to perform
-common tasks such as starting / stopping the application, executing the unit tests or activating an irb session.
+Padrino also comes equipped with multiple useful terminal commands which can be activated to perform common tasks such as starting / stopping the application, executing the unit tests or activating an irb session.
 
 The following commands are available:
 
@@ -151,8 +142,7 @@ project/shared/models
 project/each_app/models
 </code></pre>
 
-This mean that you are free to store for example @models@ where you prefer, if you have two or more apps with same
-models you can use @project/shared/models@ or @root/models@.
+This mean that you are free to store for example @models@ where you prefer, if you have two or more apps with same models you can use @project/shared/models@ or @root/models@.
 
 If you have only one app you still use @project/app/models@(this is the default padrino-gen choice)
 
