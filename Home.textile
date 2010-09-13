@@ -11,3 +11,5 @@ p. This gem represents an attempt to make it as fun and easy as possible to code
 h2. Stauts
 
 p. At the moment Padrino it's not full ready for production, but we plain that for version *1.0.0*  so please help us in testing and patching!
+
+h2. Links
