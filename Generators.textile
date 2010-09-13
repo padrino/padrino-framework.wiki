@@ -55,7 +55,15 @@ p. creates yourapp using prototype js framework
 
 pre. padrino-gen app yourapp -s prototype
 
-h1. ADDITIONALS:
+h2. Admin
+
+pre. padrino-gen admin
+# Generate inside your project an admin application
+
+pre. padrino-gen admin_uploader
+# Generate an uploader manager for your admin application
+
+h1. Additionals:
 
 h2. Bundle your gems
 
@@ -80,3 +88,5 @@ p. This will create a new padrino app in /usr/local/padrino/yourapp
 h2. Use Padrino from some git cloned repo
 
 pre. padrino-gen app yourapp  [--dev] # Use padrino from a git checkout
+
+p. Visit [[The Bleeding Edge]] for more info how to setup a *dev* environment.
