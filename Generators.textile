@@ -26,23 +26,24 @@ your_project$ padrino-gen mailer registration --app bar  # This will be created 
 
 h2. Mocking
 
-pre. padrino-gen project your_project  -m, [--mock=MOCK] # Default: mocha
+pre. padrino-gen project your_project  -m, [--mock=MOCK] # Default: none
 # The mocking library component (mocha, rr, none)                                        
 
 h3. example:
 
-p. creates your_project using rr instead of mocha(default)
-
 pre. padrino-gen project your_project -m rr 
+# creates your_project using rr 
+padrino-gen project your_project -m mocha
+# creates your_project using mocha
 
 h2. Testing
 
-pre. padrino-gen project your_project -t, [--test=TEST] # Default: bacon
-# The testing framework component (bacon, shoulda, rspec, testspec, riot, none)
+pre. padrino-gen project your_project -t, [--test=TEST] # Default: rspec
+# The testing framework component (rspec, shoulda, bacon, testspec, riot, none)
 
 h3. example:
 
-p. creates your_project using rspec instead of bacon(default)
+p.  instead of bacon (default)
 
 pre. padrino-gen project your_project -t rspec
 
