@@ -20,7 +20,7 @@ Here is a list of major functionality Padrino provides on top of Sinatra:
 | Reloading       | Automatically reloads server code during development. |
 | Localization    | Full support of I18n language localization and can auto-set user's locale. |
 
-Note that as a user of Padrino, each of the major components can be pulled in separately to an existing Sinatra application or they can be used altogether for a comprehensive upgrade to Sinatra (a full-stack Padrino application).
+Note that as a user of Padrino, each of the major components can be pulled in separately to an [[ existing Sinatra application|Standalone Sinatra Usage ]] or they can be used altogether for a comprehensive upgrade to Sinatra (a full-stack Padrino application). To read more about registering certain Padrino functionality into your Sinatra application, check out the  [[Standalone Sinatra Usage]] guide.
 
 h2. Guides
 
