@@ -89,15 +89,27 @@ You should see no errors and the terminal should output:
 
 To read more about available terminal commands, checkout the [[Development and Terminal Commands]] guide.
 
-Your application now exists on "http://localhost:3000":http://localhost:3000. Visit this url in the browser and you should see the @Hello World!@ route that we defined earlier in this tutorial. We can also visit the admin panel by going to the url:
+Your application now exists on "http://localhost:3000":http://localhost:3000. Visit this url in the browser and you should see the route render @Hello World!@ route that we defined earlier in this tutorial. We can also visit the admin panel by going to the url:
 
 "http://localhost:3000":http://localhost:3000
 
 and then login using the admin credentials specified during the <tt>rake seed</tt> command performed earlier. Feel free to explore this area and checkout the existing accounts. We will come back to this in more detail later. To read more about the features of the admin panel, check out the [[Admin Panel Guide|Padrino Admin]].
 
+Worth noting here is that Padrino has full support for code reloading in development mode. This means you can keep the padrino server running and change your code source and when you refresh in the browser, the changes will be automatically displayed. You might want to open up a new terminal and cd to your directory and keep the server running.
+
 h2. Site Layout
 
+Now that the application has been properly configured and the server has been started, let's create a few basic styles and define a layout to prepare the application for continued development.
+
+*...STYLESHEET...*
+
+*...LAYOUT include javascript...*
+
 h2. Creating Posts
+
+Now that the application is ready and the layouts have been defined, let's implement the functionality to view our blog posts and even add the ability to create new posts!
+
+*...GENERATE POST MODEL, CONTROLLER, VIEWS...*
 
 h2. Creating Users
 
