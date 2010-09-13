@@ -183,7 +183,7 @@ end
 
 <%= link_to 'admin show page', url_for(:admin, show, :id => 25, :format => :js) %>
 <%= link_to 'admin other page', url_for(:admin, index, :id => 25, :name => :foo) %>
-<%= link_to 'admin other json page', url_for(:admin, index, :id => 25, :name => :foo, :format => :json) %>
+<%= link_to 'admin other json', url_for(:admin, index, :id => 25, :name => :foo, :format => :json) %>
 </code></pre>
 
 h1. Rendering
