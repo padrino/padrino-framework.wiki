@@ -34,6 +34,14 @@ padrino rake spec # => for rspec
 
 p. you can customize +test/test.rake+ or +spec/spec.rake+
 
+h2. I18n
+
+p. You can auto generate an +yml+ file for your models using:
+
+pre. padrino rake locale:models
+
+p. See [[Localization]] for detailed instructions.
+
 h2. Orm
 
 p. Padrino has rake tasks for +DataMapper+ and +ActiveRecord+ with some *bonus*.
