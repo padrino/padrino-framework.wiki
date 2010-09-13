@@ -35,7 +35,7 @@ Padrino consists of multiple components which enhance Sinatra in a wide variety 
 * [[Mounting Sub-applications|Mounting Applications]]
 * [[Delivering Mail|Padrino Mailer]]
 * [[Admin and Authentication|Padrino Admin]]
-* [[Site Caching|Padrino Cache]]
+* [[Site Caching|Caching Support]]
 
 h2. Why Another Framework?
 
