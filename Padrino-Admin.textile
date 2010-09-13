@@ -14,13 +14,14 @@ pre.
 
 For create the admin application:
 
+pre. 
   fun-test$ padrino-gen admin
 
 Now follow admin instructions so:
 
-1) edit your config/database.rb
-2) run padrino rake dm:migrate # or ar:migrate if you use activerecord
-3) run padrino rake seed
+* edit your config/database.rb
+* run padrino rake dm:migrate # or ar:migrate if you use activerecord
+* run padrino rake seed
 
 Your admin now is "complete", you can start your server with +padrino start+ and point your browser to http://localhost:3000/admin
 
