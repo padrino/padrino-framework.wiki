@@ -14,7 +14,7 @@ For this sample application, we will use the ActiveRecord ORM, the HAML templati
 
 <pre><code>$ padrino-gen project sample_blog -t shoulda -r haml -m mocha -s jquery -d activerecord</code></pre>
 
-This command will generate our basic padrino project and the print out a nice report of the files generated. The output of this generation command can be viewed in "this gist":http://gist.github.com/314319 .
+This command will generate our basic padrino project and the print out a nice report of the files generated. The output of this generation command can be viewed in "this gist":http://gist.github.com/314319 file.
 
 Let us take a closer look at the particularly important generated files right now before we continue on with development.
 
