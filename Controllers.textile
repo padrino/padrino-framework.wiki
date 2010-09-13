@@ -181,11 +181,12 @@ h1. Layout
 
 With Padrino you can use a custom layout or disable the layout similar to rails:
 
-<pre><code> # /main.rb
+<pre><code>
 class SimpleApp < Padrino::Application
   # Disable layouts
   disable layout
 
   # Use the layout located in views/layouts/custom.haml
   layout :custom
+end
 </code></pre>
