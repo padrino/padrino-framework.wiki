@@ -1,17 +1,17 @@
 h1. Gemfile Dependency Resolution
 
-While this is a fully operational Padrino application in itself, let us take a look at Padrino's expanded capabilites. First, 
+While this is a fully operational Padrino application in itself, let us take a look at Padrino's expanded capabilities. First, 
 we can create Gemfile within the application root. This will contain a list of all the dependencies for our application.
 
 <pre><code># /Gemfile
-  clear_sources
-  source 'http://gemcutter.org'
-  gem 'sinatra',     :require => 'sinatra/base'
-  gem 'rack-flash'
+source 'http://gemcutter.org'
+gem 'sinatra',   :require => 'sinatra/base'
+gem 'rack-flash'
 </code></pre>
 
 This manifest file uses the standard <tt>bundler</tt> gem syntax of which details can be found in the
-{Bundler README}[http://github.com/wycats/bundler]
+"Bundler README":"http://github.com/wycats/bundler".
+
 This gem allows us to place all our dependencies into a single file. Padrino will then automatically require
 all necessary files (if they exist on the system). 
 
@@ -31,9 +31,9 @@ Additional directory patterns can be added to the load path as needed by simply 
 within your application:
 
 <pre><code># app.rb
-  class SimpleApp < Padrino::Application
-    load_paths << ["app/special/*.rb", "some_file.rb"]
-  end
+class SimpleApp < Padrino::Application
+  load_paths << ["app/special/*.rb", "some_file.rb"]
+end
 </code></pre>
 
 This will instruct Padrino to autoload these files (and reload them when changes are detected). By default, the load path 
@@ -51,19 +51,19 @@ in test and production environments.
 You can modify the logging behavior or disable logging altogether:
 
 <pre><code># app.rb
-  class SimpleApp < Padrino::Application
-    disable :logging     # Turns off logging
-    enable  :log_to_file # Forces logging to be written to a file
-  end
+class SimpleApp < Padrino::Application
+  disable :logging     # Turns off logging
+  enable  :log_to_file # Forces logging to be written to a file
+end
 </code></pre>
 
 To use the logger within a Padrino application, simply refer to the <tt>logger</tt> method accessible
 within your app and any controller or views:
 
 <pre><code># controllers/example.rb
-  SimpleApp.controllers do
-    get("/test") { logger.info "This is a test" }
-  end
+SimpleApp.controllers do
+  get("/test") { logger.info "This is a test" }
+end
 </code></pre>
 
 The logger automatically supports severity through the use of <tt>logger.info</tt>, <tt>logger.warn</tt>, <tt>logger.error</tt>, et al.
@@ -81,10 +81,10 @@ which require the application server to be restarted which makes requests take m
 An application can explicitly enable / disable reloading through the use of options:
 
 <pre><code># app.rb
-  class SimpleApp < Padrino::Application
-    disable :reload # reload is disabled in all environments
-    enable  :reload # enabled in all environments
-  end
+class SimpleApp < Padrino::Application
+  disable :reload # reload is disabled in all environments
+  enable  :reload # enabled in all environments
+end
 </code></pre>
 
 By default, reloading is enabled in development and disabled in the test and production environments.
@@ -92,26 +92,23 @@ By default, reloading is enabled in development and disabled in the test and pro
 If you want to build a standalone app you need to take some precautions see example:
 
 <pre><code># simple_demo.rb
-  PADRINO_ROOT = File.dirname(__FILE__) unless defined? PADRINO_ROOT
-  require 'padrino-core'
+PADRINO_ROOT = File.dirname(__FILE__) unless defined? PADRINO_ROOT
+require 'padrino-core'
 
-  class SimpleDemo < Padrino::Application
-    set :reload, true
+class SimpleDemo < Padrino::Application
+  set :reload, true
 
-    get "/" do
-      "This is a simple Demo!!!"
-    end
+  get "/" do
+    "This is a simple Demo!!!"
   end
+end
 
-  Padrino.mount_core("SimpleDemo")
-
-  Padrino.run! unless Padrino.loaded? # If you enable reloader prevent to re-run the app 
-
-  Padrino.load!
+Padrino.mount_core("SimpleDemo")
+Padrino.run! unless Padrino.loaded? # If you enable reloader prevent to re-run the app 
+Padrino.load!
 </code></pre>
 
 Now you can run simple_demo.rb with:
-
 
 <pre><code>$ ruby simple_demo.rb</code></pre>
 
@@ -125,26 +122,27 @@ common tasks such as starting / stopping the application, executing the unit tes
 The following commands are available:
 
 <pre><code># starts the app server (non-daemonized)
-  $ padrino start 
-  # starts the app server (daemonized) with given port, environment and adapter
-  $ padrino start -d -p 3000 -e development -a thin 
+$ padrino start 
+# starts the app server (daemonized) with given port, environment and adapter
+$ padrino start -d -p 3000 -e development -a thin 
 
-  # Stops a daemonized app server
-  $ padrino stop
+# Stops a daemonized app server
+$ padrino stop
 
-  # Bootup the Padrino console (irb)
-  $ padrino console
+# Bootup the Padrino console (irb)
+$ padrino console
 
-  # Run/List tasks
-  $ padrino rake
+# Run/List tasks
+$ padrino rake
 </code></pre>
 
 The last command "padrino rake" look for rake files in:
 
-<pre><code>lib/tasks/**/*.rake
-  tasks/**/*.rake
-  test/test.rake
-  spec/spec.rake
+<pre><code>
+lib/tasks/**/*.rake
+tasks/**/*.rake
+test/test.rake
+spec/spec.rake
 </code></pre>
 
 In this way you can customize project tasks.
@@ -155,11 +153,12 @@ h1. Special Folders
 
 Padrino load these paths:
 
-<pre><code>project/lib
-  project/models
-  project/shared/lib
-  project/shared/models
-  project/each_app/models
+<pre><code>
+project/lib
+project/models
+project/shared/lib
+project/shared/models
+project/each_app/models
 </code></pre>
 
 This mean that you are free to store for example +models+ where you prefer, if you have two or more apps with same
