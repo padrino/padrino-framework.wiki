@@ -134,7 +134,7 @@ h1. Special Folders
 
 Padrino load these paths:
 
-<pre><code>
+<pre><code># special folders
 project/lib
 project/models
 project/shared/lib
