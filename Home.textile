@@ -1,4 +1,4 @@
-p. Before start due to a bundle/rubyforge problem you need to remove al previous bundler version:
+p. Before start due to a bundle/rubyforge problem you need to remove al previous bundler versions:
 
 pre. $ gem uninstall bundler -a
 
