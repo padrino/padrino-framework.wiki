@@ -458,10 +458,10 @@ This works as you would expect and also supports the collection counter inside t
 The list of defined helpers in the 'render helpers' category:
 
 * <tt>render(engine, data, options, locals)</tt>
-  * Renders the specified template with the given options
-  * <tt>render 'user/new'</tt>
-  * <tt>render :erb, 'users/new', :layout => false</tt>
+** Renders the specified template with the given options
+** <tt>render 'user/new'</tt>
+** <tt>render :erb, 'users/new', :layout => false</tt>
 * <tt>partial(template, *args)</tt>
-  * Renders the html related to the partial template for object or collection
-  * <tt>partial 'photo/_item', :object => @photo, :locals => { :foo => 'bar' }</tt>
-  * <tt>partial 'photo/_item', :collection => @photos</tt>
+** Renders the html related to the partial template for object or collection
+** <tt>partial 'photo/_item', :object => @photo, :locals => { :foo => 'bar' }</tt>
+** <tt>partial 'photo/_item', :collection => @photos</tt>
