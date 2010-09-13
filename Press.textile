@@ -8,6 +8,7 @@ This is just a collection of links (news, blogs, etc) that mention Padrino and n
 * "bridgeutopiaweb":http://www.blog.bridgeutopiaweb.com/post/sinatra-gems-and-frameworks-you-should-know-about/
 * "Ruby5":http://ruby5.envylabs.com/episodes/64-episode-62-march-26-2010
 * "coryodaniel":http://coryodaniel.com/index.php/tag/padrino/
+* "ivercore":http://blog.ivercore.com/2010/03/what-a-difference-a-week-makes/
 
 Other languages:
 
