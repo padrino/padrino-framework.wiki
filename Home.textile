@@ -1,12 +1,6 @@
 h2. Preface
 
-p. Padrino is a ruby framework built upon the Sinatra Microframework.
-
-p. Sinatra is a DSL for quickly creating web applications in Ruby with minimal effort.
-
-p. The extreme simplicity of this framework is quite refreshing. We have been using Sinatra a great deal for recent projects. First for small and simple json and xml web services and then even for more complex full-featured applications.
-
-p. This gem represents an attempt to make it as fun and easy as possible to code increasingly advanced web applications in Sinatra.
+p. Padrino is a ruby framework built upon the Sinatra Microframework. Sinatra is a DSL for quickly creating web applications in Ruby with minimal effort. This gem represents an attempt to make it as fun and easy as possible to code increasingly advanced web applications in Sinatra.
 
 h2. Development Status
 
