@@ -6,6 +6,23 @@ h2. Why Another Framework?
 
 Read about why we chose to [[develop a framework on top of Sinatra|Rationale]].
 
+h2. Features
+
+Here is a list of major functionality Padrino provides on top of Sinatra:
+
+| Generators  | for creating new Padrino applications i.e: <tt>padrino-gen project</tt> or <tt>padrino start</tt> on command line |
+| MultiApp      | unlike other ruby frameworks Padrino is principally designed for mounting multiple apps at the same time. |
+| Routing        | Full url named routes, named params, respond_to support, before/after filter support |
+| Tag Helpers | helpers such as: <tt>tag</tt>, <tt>content_tag</tt>, <tt>input_tag</tt> | 
+| Asset Helpers | helpers such as: <tt>link_to</tt>, <tt>image_tag</tt>, <tt>javascript_include_tag</tt> |
+| Form Helpers  | with builder support such as: <tt>form_tag</tt>, <tt>form_for</tt>, <tt>field_set_tag</tt>, <tt>text_field</tt> |
+| Text Helpers  | useful formatting extensions like: <tt>relative_time_ago</tt>, <tt>js_escape_html</tt>, <tt>sanitize_html</tt>  |
+| Mailer  | fast, tiny, delivery support for sending template-based emails (similar to ActionMailer) | 
+| Admin  | an ajax admin that displays your records in sortable grids, tree, windows ... as a desktop app can do. |
+| Logging | Padrino provide a logger that can interact with your ORM or any other library | 
+| Reloading | With Padrino is not necessary like other framework start and restart your server for see changes. |
+| Localization | Padrino has a full support of I18n and can auto-set locale. |
+
 h2. Development Status
 
 p. At the moment Padrino is not quite ready for production, but version *1.0.0*  will be ready so please help us in testing and patching!
