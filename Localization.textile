@@ -52,7 +52,7 @@ enable :auto_locale
 
 p. try to create a route like:
 
-pre. get "/:lang/foo" do
+pre. get "/:locale/foo" do
 "The I18n.locale now is #{I18n.locale}"
 end
 
