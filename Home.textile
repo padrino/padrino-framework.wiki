@@ -27,6 +27,7 @@ h2. Guides
 Padrino consists of multiple components which enhance Sinatra in a wide variety of ways. Each component is described in detail below:
 
 * [[Installation]]
+* [[Blog Tutorial]]
 * [[Getting Started|Basic Projects]]
 * [[Generators]]
 * [[Application Helpers]]
