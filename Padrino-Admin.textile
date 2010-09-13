@@ -4,6 +4,7 @@ Padrino has a beautiful Admin, with these fatures:
 | Authentication | Support for Account authentication, Account Permission managment |
 | Template Agnostic | Erb and Haml Renderer |
 | Scaffold | You can create a new "admin interface" simply providing a Model |
+| MultiLanguage | Currently in English, German and Italian |
 
 h2. Admin Usage
 
