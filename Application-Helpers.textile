@@ -457,7 +457,7 @@ This works as you would expect and also supports the collection counter inside t
   
 The list of defined helpers in the 'render helpers' category:
 
-* <tt>render(engine, data, options, locals</tt>
+* <tt>render(engine, data, options, locals)</tt>
   * Renders the specified template with the given options
   * <tt>render 'user/new'</tt>
   * <tt>render :erb, 'users/new', :layout => false</tt>
