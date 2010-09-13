@@ -2,7 +2,7 @@ Padrino has a beautiful Admin, with these fatures:
 
 | Orm Agnostic | Adapters for datamapper, activerecord, mongomapper |
 | Authentication | Support for Account authentication, Account Permission managment |
-| Scaffold | You can simply a new "admin interface" simply providing a Model |
+| Scaffold | You can create a new "admin interface" simply providing a Model |
 
 h2. Admin Usage
 
