@@ -94,9 +94,7 @@ The list of defined helpers in the 'tag helpers' category:
 
 h1. Asset Helpers
 
-Asset helpers are intended to help insert useful html onto a view template such as 'flash' notices,
-hyperlinks, mail_to links, images, stylesheets and javascript. An example of their uses would be on a 
-simple view template:
+Asset helpers are intended to help insert useful html onto a view template such as 'flash' notices, hyperlinks, mail_to links, images, stylesheets and javascript. An example of their uses would be on a  simple view template:
 
 <pre><code># app/views/example.haml
 ...
@@ -138,8 +136,7 @@ The list of defined helpers in the 'asset helpers' category:
   
 h1. Form Helpers
 
-Form helpers are the 'standard' form tag helpers you would come to expect when building forms. A simple
-example of constructing a non-object form would be:
+Form helpers are the 'standard' form tag helpers you would come to expect when building forms. A simple example of constructing a non-object form would be:
 
 <pre><code># app/views/example.haml
 - form_tag '/destroy', :class => 'destroy-form', :method => 'delete' do
@@ -214,8 +211,7 @@ The list of defined helpers in the 'form helpers' category:
     
 h1. FormBuilders
 
-Form builders are full-featured objects allowing the construction of complex object-based forms
-using a simple, intuitive syntax.
+Form builders are full-featured objects allowing the construction of complex object-based forms using a simple, intuitive syntax.
 
 A form_for using these basic fields might look like:
 
@@ -367,20 +363,17 @@ I hope to create or merge in an even better 'default' form_builder in the near f
 h1. Format Helpers
 
 Format helpers are several useful utilities for manipulating the format of text to achieve a goal.
-The four format helpers are <tt>escape_html</tt>, <tt>relative_time_ago</tt>, <tt>time_in_words</tt>,
-and <tt>js_escape_html</tt>.
+The four format helpers are <tt>escape_html</tt>, <tt>relative_time_ago</tt>, <tt>time_in_words</tt>, and <tt>js_escape_html</tt>.
 
 The escape_html and js_escape_html function are for taking an html string and escaping certain characters.
-<tt>escape_html</tt> will escape ampersands, brackets and quotes to their HTML/XML entities. This is useful
-to sanitize user content before displaying this on a template. <tt>js_escape_html</tt> is used for 
+<tt>escape_html</tt> will escape ampersands, brackets and quotes to their HTML/XML entities. This is useful to sanitize user content before displaying this on a template. <tt>js_escape_html</tt> is used for 
 passing javascript information from a js template to a javascript function.
 
 <pre><code>escape_html('<hello>&<goodbye>') # => &lt;hello&gt;&amp;&lt;goodbye&gt;</code></pre>
 
 There is also an alias for escape_html called <tt>h</tt> for even easier usage within templates.
 
-Format helpers also includes a number of useful text manipulation functions such as <tt>simple_format</tt>,
-<tt>pluralize</tt>, <tt>word_wrap</tt>, and <tt>truncate</tt>. 
+Format helpers also includes a number of useful text manipulation functions such as <tt>simple_format</tt>, <tt>pluralize</tt>, <tt>word_wrap</tt>, and <tt>truncate</tt>. 
 
 <pre><code>simple_format("hello\nworld") # => "<p>hello<br/>world</p>"
 pluralize(2, 'person') => '2 people'
