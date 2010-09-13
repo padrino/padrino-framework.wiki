@@ -43,7 +43,7 @@ Read about why we chose to [[develop a framework on top of Sinatra|Rationale]].
 
 h2. Development Status
 
-p. At the moment Padrino is not quite ready for production, but version *1.0.0*  will be ready so please help us in testing and patching!
+p. At the moment Padrino is not quite ready for production, but version *1.0.0*  will be ready so please help us by contributing and testing!
 
 h2. Links
 
