@@ -1,6 +1,6 @@
 h1. Gemfile Dependency Resolution
 
-While this is a fully operational Padrino application in itself, let us take a look at Padrino's expanded capabilities. First, we can create Gemfile within the application root. This will contain a list of all the dependencies for our application.
+Padrino has native support for <tt>bundler</tt> and the Gemfile system. If your Padrino application was generated with <tt>padrino-gen</tt>, a Gemfile has already been created for your application. This file will contain a list of all the dependencies for our application.
 
 <pre><code># /Gemfile
 source 'http://gemcutter.org'
@@ -12,7 +12,7 @@ This manifest file uses the standard <tt>bundler</tt> gem syntax of which detail
 
 This gem allows us to place all our dependencies into a single file. Padrino will then automatically require all necessary files (if they exist on the system). 
 
-If the dependencies are not on the system, you can automatically vendor all necessary gems using the <tt>gem bundle</tt> command within the application root. Note that this is all possible without any further effort than adding the Gemfile (or having this generated automatically with generators explained later).
+If the dependencies are not on the system, you can automatically vendor all necessary gems using the <tt>bundle install</tt> command within the application root. Note that this is all possible without any further effort than adding the Gemfile (or having this generated automatically with generators explained later).
 
 h1. Auto Load Paths
 
