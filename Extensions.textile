@@ -17,6 +17,9 @@ Authentication:
 File Uploads:
 * "CarrierWave":http://github.com/jnicklas/carrierwave
 
+Navigation:
+* "SimpleNavigation":http://github.com/andi/sinatra-simple-navigation
+
 Background Tasks:
 * "Navvy":http://github.com/jeffkreeftmeijer/navvy
 
