@@ -445,7 +445,7 @@ There is also a method which renders the first view matching the path and remove
 It is worth noting these are mostly for convenience. With nested view file paths in Sinatra, this becomes tiresome:
 
 <pre><code>haml :"the/path/to/file"
-  erb "/path/to/file".to_sym</code></pre>
+erb "/path/to/file".to_sym</code></pre>
   
 Finally, we have the all-important partials support for rendering mini-templates onto a page:
 
