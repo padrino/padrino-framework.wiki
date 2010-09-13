@@ -9,7 +9,7 @@ h2. Git in Gemfile
 pre. # Edit Gemfile
 gem 'padrino', :git => "git://github.com/padrino/padrino-framework.git"
 
-p. and from rom console
+p. and from console
 
 pre. $ bundle install
 
