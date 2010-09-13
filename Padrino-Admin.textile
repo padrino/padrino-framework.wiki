@@ -89,3 +89,9 @@ an +unauthenticated+ user can login.
 If we login as +admin+ (account.role == 'admin') we have access *only* to paths that start with _/settings_.
 
 If we login as +editor+ (account.role == 'editor') we have access *only* to paths that start with _/posts_ and _/categories_
+
+h2. Other Adapters
+
+p. For add other adapters or help us with: sequel, couchdb, mongomapper edit this file: "orm.rb":http://github.com/padrino/padrino-framework/blob/master/padrino-admin/lib/padrino-admin/generators/orm.rb
+
+p. This file is an helper for padrino-admin for generate correctly +find+, +build+, +update+ and +destroy+ methods.
