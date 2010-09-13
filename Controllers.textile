@@ -4,11 +4,11 @@ Suppose we wanted to add additional routes to our Padrino application, and we wa
 within a more structured layout. Simply add a <tt>controllers</tt> or <tt>app/controllers</tt> folder and create a file as such:
 
 <pre><code> # Simple Example
-  SimpleApp.controllers do
-    get "/test" do
-      "Text to return"
-    end
+SimpleApp.controllers do
+  get "/test" do
+    "Text to return"
   end
+end
 </code></pre>
 
 h1. Advanced Routing Support
@@ -37,8 +37,8 @@ end
 and finally referenced anywhere in the application:
 
 <pre><code># app/views/example.haml
-  = link_to "Index", url_for(:index)
-  = link_to "Account", url_for(:account, :id => 1, :name => 'first')
+= link_to "Index", url_for(:index)
+= link_to "Account", url_for(:account, :id => 1, :name => 'first')
 </code></pre>
 
 h2. Inline Route Alias Definitions
@@ -47,15 +47,15 @@ The routing plugin also supports inline route definitions in which the url and t
 are defined together within the controller:
 
 <pre><code># app/controllers/example.rb
-  SimpleApp.controllers do
-    get :index, :map => '/index' do
-      ...
-    end
-
-    get :account, :map => '/the/accounts/:name/and/:id' do
-      # access params[:name] and params[:index]
-    end
+SimpleApp.controllers do
+  get :index, :map => '/index' do
+    ...
   end
+
+  get :account, :map => '/the/accounts/:name/and/:id' do
+    # access params[:name] and params[:index]
+  end
+end
 </code></pre>
 
 Routes defined inline this way can be accessed and treated the same way as traditional named aliases.
@@ -65,32 +65,36 @@ h2. Namespaced Route Aliases
 There is also support for namespaced routes which are organized into a larger grouping:
 
 <pre><code># app/controllers/example.rb
-  SimpleApp.controllers :admin do
-    get :show do
-      "Im /admin/show"
-    end
-
-    get :index, :map => "/admin/:id" do
-      "Im /admin/#{params[:id]}"
-    end
+SimpleApp.controllers :admin do
+  get :show do
+    "Im /admin/show"
   end
+
+  get :index, :map => "/admin/:id" do
+    "Im /admin/#{params[:id]}"
+  end
+end
 </code></pre>
 
 You can then reference the urls using the same url_for method: 
-<pre><code><%= link_to 'admin show page', url_for(:admin_show, :id => 25) %>
+
+<pre><code>
+<%= link_to 'admin show page', url_for(:admin_show, :id => 25) %>
 <%= link_to 'admin index page', url_for(:admin_index, :id => 25) %>
 </code></pre>
-If you don't want named routes you can
-<pre><code># app/controllers/example.rb
-  SimpleApp.controllers "/admin" do
-    get "/show" do
-      "Im /admin/show"
-    end
 
-    get "other/:id" do
-      "Im /admin/#{params[:id]}"
-    end
+If you don't want named routes you can:
+
+<pre><code># app/controllers/example.rb
+SimpleApp.controllers "/admin" do
+  get "/show" do
+    "Im /admin/show"
   end
+
+  get "other/:id" do
+    "Im /admin/#{params[:id]}"
+  end
+end
 </code></pre>
 
 h2. Named Params
@@ -98,18 +102,19 @@ h2. Named Params
 With Padrino you can use named params!! See these examples
 
 <pre><code># app/controllers/example.rb
-  SimpleApp.controllers :admin do
-    get :show, :with => :id do
-      "Im /admin/show/#{params[:id]}"
-    end
-
-    get :other, with => [:id, :name]  do
-      "Im /admin/#{params[:id]}/#{params[:name]}"
-    end
+SimpleApp.controllers :admin do
+  get :show, :with => :id do
+    "Im /admin/show/#{params[:id]}"
   end
+
+  get :other, with => [:id, :name]  do
+    "Im /admin/#{params[:id]}/#{params[:name]}"
+  end
+end
 </code></pre>
 
 You can then reference the urls using the same url_for method: 
+
 <pre><code>
 <%= link_to 'admin show page', url_for(:admin_show, :id => 25) %>
 <%= link_to 'admin other page', url_for(:admin_index, :id => 25, :name => :foo) %>
@@ -120,23 +125,24 @@ h2. Parent Resources ( Nested Routes)
 You can create parent resources in padrino with the :parent option on the controller.
 
 <pre><code># app/controllers/example.rb
-  SimpleApp.controllers :product, :parent => :user do
-    get :index do
-      "Im /user/:user_id/product"
-    end
-    get :show, :with => :id do
-      "Im /user/:user_id/product/show/#{params[:id]}"
-    end
-  end</code></pre>
+SimpleApp.controllers :product, :parent => :user do
+  get :index do
+    "Im /user/:user_id/product"
+  end
+  get :show, :with => :id do
+    "Im /user/:user_id/product/show/#{params[:id]}"
+  end
+end
+</code></pre>
 
 If need be, parent resources can also be defined on inline routes.
 
 <pre><code># app/controllers/example.rb
-  SimpleApp.controllers :product, :parent => :user do
-    get :index, :parent => :project do
-      "Im /user/:user_id/project/:project_id/product"
-    end
- end
+SimpleApp.controllers :product, :parent => :user do
+  get :index, :parent => :project do
+    "Im /user/:user_id/project/:project_id/product"
+  end
+end
 </code></pre>
 
 
@@ -145,38 +151,38 @@ h2. Respond To
 With Padrino you can simply respond to a given format see example:
 
 <pre><code># app/controllers/example.rb
-  SimpleApp.controllers :admin do
-    get :show, :with => :id, :respond_to => :js do
-      "Im /admin/show/#{params[:id]}.#{params[:format]}"
-    end
-
-    get :other, with => [:id, :name], respond_to => [:html, :json] do
-      case content_type
-        when :js    then ... end
-        when :json  then ... end
-      end
-    end
+SimpleApp.controllers :admin do
+  get :show, :with => :id, :respond_to => :js do
+    "Im /admin/show/#{params[:id]}.#{params[:format]}"
   end
 
-  <%= link_to 'admin show page', url_for(:admin_show, :id => 25, :format => :js) %>
-  <%= link_to 'admin other page', url_for(:admin_index, :id => 25, :name => :foo) %>
-  <%= link_to 'admin other json page', url_for(:admin_index, :id => 25, :name => :foo, :format => :json) %>
+  get :other, with => [:id, :name], respond_to => [:html, :json] do
+    case content_type
+      when :js    then ... end
+      when :json  then ... end
+    end
+  end
+end
+
+<%= link_to 'admin show page', url_for(:admin_show, :id => 25, :format => :js) %>
+<%= link_to 'admin other page', url_for(:admin_index, :id => 25, :name => :foo) %>
+<%= link_to 'admin other json page', url_for(:admin_index, :id => 25, :name => :foo, :format => :json) %>
 </code></pre>
 
 h1. Rendering
 
-Unlike Sinatra Padrino support template auto lookup so:
+Unlike Sinatra, Padrino support template automatic lookups such as:
 
 <pre><code># look for 'account/index.{erb,haml,...}
-  render 'account/index'
+render 'account/index'
 </code></pre>
 
 h1. Layout
 
-With Padrino you can (like rails do) use for your custom layout, disable it
+With Padrino you can use a custom layout or disable the layout similar to rails:
 
-<pre><code>class SimpleApp < Padrino::Application
-
+<pre><code> # /main.rb
+class SimpleApp < Padrino::Application
     # Disable layouts
     disable layout
 
