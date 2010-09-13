@@ -87,7 +87,3 @@ class Application < Sinatra::Base
   register Padrino::Cache
 end
 </code></pre>
-
-h2. Non-standalone Features
-
-Note that the <b>padrino admin</b> functionality is heavily reliant on padrino-core and will probably not be extracted for use in a Sinatra app.
