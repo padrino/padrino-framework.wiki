@@ -44,7 +44,7 @@ require 'sinatra/base'
 require 'padrino-core/application/routing'
 
 class Application < Sinatra::Base
-  include Padrino::Routing
+  register Padrino::Routing
 end
 </code></pre>
 
