@@ -9,3 +9,9 @@ To find extensions and tools for padrino, remember that Padrino is compatible wi
 Authentication:
 * "Padrino Warden":http://github.com/jondot/padrino-warden
 * "Omniauth":http://github.com/intridea/omniauth
+
+File Uploads:
+* "CarrierWave":http://github.com/jnicklas/carrierwave
+
+Background Tasks:
+* "Navvy":http://github.com/jeffkreeftmeijer/navvy
