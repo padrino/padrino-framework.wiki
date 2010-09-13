@@ -26,7 +26,7 @@ p. Reload source or open a new console and check if you have _padrino-dev_ and _
 
 p. Now try to create a project:
 
-pre. padrino-dev-gen app test-app --dev
+pre. padrino-dev-gen project test-project --dev
 
 p. If you open test-app/Gemfile you must see these lines:
 
