@@ -6,7 +6,7 @@ h2. Features
 
 Here is a list of major functionality Padrino provides on top of Sinatra:
 
-| Agnostic         | Full support for many popular testing, templating, mocking, and data storage tools. |
+| Agnostic         | Full support for many popular testing, templating, mocking, and data storage choices. |
 | Generators     | Create Padrino applications, models, controllers i.e: <tt>padrino-gen project</tt>.  |
 | Mountable       | Unlike other ruby frameworks, principally designed for mounting multiple apps. |
 | Routing           | Full url named routes, named params, respond_to support, before/after filter support. |
