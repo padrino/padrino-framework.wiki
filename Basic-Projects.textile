@@ -15,7 +15,7 @@ For a breakdown of the options available please refer to the [[Generators]] page
 
 h2. Basic Project with Database Adapters
 
-p. By default, `padrino-gen` does not include any ORM. To select an ORM, simply specify your choice with the *-d* flag:
+p. By default, <tt>padrino-gen</tt> does not include any ORM. To select an ORM, simply specify your choice with the *-d* flag:
 
 pre. padrino-gen project your_project -d activerecord # Use ActiveRecord 
 padrino-gen project your_project -d datamapper   # Use Datamapper 
