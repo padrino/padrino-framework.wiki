@@ -43,22 +43,44 @@ h2. Admin Dashboard Setup
 
 Next, this is a good time to setup the Padrino Admin panel which allows us to easily view, search and modify our data for this project. Let's go to the console and type:
 
-<pre><code>$ padrino-gen admin</code></pre>
+<pre><code>sample_blog$ padrino-gen admin</code></pre>
 
 This will create the admin sub-application within your project and mount it within the <tt>config/apps.rb</tt> file. The output of this command can be viewed in "this gist":http://gist.github.com/314328 file.
 
 Now, we should follow the instructions and create our database, run our migrations and run the seed tasks which has been generated in <tt>db/seeds.rb</tt>. Go to the terminal and run:
 
-<pre><code>$ padrino rake ar:create
-$ padrino rake ar:migrate
-$ padrino rake seed
+<pre><code>sample_blog$ padrino rake ar:create
+sample_blog$ padrino rake ar:migrate
+sample_blog$ padrino rake seed
 </code></pre>
 
 During this process, you will be prompted to enter an email and password to use for the admin dashboard. Be sure to remember this for use later in development.
 
-To read more about this admin panel, check out the [[Admin Panel Guide|Padrino Admin]].
+To read more about the features of the admin panel, check out the [[Admin Panel Guide|Padrino Admin]].
 
 h2. Booting Padrino
+
+Now the padrino project has been generated, the database has been configured and created and the admin panel has been properly setup. We can now startup our Padrino application server. This is quite easy to do with the built in padrino tasks. Simply execute the following in the terminal:
+
+<pre><code>sample_blog$ padrino start</code></pre>
+
+You should see no errors and the terminal should output:
+
+<pre><code>
+=> Located unlocked Gemfile for development
+=> Padrino/0.9.1 has taken the stage development on port 3000
+>> Thin web server (v1.2.5 codename This Is Not A Web Server)
+>> Maximum connections set to 1024
+>> Listening on localhost:3000, CTRL+C to stop
+</code></pre>
+
+To read more about available terminal commands, checkout the [[Development and Terminal Commands]] guide.
+
+Your application now exists on <tt>http://localhost:3000</tt> but no routes have yet been defined so do not try to visit this just yet. We can visit the admin panel by going to the url:
+
+http://localhost:3000/admin
+
+and then login using the admin credentials specified during the <tt>rake seed</tt> command performed earlier. Feel free to explore this area and checkout the existing accounts. We will come back to this in more detail later. To read more about the features of the admin panel, check out the [[Admin Panel Guide|Padrino Admin]].
 
 h2. Site Layout
 
