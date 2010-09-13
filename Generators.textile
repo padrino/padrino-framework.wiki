@@ -1,4 +1,4 @@
-p. Padrino comes with a series of handy generators for 
+p. Padrino comes with a series of handy generators for:
 
 h2. Sub Apps
 
