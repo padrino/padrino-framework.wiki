@@ -183,9 +183,9 @@ With Padrino you can use a custom layout or disable the layout similar to rails:
 
 <pre><code> # /main.rb
 class SimpleApp < Padrino::Application
-    # Disable layouts
-    disable layout
+  # Disable layouts
+  disable layout
 
-    # Use the layout located in views/layouts/custom.haml
-    layout :custom
+  # Use the layout located in views/layouts/custom.haml
+  layout :custom
 </code></pre>
