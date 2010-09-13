@@ -38,6 +38,12 @@ h2. Rendering (erb , haml, none)
 pre. padrino-gen app yourapp -e, [--renderer=RENDERER]       # Default: erb
 # The template engine component (erb, haml, none)
 
+h3. example:
+
+p. creates yourapp using haml
+
+pre. padrino-gen app yourapp -e haml
+
 h2. Javascript
 
 pre. padrino-gen app yourapp -s, [--script=SCRIPT]              # Default: jquery
