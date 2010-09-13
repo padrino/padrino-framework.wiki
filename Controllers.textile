@@ -1,4 +1,4 @@
-h1. Controllers
+h1. Enhanced Routing Support
 
 Suppose we wanted to add additional routes to our Padrino application, and we want to organize the routes
 within a more structured layout. Simply add a <tt>controllers</tt> or <tt>app/controllers</tt> folder and create a file as such:
