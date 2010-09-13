@@ -14,3 +14,4 @@ Other languages:
 
 * "ossblog":http://www.ossblog.it/post/6047/padrino-un-web-framework-in-ruby
 * "bestnotizie":http://www.bestnotizie.com/66474/padrino-un-web-framework-in-ruby/
+* "ruby-ua":http://ruby-ua.blogspot.com/2010/04/meet-padrino-part-1.html
