@@ -115,6 +115,31 @@ You can then reference the urls using the same url_for method:
 <%= link_to 'admin other page', url_for(:admin_index, :id => 25, :name => :foo) %>
 </code></pre>
 
+h2. Parent Resources ( Nested Routes)
+
+You can create parent resources in padrino with the :parent option on the controller.
+
+<pre><code># app/controllers/example.rb
+  SimpleApp.controllers :product, :parent => :user do
+    get :index do
+      "Im /user/:user_id/product"
+    end
+    get :show, :with => :id do
+      "Im /user/:user_id/product/show/#{params[:id]}"
+    end
+  end</code></pre>
+
+If need be, parent resources can also be defined on inline routes.
+
+<pre><code># app/controllers/example.rb
+  SimpleApp.controllers :product, :parent => :user do
+    get :index, :parent => :project do
+      "Im /user/:user_id/project/:project_id/product"
+    end
+ end
+</code></pre>
+
+
 h2. Respond To
 
 With Padrino you can simply respond to a given format see example:
