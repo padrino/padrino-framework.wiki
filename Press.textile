@@ -1,11 +1,11 @@
 This is just a collection of links (news, blogs, etc) that mention Padrino and not directly authored by the core team:
 
-* RubyInside:http://www.rubyinside.com/padrino-sinatra-webapp-framework-3198.html
-* JaxEnter:http://jaxenter.com/get-more-features-for-sinatra-10789.html
-* HackerNews:http://news.ycombinator.com/item?id=1235078
-* Ivosabev:http://ivosabev.com/padrino-the-godfather-of-sinatra/
-* MarkCipolla: http://markcipolla.com/code/padrino/
+* "RubyInside":http://www.rubyinside.com/padrino-sinatra-webapp-framework-3198.html
+* "JaxEnter":http://jaxenter.com/get-more-features-for-sinatra-10789.html
+* "HackerNews":http://news.ycombinator.com/item?id=1235078
+* "Ivosabev":http://ivosabev.com/padrino-the-godfather-of-sinatra/
+* "MarkCipolla": http://markcipolla.com/code/padrino/
 
 Other languages:
 
-* ossblog:http://www.ossblog.it/post/6047/padrino-un-web-framework-in-ruby
+* "ossblog":http://www.ossblog.it/post/6047/padrino-un-web-framework-in-ruby
