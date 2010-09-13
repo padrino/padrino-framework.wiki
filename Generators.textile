@@ -195,7 +195,7 @@ Now you are in demo_project and you can create your apps:
 <pre><code>
 $ padrino-gen app one
 $ padrino-gen app two
-</pre></code>
+</code></pre>
 
 By default these apps are mounted under:
 
