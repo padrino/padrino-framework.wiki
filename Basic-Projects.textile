@@ -2,7 +2,7 @@ p. Before start see [[Installation]] instructions
 
 h2. Basic Project
 
-p. Generates a new padrino project using mocha, bacon, haml (without database adapters).
+p. Generates a new padrino project using rspec and haml (without database adapters).
 
 pre. padrino-gen project my_project
 
