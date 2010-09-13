@@ -382,7 +382,9 @@ Format helpers also includes a number of useful text manipulation functions such
 <pre><code>simple_format("hello\nworld") # => "<p>hello<br/>world</p>"
 pluralize(2, 'person') => '2 people'
 word_wrap('Once upon a time', :line_width => 8) => "Once upon\na time"
-truncate("Once upon a time in a world far far away", :length => 8) => "Once upon..."</code></pre>
+truncate("Once upon a time in a world far far away", :length => 8) => "Once upon..."
+highlight('Lorem dolor sit', 'dolor') => "Lorem <strong class="highlight">dolor</strong> sit"
+</code></pre>
 
 These helpers can be invoked from any route or view within your application.
 
@@ -400,6 +402,9 @@ The list of defined helpers in the 'format helpers' category:
 * <tt>truncate(text, *args)</tt>
 ** Truncates a given text after a given :length if text is longer than :length (defaults to 30).
 ** <tt>truncate("Once upon a time in a world far far away", :length => 8)</tt> => "Once upon..."
+* <tt>highlight(text, words, *args)</tt>
+** Highlights one or more words everywhere in text by inserting it into a :highlighter string.
+** <tt>highlight('Lorem ipsum dolor sit amet', 'dolor')</tt>
 * <tt>escape_html</tt> (alias <tt>h</tt> and <tt>h!</tt>)
 ** (from RackUtils) Escape ampersands, brackets and quotes to their HTML/XML entities.
 * <tt>relative_time_ago(date)</tt>
