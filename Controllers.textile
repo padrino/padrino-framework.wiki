@@ -28,10 +28,12 @@ The routing system supports named aliases by using symbols instead of strings fo
 class Demoer < Padrino::Application
   get :index do
     # url is generated as '/'
+    # url_for(:index) => "/"
   end
 
   get :account, :with => :id do
      # url is generated as '/account/:id' 
+     # url_for(:account, :id => 5) => "/account/5"
      # access params[:id]
   end
 end
@@ -50,11 +52,12 @@ The routing plugin also supports inline route definitions in which the explicit 
 
 <pre><code># app/main.rb
 class Demoer < Padrino::Application
-  get :index, :map => '/index' do
-    ...
+  get :index, :map => '/index/example' do
+    # url_for(:index) => "/index/example"
   end
 
   get :account, :map => '/the/accounts/:name/and/:id' do
+    # url_for(:account, :name => "John", :id => 5) => "/the/accounts/John/and/5"
     # access params[:name] and params[:id]
   end
 end
@@ -74,11 +77,13 @@ There is also support for namespaced routes which are organized into a named con
 <pre><code># app/controllers/admin.rb
 SimpleApp.controllers :admin do
   get :index do
-     # url is generated as '/admin/' 
+    # url is generated as '/admin/' 
+    # url_for(:admin, :index) => "/admin"
   end
 
   get :show, :map => "/admin/:id" do
      # url is generated as "/admin/#{params[:id]}"
+     # url_for(:admin, :show, :id => 5) => "/admin/5"
   end
 end
 </code></pre>
