@@ -14,7 +14,8 @@ functionality on the server. However, smtp is also supported using the following
       :user   => 'user',
       :pass   => 'pass',
       :auth   => :plain
-   }</code></pre>
+}
+</code></pre>
 
 Once those have been defined, the default will become smtp delivery unless overwritten in an individual mail definition.
 Next, we should define a custom mailer extended from <tt>Padrino::Mailer::Base</tt>.
@@ -30,7 +31,8 @@ Next, we should define a custom mailer extended from <tt>Padrino::Mailer::Base</
       charset 'windows-1252'        # optional, defaults to utf-8
       via     :sendmail             # optional, to smtp if defined otherwise sendmail
     end
-  end</code></pre>
+  end
+</code></pre>
 
 This defines a mail called '<tt>registration_mail</tt>' with the specified attributes for delivery. The <tt>body</tt> method
 is passing the <tt>name</tt> attribute to the body message template which should be defined in
@@ -62,7 +64,8 @@ If we want to attach files to our email:
       # ...
       attachments { "foo.zip" => File.read("path/to/foo.zip"), "file.txt" => "this is a text file!" }
     end
-  end</code></pre>
+  end
+</code></pre>
 
 or perhaps we want to have a short body without the need for a template file:
 
@@ -74,4 +77,5 @@ or perhaps we want to have a short body without the need for a template file:
       subject 'Welcome to the site!'
       body    "This is a short body defined right in the mailer itself"
     end
-  end</code></pre>
+  end
+</code></pre>
