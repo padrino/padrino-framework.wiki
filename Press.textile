@@ -17,6 +17,7 @@ This is just a collection of links (news, blogs, etc) that mention Padrino and n
 * "lee.hambley":http://lee.hambley.name/2010/06/15/using-the-ruby-debugger-with-padrino/
 * "antoniocangiano":http://antoniocangiano.com/2010/06/11/padrino-a-ruby-framework-built-upon-sinatra/
 * "thechangelog podcast":http://thechangelog.com/post/708173099/episode-0-2-7-padrino-ruby-web-framework
+* "Best Web Frameworks":http://www.webdesignish.com/the-best-web-development-frameworks.html
 
 Other languages:
 
