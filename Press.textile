@@ -11,6 +11,7 @@ This is just a collection of links (news, blogs, etc) that mention Padrino and n
 * "ivercore":http://blog.ivercore.com/2010/03/what-a-difference-a-week-makes/
 * "Ramaze vs Padrino benchmarks":http://ramblings.gibberishcode.net/archives/ramaze-vs-padrino-benchmarks/82
 * "About.com":http://ruby.about.com/od/padrino/a/1.htm
+* "techhotspot":http://www.techhotspot.com/2010/05/27/rails-alternatives-ramaze-sinatra-padrino/
 
 Other languages:
 
