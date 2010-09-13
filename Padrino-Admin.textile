@@ -31,7 +31,7 @@ For create a new "scaffold" you need to provide a _model_:
 
 pre. 
   fun-test$ padrino-gen model post title:string body:text
-  fun-test$ padrino-gen rake dm:migrate # or ar:migrate
+  fun-test$ padrino rake dm:migrate # or ar:migrate
   fun-test$ padrino-gen admin_page post
   fun-test$ padrino start
 
