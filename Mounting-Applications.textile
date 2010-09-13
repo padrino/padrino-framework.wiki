@@ -10,8 +10,7 @@ Padrino.mount("website").to("/website")
 
 This would mount two applications onto the Padrino project, one served from the '/blog' uri namespace and the other served from the '/website' uri namespace. Often a Padrino project directory requires a single 'core' application which is served from the uri root. This can be easily configured using:
 
-<pre><code>
-# mounts app with class AppName, in file <tt>app/app.rb</tt>
+<pre><code># mounts app with class AppName, in file <tt>app/app.rb</tt>
 Padrino.mount_core("app_name") 
 # now with file in <tt>app.rb</tt>
 Padrino.mount_core("app_name", :app_file => Padrino.root('app.rb')) 
