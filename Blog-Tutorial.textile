@@ -22,14 +22,14 @@ $ bundle install
 
 Now, the terminal should be inside the root of our newly generated application with all necessary gem dependencies installed. Let us take a closer look at the particularly important generated files before we continue on with development.
 
-* <tt>Gemfile</tt> - This is the bundler dependency file. Be sure to include any necessary gem dependencies for your app in this file!
-* <tt>app/app.rb</tt> - This is the primary configuration file for your core application. Read the comments in the file for more details.
+* <tt>Gemfile</tt> - Be sure to include any necessary gem dependencies for your app in this file!
+* <tt>app/app.rb</tt> - This is the primary configuration file for your core application.
 * <tt>config/apps.rb</tt> - This is the file that defines which applications are mounted in your project.
 * <tt>config/database.rb</tt> - This is the file that defines the connection details for your chosen database adapter.
 
 The following important directories are also generated:
 
-* <tt>app/controllers</tt> - This is where the Padrino route definitions should be defined (or in an <tt>app/controllers.rb</tt>)
+* <tt>app/controllers</tt> - This is where the Padrino route definitions should be defined.
 * <tt>app/helpers</tt> - This is where helper methods should be defined for your application.
 * <tt>app/models</tt> - This should contain your application models and business logic.
 * <tt>app/views</tt> - This should contain your template views to be rendered in a controller.
