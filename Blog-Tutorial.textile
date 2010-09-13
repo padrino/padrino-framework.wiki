@@ -91,7 +91,7 @@ To read more about available terminal commands, checkout the [[Development and T
 
 Your application now exists on "http://localhost:3000":http://localhost:3000. Visit this url in the browser and you should see the route render @Hello World!@ route that we defined earlier in this tutorial. We can also visit the admin panel by going to the url:
 
-"http://localhost:3000":http://localhost:3000
+"http://localhost:3000/admin":http://localhost:3000/admin
 
 and then login using the admin credentials specified during the <tt>rake seed</tt> command performed earlier. Feel free to explore this area and checkout the existing accounts. We will come back to this in more detail later. To read more about the features of the admin panel, check out the [[Admin Panel Guide|Padrino Admin]].
 
@@ -113,4 +113,10 @@ Now that the application is ready and the layouts have been defined, let's imple
 
 h2. Creating Users
 
+*...GENERATE USER MODEL, CONTROLLER, VIEWS...*
+
 h2. Deploying our Application
+
+Finally, our basic blog has been built and we should deploy our application so the world can check it out! The easiest way to do this quickly and for free is to use a service such as Heroku. Let's deploy our application to Heroku right now.
+
+...DEPLOY TO HEROKU...
