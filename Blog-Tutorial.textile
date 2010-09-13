@@ -66,8 +66,7 @@ Now the padrino project has been generated, the database has been configured and
 
 You should see no errors and the terminal should output:
 
-<pre><code>
-=> Located unlocked Gemfile for development
+<pre><code>=> Located unlocked Gemfile for development
 => Padrino/0.9.1 has taken the stage development on port 3000
 >> Thin web server (v1.2.5 codename This Is Not A Web Server)
 >> Maximum connections set to 1024
