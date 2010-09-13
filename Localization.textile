@@ -42,7 +42,7 @@ p. you get
 
 pre. => "Bar"
 
-h2. Translate Models
+h2. Translate Models (ActiveRecord)
 
 p. Translate models with Padrino require few seconds because we have a builtin _rake task_ for that!
 
@@ -63,7 +63,7 @@ pre. I18n.locale = :it
 
 p. running this task
 
-pre. padrino rake locale:models
+pre. padrino rake ar:translate
 
 p. will be created a file in /app/locale/models/account/it.yml containing:
 
