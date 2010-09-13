@@ -101,9 +101,46 @@ h2. Site Layout
 
 Now that the application has been properly configured and the server has been started, let's create a few basic styles and define a layout to prepare the application for continued development.
 
-*...STYLESHEET...*
+p. Padrino folder structure mimics the most known rails one (to make some well known example): you will find a default public/images folder, a public/stylesheets folder  and a public/javascripts folder.
+For our sample blog project, we are going to use "960 gs":http://960.gs/ (for css) and "jquery":http://jquery.com/ (for javascript).
+So, let's start things off by copying the 960 gs default files (960.css, text.css, reset.css) to our public/stylesheets folder. We have chosen to use 960 gs for our sample blog application, but we could have chosen blueprint instead, or another framework (with padrino you are not limited to CSS but you can also work with SASS out of the box if you prefer). Let's move on by adding jquery (jquery.min.js)  to our public/javascripts folder, and finishing by creating a basic application.haml layout file in our views/layouts folder and some application.css file, used to style our blog into our public/stylesheets folder.
+I've added the references to those files to this "gist":http://gist.github.com/327734, both of them are a "stripped" out version of the original files you can find in the padrino "test-app":http://github.com/padrino/test-app.
 
-*...LAYOUT include javascript...*
+p. Two important things to note while taking a look at the head section of our application.haml layout file: 
+
+pre. =stylesheet_link_tag 'reset', 'application', 'text', '960'
+
+p. The above line will include all our css files located in public/stylesheets.
+
+pre. =javascript_include_tag "jquery.min"
+
+p. This other line of code will include all our js files located in public/javascripts.
+
+p. Even with javascript, we are not limited to the use of jquery, but we could have chosen to use prototype instead, or any another js framework: we can insert our blog related js in an application.js file in public/javascripts and include it like so:
+
+pre. =javascript_include_tag "jquery.min", "application"
+
+p. The next important thing is the #main= yield statement in our application.haml file. Since we will soon add some controllers and models to our blog application, we can edit our app.rb file
+
+<pre> # app/app.rb
+class SampleBlog < Padrino::Application
+  configure do
+     # ...
+  end
+
+  get "/" do
+    #this will render our index page
+    render :index
+  end
+end
+</pre>
+
+p. and add a new default index.haml file to our views:
+
+pre. #app/views/index.haml
+%p="index page"
+
+p. we can now start padrino and point our browser to http://localhost:3000 to see our styled blog index page.
 
 h2. Creating Posts
 
