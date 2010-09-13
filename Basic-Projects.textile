@@ -1,12 +1,12 @@
-p. Before start see [[Installation]] instructions
+p. Before starting here, make sure to see the [[Installation]] instructions.
 
 h2. Basic Project
 
-p. Generates a new padrino project using rspec and haml (without database adapters).
+p. Generates a new padrino project using defaults and no database adapters.
 
-pre. padrino-gen project my_project
+pre. padrino-gen project my_project # defaults to using rspec and haml 
 
-p. You are free to choose from several different mocking, testing, rendering, orm, and javascript solutions (please refer to the [[Generators]]).
+p. Padrino has support for many different mocking, testing, rendering, orm, and javascript solutions (please refer to the [[Generators]]).
 
 h2. Basic Project (accessing some database)
 
