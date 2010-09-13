@@ -6,10 +6,6 @@ p. And install only latest:
 
 pre. $ gem install bundler
 
-p. Then we need to install our server handler one of (thin mongrel or webrich) for me:
-
-pre. $ gem install thin
-
 p. We also need extlib *or* activesupport, ActiveRecord need ActiveSupport and DataMapper ExtLib so if have one of them you don't need to install these dependencies otherwise if you will never use a orm chose one of:
 
 pre. $ gem install extlib
