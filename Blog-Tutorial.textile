@@ -41,7 +41,7 @@ Now, let us examine the <tt>config/database.rb</tt> file to make sure the databa
 
 Let us also setup a simple default route in our application. Let's go into the <tt>app/app.rb</tt> file and enter the following default route:
 
-<pre><code>
+<pre><code># app/app.rb
 class SampleBlog < Padrino::Application
   configure do
      # ...
