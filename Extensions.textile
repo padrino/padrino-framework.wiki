@@ -1,5 +1,7 @@
 p. Extensions provide helper or class methods for Sinatra/Padrino applications. See "here":http://www.sinatrarb.com/extensions-wild.html for more informations.
 
+p. We have also some 3rd party extension (ex: for ActiveRecord/MongoMapper/DataMapper etc..) useful for web developer.
+
 h2. Usage
 
 p. If the extension is a gem put it in +Gemfile+ otherwise create a file under your +lib+ directory.
