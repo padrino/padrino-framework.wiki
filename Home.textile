@@ -8,7 +8,7 @@ Here is a list of major functionality Padrino provides on top of Sinatra:
 
 | Agnostic         | Full support for many popular testing, templating, mocking, and data storage tools. |
 | Generators     | Create Padrino applications, models, controllers i.e: <tt>padrino-gen project</tt>.  |
-| MultiApp         | Unlike other ruby frameworks, principally designed for mounting multiple apps. |
+| Mountable       | Unlike other ruby frameworks, principally designed for mounting multiple apps. |
 | Routing           | Full url named routes, named params, respond_to support, before/after filter support. |
 | Tag Helpers    | View helpers such as: <tt>tag</tt>, <tt>content_tag</tt>, <tt>input_tag</tt>. |
 | Asset Helpers | View helpers such as: <tt>link_to</tt>, <tt>image_tag</tt>, <tt>javascript_include_tag</tt>. |
