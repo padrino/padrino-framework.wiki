@@ -24,7 +24,7 @@ pre. $ padrino-gen app -h
 p. You will see some like this:
 
 pre. Usage:
-  padrino-gen project [name] [options]
+  padrino-gen app [name] [options]
 
 pre. Options:
   -t, [--test=TEST]          # The testing framework component (bacon, shoulda, rspec, testspec, riot, none)
