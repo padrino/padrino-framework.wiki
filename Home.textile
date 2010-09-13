@@ -13,3 +13,7 @@ h2. Stauts
 p. At the moment Padrino it's not full ready for production, but we plain that for version *1.0.0*  so please help us in testing and patching!
 
 h2. Links
+
+| Official web site | "http://padrino.github.com":http://padrino.github.com |
+| Api | "http://padrino.github.com/api":http://padrino.github.com/api |
+| Twitter | "http://www.twitter.com/padrinorb":http://www.twitter.com/padrinorb |
