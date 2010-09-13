@@ -1,8 +1,8 @@
 h1. Overview
 
-Padrino has a beautiful Ajax Admin, with these fatures:
+Padrino has a beautiful Ajax Admin, with these features:
 
-Orm Agnostic:: Adapters for datamapper, activerecord, mongomapper, couchdb (now only: datamapper and activerecord)
+ORM Agnostic:: Adapters for datamapper, activerecord, mongomapper, couchdb (now only: datamapper and activerecord)
 Authentication:: Support for Account authentication, Account Permission managment
 Scaffold:: You can simply create a new "admin interface" simply providing a Model
 Ajax Uploads:: You can upload file, manage them and attach them to any model in a quick and simple way (coming soon)
@@ -30,7 +30,7 @@ For create a new "scaffold" you need to provide only a Model for them like:
 
 
 <pre><code>fun-test$ padrino-gen model post --skip-migration // edit your post.rb model and add some fields
-  fun-test$ padrino-gen rake dm:auto:migrate
+  fun-test$ padrino rake dm:auto:migrate
   fun-test$ padrino-gen admin_page Post
   fun-test$ padrino start // and go to yourserver.local/admin</code></pre>
 
