@@ -18,7 +18,7 @@ h2. Basic Project with Database Adapters
 p. By default we assume that you do not use any orm so:
 
 pre. padrino-gen project your_project -d activerecord # Use ActiveRecord 
-padrino-gen project your_project -d datamapper   # Use ActiveRecord 
+padrino-gen project your_project -d datamapper   # Use Datamapper 
 padrino-gen project your_project -d mongomapper  # Use MongoMapper
 padrino-gen project your_project -d sequel       # Use Sequel
 padrino-gen project your_project -d couchdb      # Use CouchDB
