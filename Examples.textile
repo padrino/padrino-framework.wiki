@@ -1,0 +1,4 @@
+Padrino is a relatively new framework, but many coders agree the best way to get familiar with a framework is to see examples of existing applications. Soon, we hope to compile a list of open-source applications developed using Padrino. Below is the current list of known open-source Padrino applications.
+
+|_. Name  |_. Purpose   |_. In Production |_. Author   |
+| "test-app":http://github.com/padrino/test-app | Sample padrino blog        | No                     | Padrino Team        |
