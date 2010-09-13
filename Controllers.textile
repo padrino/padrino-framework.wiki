@@ -157,7 +157,7 @@ If need be the parent resource can also be specified on inline routes in additio
 SimpleApp.controllers :product, :parent => :user do
   get :index, :parent => :project do
    # url is generated as "/user/#{params[:user_id]}/project/#{params[:product_id]}/product"
-   # url_for(:product, :index, :user_id => 5, :product_id => 8) => "/user/5/project/8/product"
+   # url(:product, :index, :user_id => 5, :product_id => 8) => "/user/5/project/8/product"
   end
 end
 </code></pre>
