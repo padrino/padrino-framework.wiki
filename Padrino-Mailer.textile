@@ -57,25 +57,25 @@ A few variations are shown below for completeness.
 If we want to attach files to our email:
 
 <pre><code># app/mailers/sample_mailer.rb
-  class SampleMailer < Padrino::Mailer::Base
-    def attachment_email(name, user_email_address)
-      from 'admin@site.com'
-      to user_email_address
-      # ...
-      attachments { "foo.zip" => File.read("path/to/foo.zip"), "file.txt" => "this is a text file!" }
-    end
+class SampleMailer < Padrino::Mailer::Base
+  def attachment_email(name, user_email_address)
+    from 'admin@site.com'
+    to user_email_address
+    # ...
+    attachments { "foo.zip" => File.read("path/to/foo.zip"), "file.txt" => "this is a text file!" }
   end
+end
 </code></pre>
 
 or perhaps we want to have a short body without the need for a template file:
 
 <pre><code># app/mailers/sample_mailer.rb
-  class SampleMailer < Padrino::Mailer::Base
-    def short_email(name, user_email_address)
-      from 'admin@site.com'
-      to user_email_address
-      subject 'Welcome to the site!'
-      body    "This is a short body defined right in the mailer itself"
-    end
+class SampleMailer < Padrino::Mailer::Base
+  def short_email(name, user_email_address)
+    from 'admin@site.com'
+    to user_email_address
+    subject 'Welcome to the site!'
+    body    "This is a short body defined right in the mailer itself"
   end
+end
 </code></pre>
