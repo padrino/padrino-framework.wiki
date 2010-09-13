@@ -1,17 +1,12 @@
 h1. Overview
 
-This component provides a great deal of view helpers related to html markup generation.
-There are helpers for generating tags, forms, links, images, and more. Most of the basic
-methods should be very familiar to anyone who has used rails view helpers.
+This component provides a great deal of view helpers related to html markup generation. There are helpers for generating tags, forms, links, images, and more. Most of the basic methods should be very familiar to anyone who has used rails view helpers.
 
 h1. Output Helpers
 
-Output helpers are a collection of important methods for managing, capturing and displaying output
-in various ways and is used frequently to support higher-level helper functions. There are
-three output helpers worth mentioning: <tt>content_for</tt>, <tt>capture_html</tt>, and <tt>concat_content</tt> 
+Output helpers are a collection of important methods for managing, capturing and displaying output in various ways and is used frequently to support higher-level helper functions. There are three output helpers worth mentioning: <tt>content_for</tt>, <tt>capture_html</tt>, and <tt>concat_content</tt>
 
-The content_for functionality supports capturing content and then rendering this into a different place
-such as within a layout. One such popular example is including assets onto the layout from a template:
+The content_for functionality supports capturing content and then rendering this into a different place such as within a layout. One such popular example is including assets onto the layout from a template:
 
 <pre><code># app/views/site/index.erb
 ...
@@ -33,12 +28,9 @@ Added to a template, this will capture the includes from the block and allow the
 ...
 </code></pre>
 
-This will automatically insert the contents of the block (in this case a stylesheet include) into the 
-location the content is yielded within the layout.
+This will automatically insert the contents of the block (in this case a stylesheet include) into the location the content is yielded within the layout.
 
-The capture_html and the concat_content methods allow content to be manipulated and stored for use in building
-additional helpers accepting blocks or displaying information in a template. One example is the use of
-these in constructing a simplified 'form_tag' helper which accepts a block.
+The capture_html and the concat_content methods allow content to be manipulated and stored for use in building additional helpers accepting blocks or displaying information in a template. One example is the use of these in constructing a simplified 'form_tag' helper which accepts a block.
 
 <pre><code># form_tag '/register' do ... end
 def form_tag(url, options={}, &block)
@@ -48,9 +40,7 @@ def form_tag(url, options={}, &block)
 end
 </code></pre> 
 
-This will capture the template body passed into the form_tag block and then append the content
-to the template through the use of <tt>concat_content</tt>. Note have been built to work for both haml and erb 
-templates using the same syntax.
+This will capture the template body passed into the form_tag block and then append the content to the template through the use of <tt>concat_content</tt>. Note have been built to work for both haml and erb templates using the same syntax.
 
 The list of defined helpers in the 'output helpers' category:
 
@@ -73,19 +63,17 @@ The list of defined helpers in the 'output helpers' category:
 
 h1. Tag Helpers
 
-Tag helpers are the basic building blocks used to construct html 'tags' within a view template. There
-are three major functions for this category: <tt>tag</tt>, <tt>content_tag</tt> and <tt>input_tag</tt>.
+Tag helpers are the basic building blocks used to construct html 'tags' within a view template. There are three major functions for this category: <tt>tag</tt>, <tt>content_tag</tt> and <tt>input_tag</tt>.
 
-The tag and content_tag are for building arbitrary html tags with a name and specified options. If
-the tag contains 'content' within then <tt>content_tag</tt> is used. For example:
+The tag and content_tag are for building arbitrary html tags with a name and specified options. If the tag contains 'content' within then <tt>content_tag</tt> is used. For example:
 
 <pre><code>tag(:br, :style => ‘clear:both’) => <br style="clear:both" />
-  content_tag(:p, "demo", :class => ‘light’) => <p class="light">demo</p></code></pre>
+content_tag(:p, "demo", :class => ‘light’) => <p class="light">demo</p></code></pre>
   
 The input_tag is used to build tags that are related to accepting input from the user:
 
 <pre><code>input_tag :text, :class => "demo" => <input type='text' class='demo' />
-  input_tag :password, :value => "secret", :class => "demo"</code></pre>
+input_tag :password, :value => "secret", :class => "demo"</code></pre>
   
 Note that all of these accept html options and result in returning a string containing html tags.
 
@@ -153,7 +141,7 @@ h1. Form Helpers
 Form helpers are the 'standard' form tag helpers you would come to expect when building forms. A simple
 example of constructing a non-object form would be:
 
-<pre><code>
+<pre><code># app/views/example.haml
 - form_tag '/destroy', :class => 'destroy-form', :method => 'delete' do
   = flash_tag(:notice)
   - field_set_tag do
@@ -231,7 +219,7 @@ using a simple, intuitive syntax.
 
 A form_for using these basic fields might look like:
 
-<pre><code>
+<pre><code># app/views/example.haml
 - form_for @user, '/register', :id => 'register' do |f|
   = f.error_messages
   %p
@@ -305,7 +293,8 @@ There is also an additional StandardFormBuilder which builds on the abstract fie
 
 A form_for using these standard fields might be:
 
-<pre><code>- form_for @user, '/register', :id => 'register' do |f|
+<pre><code># app/views/example.haml
+- form_for @user, '/register', :id => 'register' do |f|
     = f.error_messages
     = f.text_field_block :name, :caption => "Full name"
     = f.text_field_block :email
@@ -316,11 +305,13 @@ A form_for using these standard fields might be:
 
 and would generate this html (with each input contained in a paragraph and containing a label):
 
-<pre><code><form id="register" action="/register" method="post">
-    <p><label for="user_name">Full name: </label><input type="text" id="user_name" name="user[name]"></p>
+<pre><code># app/views/example.haml
+<form id="register" action="/register" method="post">
+  <p><label for="user_name">Full name: </label><input type="text" id="user_name" name="user[name]"></p>
     ...omitted...
-    <p><input type="submit" value="Create" class="button"></p>
-  </form></code></pre>
+  <p><input type="submit" value="Create" class="button"></p>
+</form>
+</code></pre>
 
 The following are fields provided by StandardFormBuilder that can be used within a form_for or fields_for:
 
@@ -353,17 +344,22 @@ class MyCustomFormBuilder < AbstractFormBuilder
   #
   # We also have access to self.field_types => [:text_field, :text_area, ...]
   # In addition, we have access to all the existing field tag helpers (text_field, hidden_field, file_field, ...)
-end</code></pre>
+end
+</code></pre>
 
 Once a custom builder is defined, any call to form_for can use the new builder:
 
-<pre><code>- form_for @user, '/register', :builder => 'MyCustomFormBuilder', :id => 'register' do |f|
-  ...fields here...</code></pre>
+<pre><code>
+- form_for @user, '/register', :builder => 'MyCustomFormBuilder', :id => 'register' do |f|
+  ...fields here...
+</code></pre>
 
 The form builder can even be made into the default builder when form_for is invoked:
 
-<pre><code># anywhere in the Padrino or Sinatra application
-set :default_builder, 'MyCustomFormBuilder'</code></pre>
+<pre><code>
+# anywhere in the Padrino or Sinatra application
+set :default_builder, 'MyCustomFormBuilder'
+</code></pre>
 
 And there you have it, a fairly complete form builder solution for Padrino (and Sinatra). 
 I hope to create or merge in an even better 'default' form_builder in the near future.
@@ -456,7 +452,8 @@ This works as you would expect and also supports the collection counter inside t
 
 <pre><code># /views/photo/_item.haml
 # Access to collection counter with <partial_name>_counter i.e item_counter
-# Access the object with the partial_name i.e item</code></pre>
+# Access the object with the partial_name i.e item
+</code></pre>
   
 The list of defined helpers in the 'render helpers' category:
 
