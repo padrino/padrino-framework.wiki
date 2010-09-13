@@ -9,6 +9,7 @@ This is just a collection of links (news, blogs, etc) that mention Padrino and n
 * "Ruby5":http://ruby5.envylabs.com/episodes/64-episode-62-march-26-2010
 * "coryodaniel":http://coryodaniel.com/index.php/tag/padrino/
 * "ivercore":http://blog.ivercore.com/2010/03/what-a-difference-a-week-makes/
+* "Ramaze vs Padrino benchmarks":http://ramblings.gibberishcode.net/archives/ramaze-vs-padrino-benchmarks/82
 
 Other languages:
 
