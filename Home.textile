@@ -48,11 +48,11 @@ pre. $ padrino-gen app blog -d activerecord -e haml
 
 p. Install all project dependencies:
 
-pre. $ bundle install
+pre. $ cd blog
+blog$ bundle install
 
 p. Launch padrino server:
 
-pre. $ cd blog
 blog$ padrino start
 
 p. That's all!
