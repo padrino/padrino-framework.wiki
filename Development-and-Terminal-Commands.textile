@@ -1,35 +1,3 @@
-h1. Gemfile Dependency Resolution
-
-Padrino has native support for <tt>bundler</tt> and the Gemfile system. If your Padrino application was generated with <tt>padrino-gen</tt>, a Gemfile has already been created for your application. This file will contain a list of all the dependencies for our application.
-
-<pre><code># /Gemfile
-source 'http://gemcutter.org'
-gem 'sinatra',   :require => 'sinatra/base'
-gem 'rack-flash'
-</code></pre>
-
-This manifest file uses the standard <tt>bundler</tt> gem syntax of which details can be found in the "Bundler README":http://github.com/wycats/bundler.
-
-This gem allows us to place all our dependencies into a single file. Padrino will then automatically require all necessary files (if they exist on the system). 
-
-If the dependencies are not on the system, you can automatically vendor all necessary gems using the <tt>bundle install</tt> command within the application root. Note that this is all possible without any further effort than adding the Gemfile (or having this generated automatically with generators explained later).
-
-h1. Auto Load Paths
-
-Padrino also intelligently supports requiring useful files within your application automatically and provides functionality for easily splitting up your application into separate files. Padrino automatically requires <tt>config/database.rb</tt> as a convention for establishing database connection. Also, any files within the <tt>lib</tt> folder will be required automatically by Padrino.
-
-This is powered by the fact that Padrino will automatically load (and reload) any directory patterns within the 'load path'. Additional directory patterns can be added to the load path as needed by simply appending to the <tt>load_paths</tt> within your application:
-
-<pre><code># app.rb
-class SimpleApp < Padrino::Application
-  load_paths << ["app/special/*.rb", "some_file.rb"]
-end
-</code></pre>
-
-This will instruct Padrino to autoload these files (and reload them when changes are detected). By default, the load path contains certain paths known to contain important files such as controllers, mailers, models, urls, and helpers. 
-
-Initializers are automatically required and 'registered' during the application startup process. Note that the name of the module must be the name of the file appended with 'Initializer' (i.e sample.rb => SampleInitializer)
-
 h1. Application Logging
 
 Padrino also supports robust logging capabilities. By default, logging information will go to the STDOUT in development (for use in a console) and in an environment-specific log file <tt>log/development.log</tt> in test and production environments.
@@ -95,6 +63,38 @@ Now you can run simple_demo.rb with:
 <pre><code>$ ruby simple_demo.rb</code></pre>
 
 Browse http://localhost:3000 edit your file and refresh your page for see changes!
+
+h1. Gemfile Dependency Resolution
+
+Padrino has native support for <tt>bundler</tt> and the Gemfile system. If your Padrino application was generated with <tt>padrino-gen</tt>, a Gemfile has already been created for your application. This file will contain a list of all the dependencies for our application.
+
+<pre><code># /Gemfile
+source 'http://gemcutter.org'
+gem 'sinatra',   :require => 'sinatra/base'
+gem 'rack-flash'
+</code></pre>
+
+This manifest file uses the standard <tt>bundler</tt> gem syntax of which details can be found in the "Bundler README":http://github.com/wycats/bundler.
+
+This gem allows us to place all our dependencies into a single file. Padrino will then automatically require all necessary files (if they exist on the system). 
+
+If the dependencies are not on the system, you can automatically vendor all necessary gems using the <tt>bundle install</tt> command within the application root. Note that this is all possible without any further effort than adding the Gemfile (or having this generated automatically with generators explained later).
+
+h1. Auto Load Paths
+
+Padrino also intelligently supports requiring useful files within your application automatically and provides functionality for easily splitting up your application into separate files. Padrino automatically requires <tt>config/database.rb</tt> as a convention for establishing database connection. Also, any files within the <tt>lib</tt> folder will be required automatically by Padrino.
+
+This is powered by the fact that Padrino will automatically load (and reload) any directory patterns within the 'load path'. Additional directory patterns can be added to the load path as needed by simply appending to the <tt>load_paths</tt> within your application:
+
+<pre><code># app.rb
+class SimpleApp < Padrino::Application
+  load_paths << ["app/special/*.rb", "some_file.rb"]
+end
+</code></pre>
+
+This will instruct Padrino to autoload these files (and reload them when changes are detected). By default, the load path contains certain paths known to contain important files such as controllers, mailers, models, urls, and helpers. 
+
+Initializers are automatically required and 'registered' during the application startup process. Note that the name of the module must be the name of the file appended with 'Initializer' (i.e sample.rb => SampleInitializer)
 
 h1. Terminal Commands
 
