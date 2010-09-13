@@ -18,7 +18,7 @@ p. Download and translate these files:
 * "padrino-admin.yml":http://github.com/padrino/padrino-framework/raw/master/padrino-admin/lib/padrino-admin/locale/admin/en.yml
 * "padrino-admin-extjs.yml":http://github.com/padrino/padrino-framework/raw/master/padrino-admin/lib/padrino-admin/locale/extjs/en.yml
 * "padrino-admin-orm.yml":http://github.com/padrino/padrino-framework/raw/master/padrino-admin/lib/padrino-admin/locale/orm/en.yml
-* "padrino-helper":http://github.com/padrino/padrino-framework/raw/master/padrino-helpers/lib/padrino-helpers/locale/en.yml
+* "padrino-helper.yml":http://github.com/padrino/padrino-framework/raw/master/padrino-helpers/lib/padrino-helpers/locale/en.yml
 
 p. zip your files and send it to "padrinorb@gmail.com":mailto:padrinorb@gmail.org
 
