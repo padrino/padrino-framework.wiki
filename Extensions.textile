@@ -6,7 +6,7 @@ To find extensions and tools for padrino, remember that Padrino is compatible wi
 * "Sinatra Wild Extensions":http://www.sinatrarb.com/extensions-wild.html
 * "Sinatra in the Wild":http://www.sinatrarb.com/wild.html
 
-Also be sure to check out the recipes for padrino which hook up common and useful extensions as well (not yet available). Even though they cannot be applied in latest padrino yet, they are good examples of which tools you can integrate:
+Also be sure to check out the "recipes":http://github.com/padrino/padrino-recipes for padrino which hook up common and useful extensions as well. Even though they cannot be applied in latest padrino yet, they are good examples of which tools you can integrate:
 
 * "Padrino Recipes":http://github.com/padrino/padrino-recipes
 
