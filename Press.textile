@@ -4,7 +4,7 @@ This is just a collection of links (news, blogs, etc) that mention Padrino and n
 * "JaxEnter":http://jaxenter.com/get-more-features-for-sinatra-10789.html
 * "HackerNews":http://news.ycombinator.com/item?id=1235078
 * "Ivosabev":http://ivosabev.com/padrino-the-godfather-of-sinatra/
-* "MarkCipolla": http://markcipolla.com/code/padrino/
+* "MarkCipolla":http://markcipolla.com/code/padrino/
 
 Other languages:
 
