@@ -1,7 +1,7 @@
 Padrino is a framework which builds on the existing functionality of Sinatra and provides a variety of additional tools and helpers to extend the foundation. This README and Padrino documentation in general will focus on the enhancements to the core Sinatra functionality. To use Padrino, one should be familiar with the basic usage of Sinatra itself. Resources for Sinatra are listed below:
 
-* "Sinatra Introduction":[http://www.sinatrarb.com/intro.html]
-* "Sinatra Book":[http://www.sinatrarb.com/book.html]
-* "Sinatra Github Repo":[http://github.com/sinatra/sinatra]
+* "Sinatra Introduction":http://www.sinatrarb.com/intro.html
+* "Sinatra Book":http://www.sinatrarb.com/book.html
+* "Sinatra Github Repo":http://github.com/sinatra/sinatra
 
 Once you have a solid understanding of Sinatra then congratulations you also understand the simplest usage of Padrino. This is because Padrino is a super-set of Sinatra. Feel free to checkout the [[Home]] page or the [[Getting Started|Basic Projects]] guide to learn about what Padrino can provide to you application.
