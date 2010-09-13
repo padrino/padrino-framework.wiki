@@ -13,3 +13,4 @@ h2. Extension List
 | Auto Locale | Set for you I18n.locale parsing path_info | "gist":http://gist.github.com/308919#file_auto_locale.rb |
 | Locale | Translate for you ActiveRecord attributes | "gist":http://gist.github.com/308915#file_locale.rb |
 | Permalink | Generate for you with ActiveRecord a permalink for your field | "gist":http://gist.github.com/308928#file_permalink.rb |
+| Flash | Help you with cookie sessions with swfupload | "gist":http://gist.github.com/313322#file_flashmiddleware.rb |
