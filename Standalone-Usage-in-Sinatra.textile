@@ -1,6 +1,6 @@
 h2. Introduction
 
-Padrino is by default a full-stack framework which provides a large number of enhancements to Sinatra and uses a new base application Padrino::Application. However, there are clearly times when even Padrino itself is far too 'heavyweight' for an application. 
+Padrino is by default a full-stack framework which provides a large number of enhancements to Sinatra and uses a new base application <tt>Padrino::Application</tt>. However, there are clearly times when even Padrino itself is far too 'heavyweight' for an application. 
 
 In these instances, the ideal situation would be to cherry-pick individual enhancements and use them in your existing Sinatra application. Fortunately, Padrino is committed to allowing you to do exactly that! Each major component within Padrino can be used in isolation and applied to an existing Sinatra application. This guide will walk you through that process for each component.
 
