@@ -93,12 +93,12 @@ The list of defined helpers in the 'tag helpers' category:
 
 * <tt>tag(name, options={})</tt>
 ** Creates an html tag with the given name and options
-** <tt>tag(:br, :style => 'clear:both')</tt> => <br style="clear:both" />
-** <tt>tag(:p, :content => "demo", :class => 'large')</tt> => <p class="large">demo</p>
+** <tt>tag(:br, :style => 'clear:both')</tt> => @<br style="clear:both" />@
+** <tt>tag(:p, :content => "demo", :class => 'large')</tt> => @<p class="large">demo</p>@
 * <tt>content_tag(name, content, options={})</tt>
 ** Creates an html tag with given name, content and options
-** <tt>content_tag(:p, "demo", :class => 'light')</tt> => <p class="light">demo</p>
-** <tt>content_tag(:p, :class => 'dark') { ...content... }</tt> => <p class="dark">...content...</p>
+** <tt>content_tag(:p, "demo", :class => 'light')</tt> => @<p class="light">demo</p>@
+** <tt>content_tag(:p, :class => 'dark') { ...content... }</tt> => @<p class="dark">...content...</p>@
 * <tt>input_tag(type, options = {})</tt>
 ** Creates an html input field with given type and options
 ** <tt>input_tag :text,     :class => "demo"</tt>
