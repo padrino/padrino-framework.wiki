@@ -62,7 +62,7 @@ class SampleMailer < Padrino::Mailer::Base
     from 'admin@site.com'
     to user_email_address
     # ...
-    attachments { "foo.zip" => File.read("path/to/foo.zip"), "file.txt" => "this is a text file!" }
+    attachments { "foo.zip" => File.read("path/to/foo.zip"), "file.txt" => "text file!" }
   end
 end
 </code></pre>
