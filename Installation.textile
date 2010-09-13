@@ -2,10 +2,10 @@ h2. Requirements:
 
 p. If you have installed Bundler <=0.8, please refer to the "Upgrading from Bundler 0.8 to 0.9 and above" section on the official bundler github page ("http://github.com/carlhuda/bundler":http://github.com/carlhuda/bundler), and remove it from your system:
 
-pre. sudo gem uninstall bundler -a      #if you have bundler <=0.8 uninstall it first
-sudo gem install bundler           #Install Bundler
-sudo gem install extlib            #Install Extlib (needed for DataMapper)
-sudo gem install activesupport     #Install ActiveSupport (needed for ActiveRecord)
+pre. sudo gem uninstall bundler -a      # if you have bundler <=0.8 uninstall it first
+sudo gem install bundler           # Install Bundler
+sudo gem install extlib            # Install Extlib (needed for DataMapper)
+sudo gem install activesupport     # Install ActiveSupport (needed for ActiveRecord, MongoMapper)
 
 You can choose to install both Extlib and ActiveSupport or only one of those, according to your taste: install Extlib if you want to use DataMapper, or activesupport if you plan to use ActiveRecord instead.
 
