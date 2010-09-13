@@ -37,7 +37,7 @@ end
 
 h2. Padrino Routing
 
-You can check out the details of the routing system in the [[Routing|Controllers]] guide. To register this mailer within your Sinatra application:
+You can check out the details of the routing system in the [[Routing|Controllers]] guide. To register the routing and controller functionality within your Sinatra application:
 
 <pre><code># app.rb
 require 'sinatra/base'
@@ -45,10 +45,35 @@ require 'padrino-core/application/routing'
 
 class Application < Sinatra::Base
   register Padrino::Routing
+
+  get :demo, :map => "/example" do
+     # accessed with url_for(:demo)
+  end
+
+  get :show, :with => :id do
+    # accessed with url_for(:show, :id => 5)
+    # url is generated as '/show/:id'
+  end
 end
 </code></pre>
 
 *Note* that the routing features depend on the @Usher@ gem being installed.
+
+h2. Padrino Rendering
+
+Padrino enhances the Sinatra 'render' method to have support for automatic template engine detection, among other more advanced features.
+
+<pre><code># app.rb
+require 'sinatra/base'
+require 'padrino-core/application/rendering'
+
+class Application < Sinatra::Base
+  register Padrino::Rendering
+
+  get('/')  { render 'example/demo' } # Auto-renders 'views/example/demo.haml' 
+  get('/demo') { render :haml, 'example/demo' } # Renders 'views/example/demo.haml' 
+end
+</code></pre>
 
 h2. Padrino Cache
 
