@@ -37,9 +37,26 @@ The following important directories are also generated:
 * <tt>public</tt> - This is where images, stylesheets and javascripts should be stored.
 * <tt>test</tt> - This is where your model and controller tests should be stored. 
 
+Now, let us examine the <tt>config/database.rb</tt> file to make sure the database connection settings are correct. For now, the defaults are OK for this tutorial. A sqlite3 database will be used that is stored inside <tt>db/development.db</tt>.
+
 h2. Admin Dashboard Setup
 
-*...INFO ON ADMIN DASHBOARD...*
+Next, this is a good time to setup the Padrino Admin panel which allows us to easily view, search and modify our data for this project. Let's go to the console and type:
+
+<pre><code>$ padrino-gen admin</code></pre>
+
+This will create the admin sub-application within your project and mount it within the <tt>config/apps.rb</tt> file. The output of this command can be viewed in "this gist":http://gist.github.com/314328 file.
+
+Now, we should follow the instructions and create our database, run our migrations and run the seed tasks which has been generated in <tt>db/seeds.rb</tt>. Go to the terminal and run:
+
+<pre><code>$ padrino rake ar:create
+$ padrino rake ar:migrate
+$ padrino rake seed
+</code></pre>
+
+During this process, you will be prompted to enter an email and password to use for the admin dashboard. Be sure to remember this for use later in development.
+
+To read more about this admin panel, check out the [[Admin Panel Guide|Padrino Admin]].
 
 h2. Booting Padrino
 
