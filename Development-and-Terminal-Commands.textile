@@ -10,7 +10,7 @@ gem 'rack-flash'
 </code></pre>
 
 This manifest file uses the standard <tt>bundler</tt> gem syntax of which details can be found in the
-"Bundler README":"http://github.com/wycats/bundler".
+"Bundler README":http://github.com/wycats/bundler.
 
 This gem allows us to place all our dependencies into a single file. Padrino will then automatically require
 all necessary files (if they exist on the system). 
