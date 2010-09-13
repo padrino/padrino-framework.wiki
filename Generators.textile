@@ -69,8 +69,6 @@ h2. Choose root
 
 pre. padrino-gen app yourapp -r /usr/local/padrino
 
-h3. example:
-
 p. This will create a new padrino app in /usr/local/padrino/yourapp
 
 h2. Use Padrino from some git cloned repo
