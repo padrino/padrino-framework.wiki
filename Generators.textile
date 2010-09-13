@@ -1,4 +1,11 @@
-p. Padrino comes with a series of handy generators for:
+p. Padrino comes with a series of handy generators. Here a summary of our components:
+
+|_. Component   |_. Default  |_. Other options                              |
+| test          | rspec       | bacon, shoulda, testspec, riot               |
+| renderer      | haml        | erb                                          |
+| mock          | none        | rr                                           |
+| script        | none        | prototype, rightjs                           |
+| orm           | none        | mongomapper, activerecord, sequel, couchrest |
 
 h2. Sub Apps
 
