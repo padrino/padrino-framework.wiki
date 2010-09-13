@@ -1,6 +1,6 @@
 p. Padrino comes with a series of handy generators for 
 
-h2. Mocking:
+h2. Mocking
 
 pre. padrino-gen app yourapp  -m, [--mock=MOCK]     # Default: mocha
 # The mocking library component (mocha, rr, none)                                        
