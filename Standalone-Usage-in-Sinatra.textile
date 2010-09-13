@@ -48,7 +48,7 @@ class Application < Sinatra::Base
 end
 </code></pre>
 
-Note that the routing features depend on the @Usher@ gem being installed.
+*Note* that the routing features depend on the @Usher@ gem being installed.
 
 h2. Padrino Cache
 
