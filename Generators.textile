@@ -1,23 +1,17 @@
-p. Padrino provides generator support for quickly creating new Padrino applications. This provides many benefits
-such as constructing the recommended Padrino application structure, auto-generating a Gemfile listing
-all starting dependencies and guidelines provided within the generated files to help orient a new user
-to using Padrino.
+p. Padrino provides generator support for quickly creating new Padrino applications. This provides many benefits such as constructing the recommended Padrino application structure, auto-generating a Gemfile listing all starting dependencies and guidelines provided within the generated files to help orient a new user to using Padrino.
 
-One important feature of the generators is that they were built from the ground up to support a wide variety
-of tools, libraries and gems for use within your padrino application. 
+One important feature of the generators is that they were built from the ground up to support a wide variety of tools, libraries and gems for use within your padrino application. 
 
-This means that Padrino generators do *not* lock you into using any particular database, ORM, testing framework, 
-templating engine or javascript library. In fact, when generating an application you can actually tell 
-Padrino which components you would like to use!
+This means that Padrino generators do *not* lock you into using any particular database, ORM, testing framework, templating engine or javascript library. In fact, when generating an application you can actually tell Padrino which components you would like to use!
 
 The available components and their default options are listed below:
 
-|_. Component   |_. Default  |_. Other options                              |
-| test          | rspec       | bacon, shoulda, testspec, riot               |
-| renderer      | haml    | erb                                          |
-| mock          | none      | rr, mocha                                     |
-| script        | none        | prototype, rightjs, jquery                |
-| orm           | none        | mongomapper, activerecord, datamapper, sequel, couchrest |
+|_. Component   |_. Default  |_. Other options                                         |
+| test                   | rspec        | bacon, shoulda, testspec, riot                 |
+| renderer           | haml          | erb                                                           |
+| mock                | none         | rr, mocha                                                 |
+| script                | none         | prototype, rightjs, jquery                          |
+| orm                   | none        | mongomapper, activerecord, datamapper, sequel, couchrest |
 
 The usage for the project generator is quite simple:
 
@@ -27,9 +21,7 @@ The simplest possible command to generate a base application would be:
 
 pre. $ padrino-gen project demo_project
 
-This would construct a Padrino application DemoApp (which extends from Padrino::Application) 
-inside the folder 'demo_project' at our current path. Inside the application there would be configuration and 
-setup performed for the default components.
+This would construct a Padrino application DemoApp (which extends from Padrino::Application) inside the folder 'demo_project' at our current path. Inside the application there would be configuration and setup performed for the default components.
 
 You can also define specific components to be used:
 
@@ -53,18 +45,13 @@ If not executed manually, the bundling will be performed automatically the first
 Note that this command only has to be performed when the application is first generated or when the Gemfile is modified.
 
 The generator framework within Padrino is extensible and additional components and tools can be added easily.
-This would be achieved through forking our project and reading through the code in <tt>lib/generators/project.rb</tt> and
-the setup instructions inside the relevant files within <tt>lib/generators/components/</tt>. We are happy to accept pull requests
-for additional component types not originally included (although helping us maintain them would also be appreciated).
+This would be achieved through forking our project and reading through the code in <tt>lib/generators/project.rb</tt> and the setup instructions inside the relevant files within <tt>lib/generators/components/</tt>. We are happy to accept pull requests for additional component types not originally included (although helping us maintain them would also be appreciated).
 
 h2. Controller Generator
 
-Padrino provides generator support for quickly creating new controllers within your Padrino application. Note that
-the controller tests are generated specifically tailored towards the testing framework chosen 
-during application generation. 
+Padrino provides generator support for quickly creating new controllers within your Padrino application. Note that the controller tests are generated specifically tailored towards the testing framework chosen during application generation. 
 
-Very important to note that controller generators are intended primarily to work within applications 
-created through the Padrino application generator and that follow Padrino conventions. 
+Very important to note that controller generators are intended primarily to work within applications created through the Padrino application generator and that follow Padrino conventions. 
 
 Using the controller generator is as simple as:
 
@@ -78,9 +65,7 @@ You can also specify desired actions to be added to your controller:
 
 pre. $ padrino-gen controller Admin get:index get:new post:create
 
-The controller generator will then construct the controller file within <tt>app/controllers/admin.rb</tt>
-and also a controller test file at <tt>test/controllers/admin_controller_test.rb</tt> according to the 
-test framework chosen during app generation. A default route will also be generated mapping to name of the controller and the route name. For example:
+The controller generator will then construct the controller file within <tt>app/controllers/admin.rb</tt> and also a controller test file at <tt>test/controllers/admin_controller_test.rb</tt> according to the test framework chosen during app generation. A default route will also be generated mapping to name of the controller and the route name. For example:
 
 pre. $ padrino-gen controller User get:index
 
@@ -94,13 +79,9 @@ This removes all created controller files.
 
 h2. Model Generator
 
-Padrino provides generator support for quickly creating new models within your Padrino application. Note that
-the models (and migrations) generated are specifically tailored towards the ORM component and testing framework
-chosen during application generation. 
+Padrino provides generator support for quickly creating new models within your Padrino application. Note that the models (and migrations) generated are specifically tailored towards the ORM component and testing framework chosen during application generation. 
 
-Very important to note that model generators are intended primarily to work within applications 
-created through the Padrino application generator and that follow Padrino conventions. Using model generators 
-within an existing application not generated by Padrino will likely not work as expected.
+Very important to note that model generators are intended primarily to work within applications created through the Padrino application generator and that follow Padrino conventions. Using model generators within an existing application not generated by Padrino will likely not work as expected.
 
 Using the model generator is as simple as:
 
@@ -130,9 +111,7 @@ h2. Migration Generator
 Padrino provides generator for quickly generating new migrations to change or manipulate the database schema.
 These migrations generated will be tailored towards the ORM chosen when generating the application.
 
-Very important to note that migration generators are intended primarily to work within applications 
-created through the Padrino application generator and that follow Padrino conventions. Using migration generators 
-within an existing application not generated by Padrino will likely not work as expected.
+Very important to note that migration generators are intended primarily to work within applications created through the Padrino application generator and that follow Padrino conventions. Using migration generators within an existing application not generated by Padrino will likely not work as expected.
 
 Using the migration generator is as simple as:
 
@@ -156,8 +135,7 @@ This removes the migration file.
 h2. Mailer Generator
 
 Padrino provides generator support for quickly creating new mailers within your Padrino application.
-Very important to note that mailer generators are intended primarily to work within applications 
-created through the Padrino application generator and that follow Padrino conventions. 
+Very important to note that mailer generators are intended primarily to work within applications created through the Padrino application generator and that follow Padrino conventions. 
 
 Using the mailer generator is as simple as:
 
