@@ -46,7 +46,7 @@ h2. Orm
 
 p. Padrino has rake tasks for +DataMapper+ and +ActiveRecord+ with some *bonus*.
 
-p. *NOTE*: we have +namespace+ for each orm, this because Padrino can mount several apps and an app can use DataMapper another ActiveRecord/MongoMapper/Couch/Sequel. In this way we prevent collisions.
+p. *NOTE*: we have a +namespace+ for each orm, this because Padrino can mount several apps and an app can use DataMapper another ActiveRecord/MongoMapper/Couch/Sequel. In this way we prevent collisions.
 
 h4. ActiveRecord  Tasks:
 
