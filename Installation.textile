@@ -11,6 +11,6 @@ You can choose to install both Extlib and ActiveSupport or only one of those, ac
 
 h2. Install:
 
-p. Install as gem:
+p. Install as a gem:
 
 pre. sudo gem install padrino
