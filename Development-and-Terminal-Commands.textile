@@ -1,7 +1,6 @@
 h1. Gemfile Dependency Resolution
 
-While this is a fully operational Padrino application in itself, let us take a look at Padrino's expanded capabilities. First, 
-we can create Gemfile within the application root. This will contain a list of all the dependencies for our application.
+While this is a fully operational Padrino application in itself, let us take a look at Padrino's expanded capabilities. First, we can create Gemfile within the application root. This will contain a list of all the dependencies for our application.
 
 <pre><code># /Gemfile
 source 'http://gemcutter.org'
@@ -9,26 +8,17 @@ gem 'sinatra',   :require => 'sinatra/base'
 gem 'rack-flash'
 </code></pre>
 
-This manifest file uses the standard <tt>bundler</tt> gem syntax of which details can be found in the
-"Bundler README":http://github.com/wycats/bundler.
+This manifest file uses the standard <tt>bundler</tt> gem syntax of which details can be found in the "Bundler README":http://github.com/wycats/bundler.
 
-This gem allows us to place all our dependencies into a single file. Padrino will then automatically require
-all necessary files (if they exist on the system). 
+This gem allows us to place all our dependencies into a single file. Padrino will then automatically require all necessary files (if they exist on the system). 
 
-If the dependencies are not on the system, you can automatically vendor all necessary gems 
-using the <tt>gem bundle</tt> command within the application root. Note that this is all possible without
-any further effort than adding the Gemfile (or having this generated automatically with generators explained later).
+If the dependencies are not on the system, you can automatically vendor all necessary gems using the <tt>gem bundle</tt> command within the application root. Note that this is all possible without any further effort than adding the Gemfile (or having this generated automatically with generators explained later).
 
 h1. Auto Load Paths
 
-Padrino also intelligently supports requiring useful files within your application automatically and provides
-functionality for easily splitting up your application into separate files. Padrino automatically requires <tt>config/database.rb</tt>
-as a convention for establishing database connection. Also, any files within the <tt>lib</tt> folder will be required 
-automatically by Padrino.
+Padrino also intelligently supports requiring useful files within your application automatically and provides functionality for easily splitting up your application into separate files. Padrino automatically requires <tt>config/database.rb</tt> as a convention for establishing database connection. Also, any files within the <tt>lib</tt> folder will be required automatically by Padrino.
 
-This is powered by the fact that Padrino will automatically load (and reload) any directory patterns within the 'load path'. 
-Additional directory patterns can be added to the load path as needed by simply appending to the <tt>load_paths</tt> 
-within your application:
+This is powered by the fact that Padrino will automatically load (and reload) any directory patterns within the 'load path'. Additional directory patterns can be added to the load path as needed by simply appending to the <tt>load_paths</tt> within your application:
 
 <pre><code># app.rb
 class SimpleApp < Padrino::Application
@@ -161,10 +151,10 @@ project/shared/models
 project/each_app/models
 </code></pre>
 
-This mean that you are free to store for example +models+ where you prefer, if you have two or more apps with same
-models you can use +project+/+shared+/+models+ or +root+/+models+.
+This mean that you are free to store for example @models@ where you prefer, if you have two or more apps with same
+models you can use @project/shared/models@ or @root/models@.
 
-If you have only one app you still use +project+/+app+/+models+ (this is the default padrino-gen choice)
+If you have only one app you still use @project/app/models@(this is the default padrino-gen choice)
 
 Remember that if you need to load other paths you can use:
 
