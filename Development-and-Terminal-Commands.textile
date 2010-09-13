@@ -150,3 +150,27 @@ The last command "padrino rake" look for rake files in:
 In this way you can customize project tasks.
 
 Using these commands can simplify common tasks making development that much smoother.
+
+h1. Special Folders
+
+Padrino load these paths:
+
+<pre><code>project/lib
+  project/models
+  project/shared/lib
+  project/shared/models
+  project/each_app/models
+</code></pre>
+
+This mean that you are free to store for example +models+ where you prefer, if you have two or more apps with same
+models you can use +project+/+shared+/+models+ or +root+/+models+.
+
+If you have only one app you still use +project+/+app+/+models+ (this is the default padrino-gen choice)
+
+Remember that if you need to load other paths you can use:
+
+<pre><code>Padrino.set_load_paths("path/one")</code></pre>
+
+and if you need to load dependencies use:
+
+<pre><code>Padrino.require_dependencies("path/one/**/*.rb")</code></pre>
