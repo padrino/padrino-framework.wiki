@@ -1,0 +1,38 @@
+p. You have two way for use Padrino edge, one using git source in gem file and one using a vendored version.
+
+p. *Git in Gemfile* is suitable for guys that *only* want Padrino’s latest bleeding code.
+
+p. *Path in Gemfile* is recommended for developers because can share their repo & changes between projects.
+
+h2. Git in Gemfile
+
+pre. # Edit Gemfile
+gem 'padrino', :git => "git://github.com/padrino/padrino-framework.git"
+
+p. and from rom console
+
+pre. $ bundle install
+
+h2. Path in Gemfile
+
+pre. $ mkdir /src
+# Remember to use your fork
+$ git clone git://github.com/padrino/padrino-framework.git
+# Edit your ~/.profile or ~/.bash_profile or some and add
+alias padrino="/src/padrino-framework/padrino-core/bin/padrino"
+alias padrino-gen="/src/padrino-framework/padrino-gen/bin/padrino-gen"
+
+p. Reload source or open a new console and check if you have _padrino_ and _padrino-gen_ commands.
+
+p. Now try to create a project:
+
+pre. padrino-gen app test-app --dev
+
+p. If you open test-app/Gemfile you must see these lines:
+
+pre. # Vendored Padrino
+%w(core gen helpers mailer admin).each do |gem|
+  gem 'padrino-' + gem, :path => "/src/padrino-framework/padrino-" + gem
+end
+
+Now you are done. You can make changes in _/src/padrino-framework_ and all your project can see changes.
