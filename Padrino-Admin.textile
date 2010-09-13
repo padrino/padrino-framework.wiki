@@ -89,6 +89,23 @@ All upload definitions are defined in lib/uploader.rb, here you can preproces yo
 
 See http://github.com/jnicklas/carrierwave
 
+h2. Attach One Upload to a Model
+
+The process is the same as above you need only define in your model:
+
+<pre><code># app/models/account.rb
+  belongs_to :upload</code></pre>
+
+and add this to your account form:
+
+<pre><code># admin/views/accounts/_form.haml
+  %tr
+    %td=f.label :upload
+    %td=f.open_window_grid :upload_id, :with => :uploads, :get => :id, :show => :file, :item => :panel
+</code></pre>
+
+Remember to run migrations before start your server.
+
 h2. Attach Many Uploads to a Model
 
 If you want attach in a model ex: Account many uploads you can do that in a simple way add a habtm relation!
@@ -119,19 +136,3 @@ get as a value the :+id+ and display :+file+.
 See view helpers[http://github.com/padrino/padrino-framework/blob/master/padrino-admin/lib/padrino-admin/helpers/view.rb#L145] for more docs.
 
 That's all! Now run mingrations and browse accounts for see our uploader.
-
-h2. Attach One Upload to a Model
-
-The process is the same as above you need only define in your model:
-
-<pre><code># app/models/account.rb
-  belongs_to :upload</code></pre>
-
-and add this to your account form:
-
-<pre><code># admin/views/accounts/_form.haml
-  %tr</code></pre>
-    %td=f.label :upload
-    %td=f.open_window_grid :upload_id, :with => :uploads, :get => :id, :show => :file, :item => :panel
-
-Remember to run migrations before start your server.
