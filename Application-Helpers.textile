@@ -394,7 +394,7 @@ The list of defined helpers in the 'format helpers' category:
 
 * <tt>simple_format(text, html_options)</tt>
   * Returns text transformed into HTML using simple formatting rules.
-  * <tt>simple_format("hello\nworld")</tt> => <pre>"<p>hello<br/>world</p>"</pre>
+  * <tt>simple_format("hello\nworld")</tt> => <code>"<p>hello<br/>world</p>"</code>
 * <tt>pluralize(count, singular, plural = nil)</tt>
   * Attempts to pluralize the singular word unless count is 1.
   * <tt>pluralize(2, 'person')</tt> => '2 people'
