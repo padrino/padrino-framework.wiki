@@ -12,7 +12,7 @@ In order to create a Padrino application, the best place to start is using the c
 
 For this sample application, we will use the ActiveRecord ORM, the HAML templating language, the Shoulda testing framework, the jQuery javascript library, and the Mocha stubbing library. With that in mind, let us generate our new project:
 
-<pre><code>$ padrino-gen project sample_blog -t shoulda -r haml -m mocha -s jquery -d activerecord</code></pre>
+<pre><code>$ padrino-gen project sample_blog -t shoulda -e haml -m mocha -s jquery -d activerecord</code></pre>
 
 This command will generate our basic padrino project and the print out a nice report of the files generated. The output of this generation command can be viewed in "this gist":http://gist.github.com/314319 file. Following the instructions in the output, let's cd into our new application and run the bundler to check for necessary dependencies.
 
@@ -20,9 +20,22 @@ This command will generate our basic padrino project and the print out a nice re
 $ bundle install
 </code></pre>
 
-Let us take a closer look at the particularly important generated files right now before we continue on with development.
+Now, the terminal should be inside the root of our newly generated application with all necessary gem dependencies installed. Let us take a closer look at the particularly important generated files before we continue on with development.
 
-*...INFO ON GENERATED FILES...*
+* <tt>Gemfile</tt> - This is the bundler dependency file. Be sure to include any necessary gem dependencies for your app in this file!
+* <tt>app/app.rb</tt> - This is the primary configuration file for your core application. Read the comments in the file for more details.
+* <tt>config/apps.rb</tt> - This is the file that defines which applications are mounted in your project.
+* <tt>config/database.rb</tt> - This is the file that defines the connection details for your chosen database adapter.
+
+The following important directories are also generated:
+
+* <tt>app/controllers</tt> - This is where the Padrino route definitions should be defined (or in an <tt>app/controllers.rb</tt>)
+* <tt>app/helpers</tt> - This is where helper methods should be defined for your application.
+* <tt>app/models</tt> - This should contain your application models and business logic.
+* <tt>app/views</tt> - This should contain your template views to be rendered in a controller.
+* <tt>lib</tt> - This should contain any extensions, libraries or other code to be used in your project.
+* <tt>public</tt> - This is where images, stylesheets and javascripts should be stored.
+* <tt>test</tt> - This is where your model and controller tests should be stored. 
 
 h2. Admin Dashboard Setup
 
