@@ -5,7 +5,10 @@ This is just a collection of links (news, blogs, etc) that mention Padrino and n
 * "HackerNews":http://news.ycombinator.com/item?id=1235078
 * "Ivosabev":http://ivosabev.com/padrino-the-godfather-of-sinatra/
 * "MarkCipolla":http://markcipolla.com/code/padrino/
+* "bridgeutopiaweb":http://www.blog.bridgeutopiaweb.com/post/sinatra-gems-and-frameworks-you-should-know-about/
+* "Ruby5":http://ruby5.envylabs.com/episodes/64-episode-62-march-26-2010
 
 Other languages:
 
 * "ossblog":http://www.ossblog.it/post/6047/padrino-un-web-framework-in-ruby
+* "bestnotizie":http://www.bestnotizie.com/66474/padrino-un-web-framework-in-ruby/
