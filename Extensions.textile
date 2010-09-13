@@ -1,1 +1,11 @@
-See: "http://www.padrinorb.com/guides":http://www.padrinorb.com/guides
+This is a temporary page for collecting useful libraries and tools to use in conjunction with Padrino.
+
+To find extensions and tools for padrino, remember that Padrino is compatible with Rack Middlewares and Sinatra Extensions. You should definitely check out these at the following locations:
+
+* http://coderack.org/middlewares
+* http://www.sinatrarb.com/extensions-wild.html
+* http://www.sinatrarb.com/wild.html
+
+Authentication:
+* http://github.com/jondot/padrino-warden
+* http://github.com/intridea/omniauth
