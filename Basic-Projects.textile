@@ -100,52 +100,6 @@ pre. blog$ padrino-gen admin_page post
 
 p. That's All! Start your server and try to add and destroy some records.
 
-h3. Manage uploads
-
-p. Padrino use "carrierwave":http://github.com/jnicklas/carrierwave for manage uploads and it's so simple work with them:
-
-pre. blog$ padrino-gen admin_uploader
-
-p. This command create a *lib/uploader.rb* file that manage storage dir, filename, crop, resize etc... and a new model *upload.rb* that store uploads info in the db.
-
-p. For this reason we need to migrate our db:
-
-pre. blog$ padrino rake ar:migrate
-
-p. You can start your server and browse the admin where you can see a new beautiful section that list your uploads and give you the ability to upload many files (with progress bar and without refresh) in the same time.
-
-p. Now if we need *one* file for our post we need only to add a relation to app/models/post.rb:
-
-pre. # app/model/post.rb
-belongs_to :upload
-
-p. Padrino Admin has a interesting feature *reusable* components, so you remember the upload page described before? Yep, you can reuse it every where in your admin, so edit post form and add these few lines:
-
-pre. # admin/views/posts/_form.haml
-  %tr
-    %td=f.label :upload
-    %td=f.open_window_grid :upload_id, :with => :upload, :get => :id, :show => :file, :item => :panel
-
-p. *open_window_grid* is a padrino-admin helper that build and show an extjs window that contain your reusable components (in this example a upload grid) so in this case mean:
-
-bq. open a window grid for method _:upload_id_ of model _:post_  and with _:upload_ _:get_ as a value the _:id_ and _:show_ to user the :file (the column of upload grid that contains the url of attachment).
-
-p. That's all! Browse your admin and when you add/edit a post you see a new button that handle in an quick and easy way attachments.
-
-p. Remeber that for manage *many* uploads you need only an habtm relation:
-
-pre. # app/model/post.rb
-has_and_belongs_to_many :uploads
-
-add a migration with _:posts_uploads_ table and change your post form in:
-
-pre. # admin/views/posts/_form.haml
-  %tr
-    %td=f.label :upload
-    %td=f.open_window_grid :upload_ids, :with => :uploads, :get => :id, :show => :file, :item => :panel, :multiple => true
-
-p. Here we store our values in _:upload_ids_ with the help of _:uploads_ association. Simple no?
-
 h2. More
 
 p. Remember to see our api for more examples, you can find it here: "http://padrino.github.com":http://padrino.github.com
