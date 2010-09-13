@@ -1,31 +1,38 @@
-h1. Basic Controller
+h1.Route Controller
 
-Suppose we wanted to add additional routes to our Padrino application, and we want to organize the routes within a more structured layout. Simply add a <tt>controllers</tt> or <tt>app/controllers</tt> folder and create a file as such:
+Suppose we wanted to add routes to our Padrino application, and we want to organize a set of related routes within a more structured grouping. Padrino has the notion of a 'controller' block which can group related routes and make url generation much easier. Simply add a <tt>controllers.rb</tt> file or <tt>app/controllers</tt> folder and create a file as such:
 
-<pre><code># Simple Example
-SimpleApp.controllers do
+<pre><code># app/controllers/main.rb or controllers.rb
+SimpleApp.controller do
   get "/test" do
     "Text to return"
+  end
+
+  get "/sample" do
+    "Sample Route"
   end
 end
 </code></pre>
 
-h1. Advanced Routing Support
+In this case, the controller merely acts as a structured grouping mechanism to allow better organization of routes. Controllers actually have other benefits as well when used in conjunction with the enhanced Padrino routing system.
 
-Padrino provides support for advanced routing functionality not available within Sinatra. This routing supports named route aliases and easy access to url paths. The benefits of this is that instead of having to hard-code route urls into every area of your application, now we can just define the urls in a single spot and then attach an alias which can be used to refer to the url throughout the application.
+h1. Enhanced Routing
+
+Padrino provides advanced routing definition support to make routes and url generation much easier. This routing system supports named route aliases and easy access to url paths. The benefits of this is that instead of having to hard-code route urls into every area of your application, now we can just define the urls in a single spot and then attach an alias which can be used to refer to the url throughout the application.
 
 h2. Padrino Routing
 
-Urls mapped here can then be defined within a controller:
+The routing system can be used in conjunction with controllers:
 
 <pre><code># app/controllers/example.rb
-SimpleApp.controllers do
+SimpleApp.controllers :example do
   get :index do
-    ...
+    # url is generated as '/example'
   end
 
-  get :account do
-     # access params[:name] and params[:index]
+  get :account, :with => :id do
+     # url is generated as '/example/account/:id' 
+     # access params[:id]
   end
 end
 </code></pre>
@@ -34,7 +41,7 @@ and finally referenced anywhere in the application:
 
 <pre><code># app/views/example.haml
 = link_to "Index", url_for(:index)
-= link_to "Account", url_for(:account, :id => 1, :name => 'first')
+= link_to "Account", url_for(:account, :id => 1)
 </code></pre>
 
 h2. Inline Route Alias Definitions
