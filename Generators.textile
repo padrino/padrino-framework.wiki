@@ -47,7 +47,7 @@ The available components and their default options are listed below:
 | renderer           | haml          | erb                                                               |
 | mock                | none         | rr, mocha                                                     |
 | script                | none         | prototype, rightjs, jquery                              |
-| orm                   | none        | mongomapper, activerecord, datamapper, sequel, couchrest |
+| orm                   | none        | mongomapper, mongoid, activerecord, datamapper, sequel, couchrest |
 
 p. You can also choose a root for your project
 
