@@ -1,12 +1,12 @@
-p. Before starting here, make sure to see the [[Installation]] instructions as well as the [[Underlying Sinatra Overview]] for the explanation of core features within Sinatra.
+p. Make sure to see the [[Installation]] instructions to setup Padrino. You might also want to check out the [[Underlying Sinatra Overview]] for more about the core features within Sinatra.
 
 h2. Basic Project
 
-p. Generates a new padrino project using defaults and no database adapters.
+p. To generate a new padrino project using defaults and no database adapter, simply invoke:
 
 pre. padrino-gen project my_project # defaults to using rspec and haml 
 
-p. Padrino has support for generating a project with many different mocking, testing, rendering, orm, and javascript solutions.
+p. Padrino also has support for generating a project with many different mocking, testing, rendering, orm, and javascript components.
 
 pre. padrino-gen project your_project -t rspec -d activerecord -s prototype
 # this will generate a new padrino your_project using rspec, activerecord, haml and prototype
@@ -15,7 +15,7 @@ For a breakdown of the options available please refer to the [[Generators]] page
 
 h2. Basic Project with Database Adapters
 
-p. By default we assume that you do not use any orm so:
+p. By default, +padrino-gen+ assumes not to use any ORM. To select an ORM, simply specify your choice with the +d+ flag:
 
 pre. padrino-gen project your_project -d activerecord # Use ActiveRecord 
 padrino-gen project your_project -d datamapper   # Use Datamapper 
@@ -23,7 +23,7 @@ padrino-gen project your_project -d mongomapper  # Use MongoMapper
 padrino-gen project your_project -d sequel       # Use Sequel
 padrino-gen project your_project -d couchdb      # Use CouchDB
 
-h2. Sub Apps
+h2. Sub Applications
 
 p. By default when you generate a padrino project you have a core application, but if necessary you can add
 sub-applications:
@@ -36,7 +36,7 @@ p. and obviously you can generate controller, mailers, models, etc... for this a
 
 pre. my_project$ padrino-gen controller get:index --app gallery
 
-p. by default when you generate an app padrino mounts that application automatically. The example application above would be mounted to: /gallery
+p. By default when you generate an app padrino mounts that application automatically. The example application above would be mounted to: /gallery
 
 p. The mounted path can be easily configured in _config/apps.rb_.
 
