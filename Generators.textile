@@ -43,10 +43,10 @@ This would be achieved through forking our project and reading through the code 
 The available components and their default options are listed below:
 
 |_. Component   |_. Default  |_. Options                                             |
-| test                   | rspec        | bacon, shoulda, cucumber, testspec, riot, rspec   |
-| renderer           | haml          | erb, haml                                                              |
-| mock                | none         | rr, mocha                                                     |
-| script                | none         | prototype, rightjs, jquery                              |
+| test                   | rspec       | bacon, shoulda, cucumber, testspec, riot, rspec   |
+| renderer           | haml         | erb, haml                                                                 |
+| mock                | none        | rr, mocha                                                                 |
+| script                | none        | prototype, rightjs, jquery, mootools                         |
 | orm                   | none        | mongomapper, mongoid, activerecord, datamapper, sequel, couchrest |
 
 p. You can also choose a root for your project
