@@ -16,7 +16,6 @@ p. Download and translate these files:
 
 * "padrino-core.yml":http://github.com/padrino/padrino-framework/raw/master/padrino-core/lib/padrino-core/locale/en.yml
 * "padrino-admin.yml":http://github.com/padrino/padrino-framework/raw/master/padrino-admin/lib/padrino-admin/locale/admin/en.yml
-* "padrino-admin-extjs.yml":http://github.com/padrino/padrino-framework/raw/master/padrino-admin/lib/padrino-admin/locale/extjs/en.yml
 * "padrino-admin-orm.yml":http://github.com/padrino/padrino-framework/raw/master/padrino-admin/lib/padrino-admin/locale/orm/en.yml
 * "padrino-helper.yml":http://github.com/padrino/padrino-framework/raw/master/padrino-helpers/lib/padrino-helpers/locale/en.yml
 
@@ -42,23 +41,6 @@ pre. I18n.t("foo")
 p. you get
 
 pre. => "Bar"
-
-h2. Auto Localization
-
-p. By default a Padrino Application can auto set _I18n.locale_ using _param[:lang]_ so inside app.rb enable _auto_locale_:
-
-pre. # app/app.rb
-enable :auto_locale
-
-p. try to create a route like:
-
-pre. get "/:locale/foo" do
-"The I18n.locale now is #{I18n.locale}"
-end
-
-p. So if you browse for "/ru/foo" you get:
-
-pre. => The I18n.locale now is ru
 
 h2. Translate Models
 
