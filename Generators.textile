@@ -1,5 +1,29 @@
 p. Padrino comes with a series of handy generators for 
 
+h2. Sub Apps
+
+p. Inside a project:
+
+pre. $ padrino-gen project your_project
+cd your_project
+
+p. you can mount some apps:
+
+pre. your_project$ padrino-gen app foo
+your_project$ padrino-gen app bar
+
+p. and create controllers:
+
+pre. your_project$ padrino-gen controller base --app foo # This will be created for app Foo
+your_project$ padrino-gen controller base           # This will be created for Core app
+your_project$ padrino-gen controller base --app bar # This will be created for app Bar
+
+p. or mailers:
+
+pre. your_project$ padrino-gen mailer registration --app foo  # This will be created for app Foo
+your_project$ padrino-gen mailer registration            # This will be created for Core app
+your_project$ padrino-gen mailer registration --app bar  # This will be created for app Bar
+
 h2. Mocking
 
 pre. padrino-gen project your_project  -m, [--mock=MOCK] # Default: mocha
