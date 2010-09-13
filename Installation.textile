@@ -1,4 +1,4 @@
-h2. Requirements:
+h2. Dependencies:
 
 p. If you have installed Bundler <=0.8, please refer to the "Upgrading from Bundler 0.8 to 0.9 and above" section on the official bundler github page ("http://github.com/carlhuda/bundler":http://github.com/carlhuda/bundler), and remove it from your system:
 
@@ -9,3 +9,6 @@ h2. Install:
 p. Install as a gem:
 
 pre. sudo gem install padrino
+
+This will install the necessary padrino gems to get you started.
+Now you are ready to use this gem to enhance your sinatra projects or to create new Padrino applications.
