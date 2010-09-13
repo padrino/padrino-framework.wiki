@@ -1,0 +1,13 @@
+p. Extensions provide helper or class methods for Sinatra/Padrino applications. See "here":http://www.sinatrarb.com/extensions-wild.html for more informations.
+
+h2. Usage
+
+p. If the extension is a gem put it in +Gemfile+ otherwise create a file under your +lib+ directory.
+
+h2. Extension List
+
+|_. What |_. Description |_. Where |
+| Exception Notifier | Send you an email when an exception will be raised | "gist":http://gist.github.com/308913#file_exception_notifier.rb |
+| Auto Locale | Set for you I18n.locale parsing path_info | "gist":http://gist.github.com/308919#file_auto_locale.rb |
+| Locale | Translate for you ActiveRecord attributes | "gist":http://gist.github.com/308915#file_locale.rb |
+| Permalink | Generate for you with ActiveRecord a permalink for your field | "gist":http://gist.github.com/308928#file_permalink.rb |
