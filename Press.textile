@@ -19,6 +19,7 @@ This is just a collection of links (news, blogs, etc) that mention Padrino and n
 * "thechangelog podcast":http://thechangelog.com/post/708173099/episode-0-2-7-padrino-ruby-web-framework
 * "best web frameworks":http://www.webdesignish.com/the-best-web-development-frameworks.html
 * "wuit ported to padrino":http://fredwu.me/post/759061247/wuit-com-now-runs-on-padrino
+* "Tropical Software Observation":http://tech.favoritemedium.com/2010/08/initial-review-on-padrino-fast-ruby-web.html
 
 Other languages:
 
