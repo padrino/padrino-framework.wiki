@@ -4,8 +4,30 @@ When reading about a new framework, I often find that the best way to get famili
 
 h2. Installation
 
-In order to develop a Padrino application, we must have a few things installed. First, we must obviously have "ruby":http://www.ruby-lang.org/en/ and "rubygems":http://rubygems.org/ installed. Next, we must install the padrino framework gems following the steps on the [[installation guide|Installation]]
+In order to develop a Padrino application, we must have a few things installed. First, we must obviously have "ruby":http://www.ruby-lang.org/en/ and "rubygems":http://rubygems.org/ installed. Next, we must install the padrino framework gems following the steps on the [[installation guide|Installation]]. Once, this has been finished, all necessary dependencies should be ready and we can begin developing our sample blog.
 
 h2. Project Generation
 
-In order to create a Padrino application, the best way to get started
+In order to create a Padrino application, the best place to start is using the convenient Padrino generator. Similar to rails, Padrino has a project generator which will create a skeleton application with all the files you need to being development of your new idea. Padrino is an agnostic framework and supports using a variety of different template, testing, javascript and database components. You can learn more by reading the [[generators guide|Generators]]. 
+
+For this sample application, we will use the ActiveRecord ORM, the HAML templating language, the Shoulda testing framework, the jQuery javascript library, and the Mocha stubbing library. With that in mind, let us generate our new project:
+
+<pre><code>
+$ padrino-gen project sample_blog --test shoulda --renderer haml --mock mocha --script jquery --orm activerecord
+</code></pre>
+
+This command will generate our basic padrino project and the print out a nice report of the files generated. Let us take a look at the particularly important generated files right now before we continue.
+
+*...INFO ON GENERATED FILES...*
+
+h2. Admin Dashboard Setup
+
+*...INFO ON ADMIN DASHBOARD...*
+
+h2. Booting Padrino
+
+h2. Site Layout
+
+h2. Creating Posts
+
+h2. Creating Users
