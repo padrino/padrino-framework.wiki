@@ -4,14 +4,7 @@ One important feature of the generators is that they were built from the ground 
 
 This means that Padrino generators do *not* lock you into using any particular database, ORM, testing framework, templating engine or javascript library. In fact, when generating an application you can actually tell Padrino which components you would like to use!
 
-The available components and their default options are listed below:
-
-|_. Component   |_. Default  |_. Other options                                         |
-| test                   | rspec        | bacon, shoulda, testspec, riot                 |
-| renderer           | haml          | erb                                                           |
-| mock                | none         | rr, mocha                                                 |
-| script                | none         | prototype, rightjs, jquery                          |
-| orm                   | none        | mongomapper, activerecord, datamapper, sequel, couchrest |
+h2. Project Generator
 
 The usage for the project generator is quite simple:
 
@@ -46,6 +39,15 @@ Note that this command only has to be performed when the application is first ge
 
 The generator framework within Padrino is extensible and additional components and tools can be added easily.
 This would be achieved through forking our project and reading through the code in <tt>lib/generators/project.rb</tt> and the setup instructions inside the relevant files within <tt>lib/generators/components/</tt>. We are happy to accept pull requests for additional component types not originally included (although helping us maintain them would also be appreciated).
+
+The available components and their default options are listed below:
+
+|_. Component   |_. Default  |_. Other options                                         |
+| test                   | rspec        | bacon, shoulda, testspec, riot                 |
+| renderer           | haml          | erb                                                           |
+| mock                | none         | rr, mocha                                                 |
+| script                | none         | prototype, rightjs, jquery                          |
+| orm                   | none        | mongomapper, activerecord, datamapper, sequel, couchrest |
 
 h2. Controller Generator
 
