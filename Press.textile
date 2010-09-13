@@ -14,6 +14,7 @@ This is just a collection of links (news, blogs, etc) that mention Padrino and n
 * "techhotspot":http://www.techhotspot.com/2010/05/27/rails-alternatives-ramaze-sinatra-padrino/
 * "LabNotes Stack":http://labnotes.org/2010/06/06/my-development-stack/
 * "antoniocangiano":http://antoniocangiano.com/2010/06/11/padrino-a-ruby-framework-built-upon-sinatra/
+* "thechangelog podcast":http://thechangelog.com/post/708173099/episode-0-2-7-padrino-ruby-web-framework
 
 Other languages:
 
