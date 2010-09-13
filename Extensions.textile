@@ -6,6 +6,10 @@ To find extensions and tools for padrino, remember that Padrino is compatible wi
 * "Sinatra Wild Extensions":http://www.sinatrarb.com/extensions-wild.html
 * "Sinatra in the Wild":http://www.sinatrarb.com/wild.html
 
+Also be sure to check out the recipes for padrino which hook up common and useful extensions as well (not yet available). Even though they cannot be applied in latest padrino yet, they are good examples of which tools you can integrate:
+
+* "Padrino Recipes":http://github.com/padrino/padrino-recipes
+
 Authentication:
 * "Padrino Warden":http://github.com/jondot/padrino-warden
 * "Omniauth":http://github.com/intridea/omniauth
@@ -15,3 +19,12 @@ File Uploads:
 
 Background Tasks:
 * "Navvy":http://github.com/jeffkreeftmeijer/navvy
+
+Error Reporting:
+* "Rack Hoptoad":http://github.com/atmos/rack_hoptoad
+
+Code Highlighting:
+* "Rack CodeHighlighter":http://github.com/wbzyl/rack-codehighlighter
+
+Captcha Plugin:
+* "Rack Recaptcha":http://github.com/achiu/rack-recaptcha
