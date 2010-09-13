@@ -1,6 +1,6 @@
 p. Make sure to see the [[Installation]] instructions to setup Padrino. You might also want to check out the [[Underlying Sinatra Overview]] for more about the core features within Sinatra.
 
-h2. Basic Project
+h2. Generate a Project
 
 p. To generate a new padrino project using defaults and no database adapter, simply invoke:
 
@@ -13,7 +13,7 @@ pre. padrino-gen project your_project -t rspec -d activerecord -s prototype
 
 For a breakdown of the options available please refer to the [[Generators]] page.
 
-h2. Basic Project with Database Adapters
+h2. Generating a Project with Database Adapters
 
 p. By default, <tt>padrino-gen</tt> does not include any ORM. To select an ORM, simply specify your choice with the *-d* flag:
 
