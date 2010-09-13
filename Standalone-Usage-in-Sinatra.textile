@@ -63,4 +63,4 @@ end
 
 h2. Non-standalone Features
 
-Note that two major components are not yet supported for standalone inclusion. The <b>advanced padrino routing</b> features are very closely tied into the padrino-core and has not yet been extracted for external use in a Sinatra app. If you desire the ability to use advanced routing functionality within Sinatra, please let us know which parts you would like access to! Also, the <b>padrino admin</b> functionality is heavily reliant on padrino-core and will probably not be extracted for use in a Sinatra app.
+Note that the <b>padrino admin</b> functionality is heavily reliant on padrino-core and will probably not be extracted for use in a Sinatra app.
