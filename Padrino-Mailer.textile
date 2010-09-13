@@ -21,17 +21,17 @@ Once those have been defined, the default will become smtp delivery unless overw
 Next, we should define a custom mailer extended from <tt>Padrino::Mailer::Base</tt>.
 
 <pre><code># app/mailers/sample_mailer.rb
-  class SampleMailer < Padrino::Mailer::Base
-    def registration_email(name, user_email_address)
-      from 'admin@site.com'
-      to user_email_address
-      subject 'Welcome to the site!'
-      body    :name => name
-      type    'html'                # optional, defaults to plain/text
-      charset 'windows-1252'        # optional, defaults to utf-8
-      via     :sendmail             # optional, to smtp if defined otherwise sendmail
-    end
+class SampleMailer < Padrino::Mailer::Base
+  def registration_email(name, user_email_address)
+    from 'admin@site.com'
+    to user_email_address
+    subject 'Welcome to the site!'
+    body    :name => name
+    type    'html'                # optional, defaults to plain/text
+    charset 'windows-1252'        # optional, defaults to utf-8
+    via     :sendmail             # optional, to smtp if defined otherwise sendmail
   end
+end
 </code></pre>
 
 This defines a mail called '<tt>registration_mail</tt>' with the specified attributes for delivery. The <tt>body</tt> method
