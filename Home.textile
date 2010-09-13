@@ -1,4 +1,3 @@
-h1. Getting Started
 
 p. Padrino is very very simple to use like other frameworks so open your console and type:
 
