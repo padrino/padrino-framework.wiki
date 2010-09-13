@@ -1,4 +1,3 @@
-
 p. Padrino is very very simple to use like other frameworks so open your console and type:
 
 pre. $ gem install padrino
@@ -132,4 +131,8 @@ pre. # admin/views/posts/_form.haml
     %td=f.label :upload
     %td=f.open_window_grid :upload_ids, :with => :uploads, :get => :id, :show => :file, :item => :panel, :multiple => true
 
-p. Here we store our values in _:upload_ids_ with the help of _:uploads_ association. Simple no? For more docs see: "padrino-admin":http://github.com/padrino/padrino-framework/tree/master/padrino-admin/ 
+p. Here we store our values in _:upload_ids_ with the help of _:uploads_ association. Simple no?
+
+h2. More
+
+p. Remember to see our api for more examples, you can find it here: "http://padrino.github.com":http://padrino.github.com
