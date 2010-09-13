@@ -2,14 +2,11 @@ h2. Preface
 
 p. Padrino is a ruby framework built upon the excellent "Sinatra Microframework":http://www.sinatrarb.com/. Sinatra is a DSL for creating simple web applications in Ruby with speed and minimal effort. This framework tries hard to make it as fun and easy as possible to code much more advanced web applications by building upon the Sinatra philosophies and foundation.
 
-h2. Why Another Framework?
-
-Read about why we chose to [[develop a framework on top of Sinatra|Rationale]].
-
 h2. Features
 
 Here is a list of major functionality Padrino provides on top of Sinatra:
 
+| Agnostic         | Full support for many popular testing, templating, mocking, and data storage tools. |
 | Generators     | Create Padrino applications, models, controllers i.e: <tt>padrino-gen project</tt>.  |
 | MultiApp         | Unlike other ruby frameworks, principally designed for mounting multiple apps. |
 | Routing           | Full url named routes, named params, respond_to support, before/after filter support. |
@@ -23,13 +20,11 @@ Here is a list of major functionality Padrino provides on top of Sinatra:
 | Reloading       | Automatically reloads server code during development. |
 | Localization    | Full support of I18n language localization and can auto-set user's locale. |
 
-h2. Development Status
-
-p. At the moment Padrino is not quite ready for production, but version *1.0.0*  will be ready so please help us in testing and patching!
+Note that as a user of Padrino, each of the major components can be pulled in separately to an existing Sinatra application or they can be used altogether for a comprehensive upgrade to Sinatra (a full-stack Padrino application).
 
 h2. Guides
 
-Padrino consists of multiple components which enhance Sinatra in a wide variety of ways. These components can be used together within a full-stack Padrino application or cherry-picked and applied within an existing Sinatra application. Read about the major functionality available below:
+Padrino consists of multiple components which enhance Sinatra in a wide variety of ways. Each component is described in detail below:
 
 * [[Installation]]
 * [[Getting Started|Basic Projects]]
@@ -41,6 +36,14 @@ Padrino consists of multiple components which enhance Sinatra in a wide variety 
 * [[Padrino Mailer]]
 * [[Padrino Admin]]
 * [[Padrino Cache]]
+
+h2. Why Another Framework?
+
+Read about why we chose to [[develop a framework on top of Sinatra|Rationale]].
+
+h2. Development Status
+
+p. At the moment Padrino is not quite ready for production, but version *1.0.0*  will be ready so please help us in testing and patching!
 
 h2. Links
 
