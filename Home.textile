@@ -15,7 +15,7 @@ Here is a list of major functionality Padrino provides on top of Sinatra:
 | Form Helpers  | Builder support such as: <tt>form_tag</tt>, <tt>form_for</tt>, <tt>field_set_tag</tt>, <tt>text_field</tt>. |
 | Text Helpers    | Useful formatting like: <tt>relative_time_ago</tt>, <tt>js_escape_html</tt>, <tt>sanitize_html</tt>.  |
 | Mailer              | Fast and simple delivery support for sending emails (akin to ActionMailer). |
-| Admin             | Ajax admin that displays your data records in sortable grids, tree, windows. |
+| Admin             | Builtin Admin interface (like Django) |
 | Logging          | Provide a unified logger that can interact with your ORM or any library. |
 | Reloading       | Automatically reloads server code during development. |
 | Localization    | Full support of I18n language localization and can auto-set user's locale. |
