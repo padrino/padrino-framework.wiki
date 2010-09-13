@@ -8,7 +8,7 @@ In order to develop a Padrino application, we must have a few things installed. 
 
 h2. Project Generation
 
-In order to create a Padrino application, the best place to start is using the convenient Padrino generator. Similar to rails, Padrino has a project generator which will create a skeleton application with all the files you need to being development of your new idea. Padrino is an agnostic framework and supports using a variety of different template, testing, javascript and database components. You can learn more by reading the [[generators guide|Generators]]. 
+In order to create a Padrino application, the best place to start is using the convenient Padrino generator. Similar to rails, Padrino has a project generator which will create a skeleton application with all the files you need to begin development of your new idea. Padrino is an agnostic framework and supports using a variety of different template, testing, javascript and database components. You can learn more by reading the [[generators guide|Generators]]. 
 
 For this sample application, we will use the ActiveRecord ORM, the HAML templating language, the Shoulda testing framework, the jQuery javascript library, and the Mocha stubbing library. With that in mind, let us generate our new project:
 
