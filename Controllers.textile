@@ -1,7 +1,6 @@
 h1. Basic Controller
 
-Suppose we wanted to add additional routes to our Padrino application, and we want to organize the routes
-within a more structured layout. Simply add a <tt>controllers</tt> or <tt>app/controllers</tt> folder and create a file as such:
+Suppose we wanted to add additional routes to our Padrino application, and we want to organize the routes within a more structured layout. Simply add a <tt>controllers</tt> or <tt>app/controllers</tt> folder and create a file as such:
 
 <pre><code># Simple Example
 SimpleApp.controllers do
@@ -13,10 +12,7 @@ end
 
 h1. Advanced Routing Support
 
-Padrino provides support for advanced routing functionality not available within Sinatra. This routing
-supports named route aliases and easy access to url paths. The benefits of this is that instead of having to 
-hard-code route urls into every area of your application, now we can just define the urls in a 
-single spot and then attach an alias which can be used to refer to the url throughout the application.
+Padrino provides support for advanced routing functionality not available within Sinatra. This routing supports named route aliases and easy access to url paths. The benefits of this is that instead of having to hard-code route urls into every area of your application, now we can just define the urls in a single spot and then attach an alias which can be used to refer to the url throughout the application.
 
 h2. Padrino Routing
 
@@ -43,8 +39,7 @@ and finally referenced anywhere in the application:
 
 h2. Inline Route Alias Definitions
 
-The routing plugin also supports inline route definitions in which the url and the named alias
-are defined together within the controller:
+The routing plugin also supports inline route definitions in which the url and the named alias are defined together within the controller:
 
 <pre><code># app/controllers/example.rb
 SimpleApp.controllers do
@@ -97,9 +92,9 @@ SimpleApp.controllers "/admin" do
 end
 </code></pre>
 
-h2. Named Params
+h2. Named Parameters
 
-With Padrino you can use named params!! See these examples
+With Padrino you can use named paramaters! For Example
 
 <pre><code># app/controllers/example.rb
 SimpleApp.controllers :admin do
@@ -120,7 +115,7 @@ You can then reference the urls using the same url_for method:
 <%= link_to 'admin other page', url_for(:admin_index, :id => 25, :name => :foo) %>
 </code></pre>
 
-h2. Parent Resources ( Nested Routes)
+h2. Parent Resources (Nested Routes)
 
 You can create parent resources in padrino with the :parent option on the controller.
 
