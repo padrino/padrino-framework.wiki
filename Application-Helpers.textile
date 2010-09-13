@@ -421,7 +421,7 @@ The list of defined helpers in the 'format helpers' category:
 ** <tt>time_in_words(1.day.from_now)</tt> => "tomorrow"
 * <tt>js_escape_html(html_content)</tt>
 ** Escapes html to allow passing information to javascript. Used for passing data inside an ajax .js.erb template
-** <tt><pre><code>js_escape_html("<h1>Hey</h1>")</code></pre></tt>
+** <pre><code>js_escape_html("<h1>Hey</h1>")</code></pre>
 
 See the wiki article for additional information: <...WIKI...>
 
