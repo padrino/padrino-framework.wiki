@@ -18,6 +18,7 @@ This is just a collection of links (news, blogs, etc) that mention Padrino and n
 * "antoniocangiano":http://antoniocangiano.com/2010/06/11/padrino-a-ruby-framework-built-upon-sinatra/
 * "thechangelog podcast":http://thechangelog.com/post/708173099/episode-0-2-7-padrino-ruby-web-framework
 * "best web frameworks":http://www.webdesignish.com/the-best-web-development-frameworks.html
+* "wuit ported to padrino":http://fredwu.me/post/759061247/wuit-com-now-runs-on-padrino
 
 Other languages:
 
