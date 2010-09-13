@@ -12,8 +12,7 @@ In order to create a Padrino application, the best place to start is using the c
 
 For this sample application, we will use the ActiveRecord ORM, the HAML templating language, the Shoulda testing framework, the jQuery javascript library, and the Mocha stubbing library. With that in mind, let us generate our new project:
 
-<pre><code>$ padrino-gen project sample_blog --test shoulda --renderer haml 
-\ --mock mocha --script jquery --orm activerecord</code></pre>
+<pre><code>$ padrino-gen project sample_blog -t shoulda -r haml -m mocha -s jquery -d activerecord</code></pre>
 
 This command will generate our basic padrino project and the print out a nice report of the files generated. Let us take a look at the particularly important generated files right now before we continue.
 
