@@ -1,0 +1,78 @@
+p. Padrino comes with a series of handy generators for 
+
+h2. Mocking:
+
+pre. padrino-gen app yourapp  -m, [--mock=MOCK]     # Default: mocha
+# The mocking library component (mocha, rr, none)                                        
+
+h3. example:
+
+p. creates yourapp using rr instead of mocha(default)
+
+pre. padrino-gen app yourapp -m rr 
+
+h2. Testing
+
+pre. padrino-gen app yourapp -t, [--test=TEST]      # Default: bacon
+# The testing framework component (bacon, shoulda, rspec, testspec, riot, none)
+
+h3. example:
+
+p. creates yourapp using rspec instead of bacon(default)
+
+pre. padrino-gen app yourapp -t rspec
+
+h2. ORM (database)
+
+pre. padrino-gen app yourapp -d, [--orm=ORM]        #No Default, need to specify one!
+# The database engine component (datamapper, mongomapper, activerecord, sequel, couchrest, none)
+
+h3. example:
+
+p. creates yourapp using activerecord
+
+pre. padrino-gen app yourapp -d activerecord
+
+h2. Rendering (erb , haml, none)
+
+pre. padrino-gen app yourapp -e, [--renderer=RENDERER]       # Default: erb
+# The template engine component (erb, haml, none)
+
+h2. Javascript
+
+pre. padrino-gen app yourapp -s, [--script=SCRIPT]              # Default: jquery
+# The javascript library component (jquery, prototype, rightjs, none)
+
+h3. example:
+
+p. creates yourapp using prototype js framework
+
+pre. padrino-gen app yourapp -s prototype
+
+h1. ADDITIONALS:
+
+h2. Bundle your gems
+
+pre. padrino-gen app yourapp -b, [--run-bundler]
+# Runs "bundle install"
+
+h3. example: 
+
+p. creates yourapp injecting GemFile with padrino defaults: 
+- 'datamapper' (orm)
+- 'bacon' (test)
+- 'mocha' (mocking)
+
+pre. padrino-gen app yourapp -b
+
+h2. Choose root
+
+pre. padrino-gen app yourapp -r /usr/local/padrino
+
+h3. example:
+
+p. This will create a new padrino app in /usr/local/padrino/yourapp
+
+h2. Use Padrino from some git cloned repo
+
+pre. padrino-gen app yourapp  [--dev]            # Use padrino from a git checkout
