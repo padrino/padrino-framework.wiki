@@ -20,6 +20,9 @@ File Uploads:
 Navigation:
 * "SimpleNavigation":http://github.com/andi/sinatra-simple-navigation
 
+Presenters:
+* "ViewModels":http://github.com/floere/view_models
+
 Background Tasks:
 * "Navvy":http://github.com/jeffkreeftmeijer/navvy
 
