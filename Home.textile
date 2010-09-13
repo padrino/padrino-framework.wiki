@@ -27,6 +27,6 @@ Padrino consists of multiple components which enhance Sinatra in a wide variety 
 
 h2. Links
 
-| Official web site | "http://padrino.github.com":http://padrino.github.com |
-| Api | "http://padrino.github.com/api":http://padrino.github.com/api |
+| Official website | "http://padrino.github.com":http://padrino.github.com |
+| RDoc  | "http://padrino.github.com/api":http://padrino.github.com/api |
 | Twitter | "http://www.twitter.com/padrinorb":http://www.twitter.com/padrinorb |
