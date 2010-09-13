@@ -39,6 +39,20 @@ The following important directories are also generated:
 
 Now, let us examine the <tt>config/database.rb</tt> file to make sure the database connection settings are correct. For now, the defaults are OK for this tutorial. A sqlite3 database will be used that is stored inside <tt>db/development.db</tt>.
 
+Let us also setup a simple default route in our application. Let's go into the <tt>app/app.rb</tt> file and enter the following default route:
+
+<pre><code>
+class SampleBlog < Padrino::Application
+  configure do
+     # ...
+  end
+
+  get "/" do
+    "Hello World!"
+  end
+end
+</code></pre>
+
 h2. Admin Dashboard Setup
 
 Next, this is a good time to setup the Padrino Admin panel which allows us to easily view, search and modify our data for this project. Let's go to the console and type:
