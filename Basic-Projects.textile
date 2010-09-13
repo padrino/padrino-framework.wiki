@@ -1,4 +1,4 @@
-p. Before starting here, make sure to see the [[Installation]] instructions.
+p. Before starting here, make sure to see the [[Installation]] instructions as well as the [[Underlying Sinatra Overview]] for the explanation of core features within Sinatra.
 
 h2. Basic Project
 
