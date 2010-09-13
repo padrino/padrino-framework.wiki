@@ -89,7 +89,7 @@ You should see no errors and the terminal should output:
 
 To read more about available terminal commands, checkout the [[Development and Terminal Commands]] guide.
 
-Your application now exists on <tt>http://localhost:3000</tt> but no routes have yet been defined so do not try to visit this just yet. We can visit the admin panel by going to the url:
+Your application now exists on <tt>http://localhost:3000</tt>. Visit this url in the browser and you should see the @Hello World!@ route that we defined earlier in this tutorial. We can also visit the admin panel by going to the url:
 
 http://localhost:3000/admin
 
