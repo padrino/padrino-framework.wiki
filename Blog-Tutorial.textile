@@ -24,8 +24,8 @@ Now, the terminal should be inside the root of our newly generated application w
 
 * <tt>Gemfile</tt> - Be sure to include any necessary gem dependencies for your app in this file!
 * <tt>app/app.rb</tt> - This is the primary configuration file for your core application.
-* <tt>config/apps.rb</tt> - This is the file that defines which applications are mounted in your project.
-* <tt>config/database.rb</tt> - This is the file that defines the connection details for your chosen database adapter.
+* <tt>config/apps.rb</tt> - This defines which applications are mounted in your project.
+* <tt>config/database.rb</tt> - This defines the connection details for your chosen database adapter.
 
 The following important directories are also generated:
 
