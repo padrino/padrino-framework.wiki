@@ -49,6 +49,18 @@ The available components and their default options are listed below:
 | script                | none         | prototype, rightjs, jquery                          |
 | orm                   | none        | mongomapper, activerecord, datamapper, sequel, couchrest |
 
+p. You can also choose a root for your project
+
+pre. padrino-gen project your_project -r /usr/local/padrino
+
+p. This will create a new padrino project in /usr/local/padrino/your_project
+
+You can use Padrino from a git cloned repository:
+
+pre. padrino-gen project your_project  [--dev] # Use padrino from a git checkout
+
+p. Visit [[The Bleeding Edge]] for more info how to setup a *dev* environment.
+
 h2. Controller Generator
 
 Padrino provides generator support for quickly creating new controllers within your Padrino application. Note that the controller tests are generated specifically tailored towards the testing framework chosen during application generation. 
@@ -159,7 +171,7 @@ pre. $ padrino-gen mailer UserNotifer -d
 
 This remove all created mailer files.
 
-h2. Sub Apps
+h2. Sub App Generator
 
 Unlike other ruby frameworks Padrino is principally designed for mounting multiple apps at the same time.
 
@@ -196,38 +208,10 @@ pre. your_project$ padrino-gen mailer registration --app foo  # This will be cre
 your_project$ padrino-gen mailer registration            # This will be created for Core app
 your_project$ padrino-gen mailer registration --app bar  # This will be created for app Bar
 
-h2. Admin
+h2. Admin Generator
 
 pre. padrino-gen admin
 # Generate inside your project an admin application
 
 pre. padrino-gen admin_uploader
 # Generate an uploader manager for your admin application
-
-h1. Additionals:
-
-h2. Bundle your gems
-
-pre. padrino-gen project your_project -b, [--run-bundler]
-# Runs "bundle install"
-
-h3. Example: 
-
-p. creates your_project injecting GemFile with Padrino defaults: 
-- 'datamapper' (orm)
-- 'bacon' (test)
-- 'mocha' (mocking)
-
-pre. padrino-gen project your_project -b
-
-h2. Choose root
-
-pre. padrino-gen project your_project -r /usr/local/padrino
-
-p. This will create a new padrino project in /usr/local/padrino/your_project
-
-h2. Use Padrino from some git cloned repo
-
-pre. padrino-gen project your_project  [--dev] # Use padrino from a git checkout
-
-p. Visit [[The Bleeding Edge]] for more info how to setup a *dev* environment.
