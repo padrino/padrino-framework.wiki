@@ -8,6 +8,7 @@ h2. Admin Usage
 
 Create a project:
 
+pre. 
   $ padrino-gen project fun-test
   $ cd fun-test
 
