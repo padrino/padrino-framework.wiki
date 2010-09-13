@@ -1,6 +1,6 @@
 p. Extensions provide helper or class methods for Sinatra/Padrino applications. See "here":http://www.sinatrarb.com/extensions-wild.html for more informations.
 
-p. We have also some 3rd party extension (ex: for ActiveRecord/MongoMapper/DataMapper etc..) useful for web developer.
+p. We also have some 3rd party extensions (ex: for ActiveRecord/MongoMapper/DataMapper etc..) useful for web developer.
 
 h2. Usage
 
