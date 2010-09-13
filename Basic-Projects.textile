@@ -21,21 +21,21 @@ padrino-gen project your_project -d couchdb      # Use CouchDB
 h2. Sub Apps
 
 p. By default when you generate a padrino project you have a core application, but if necessary you can add
-other applications:
+sub-applications:
 
 pre. padrino-gen project my_project
 cd my_project
 my_project$ padrino-gen app gallery
 
-p. and obviously you can generate controller, mailer etc... for this app.
+p. and obviously you can generate controller, mailers, models, etc... for this app as well.
 
 pre. my_project$ padrino-gen controller get:index --app gallery
 
-p. by default when you generate an app padrino mount it in this example it's automatically mounted to: /gallery
+p. by default when you generate an app padrino mounts that application automatically. The example application above would be mounted to: /gallery
 
-p. If you want you can edit _config/apps.rb_ for change this path.
+p. The mounted path can be easily configured in _config/apps.rb_.
 
-h2. Custom Project
+h2. Custom Projects
 
 p. Specify generators for your new padrino project:
 
