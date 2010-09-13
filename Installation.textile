@@ -1,6 +1,6 @@
 h2. Requirements:
 
-p. If you have installed Bundler 0.8, please refer to the "Upgrading from Bundler 0.8 to 0.9 and above" section on the official bundler github page (http://github.com/carlhuda/bundler), and remove it from your system:
+p. If you have installed Bundler 0.8, please refer to the "Upgrading from Bundler 0.8 to 0.9 and above" section on the official bundler github page ("http://github.com/carlhuda/bundler":http://github.com/carlhuda/bundler), and remove it from your system:
 
 pre. sudo gem uninstall bundler -a      #if you have bundler 0.8 uninstall it first
 sudo gem install bundler           #Install Bundler
