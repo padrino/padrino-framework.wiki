@@ -10,7 +10,15 @@ p. This gem represents an attempt to make it as fun and easy as possible to code
 
 h2. Development Status
 
-p. At the moment Padrino it's not full ready for production, but we plain that for version *1.0.0*  so please help us in testing and patching!
+p. At the moment Padrino is not quite ready for production, but version *1.0.0*  will be ready so please help us in testing and patching!
+
+h2. Guides
+
+Padrino consists of multiple components which enhance Sinatra in a wide variety of ways. These components can be used together within a full-stack Padrino application or cherry-picked and applied within an existing Sinatra application. Read about the major functionality available below:
+
+* [[Installation]]
+* [[Getting Started|Basic Projects]]
+* [[Controllers and Routing|Controllers]]
 
 h2. Links
 
