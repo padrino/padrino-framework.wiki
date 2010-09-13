@@ -1,12 +1,10 @@
 h1. Overview
 
-This component uses an enhanced version of the excellent <tt>pony</tt> library (vendored) for a powerful but simple
-mailer system within Padrino (and Sinatra). There is full support for using an html content type as well as for file attachments.
-The MailerPlugin has many similarities to ActionMailer but is much lighterweight and (arguably) easier to use.
+This component uses an enhanced version of the excellent <tt>pony</tt> library (vendored) for a powerful but simple mailer system within Padrino (and Sinatra). There is full support for using an html content type as well as for file attachments. The Padrino Mailer has many similarities to ActionMailer but is much lighterweight and easier to use.
 
 h1. Usage
 
-Let's take a look at using the MailerPlugin in an application. By default, MailerPlugin uses the built-in sendmail
+Let's take a look at using the Mailer in an application. By default, the mailer uses the built-in sendmail
 functionality on the server. However, smtp is also supported using the following configuration:
 
 <pre><code>Padrino::Mailer::Base.smtp_settings = {
@@ -40,8 +38,8 @@ is passing the <tt>name</tt> attribute to the body message template which should
 
 <pre><code># ./views/sample_mailer/registration_email.erb</code></pre>
 
-  This is the body of the email and can access the <%= name %> that was passed in from the mailer definition
-  That's all there is to defining the body of the email which can be plain text or html
+This is the body of the email and can access the <%= name %> that was passed in from the mailer definition.
+That's all there is to defining the body of the email which can be plain text or html
 
 Once the mailer definition has been completed and the template has been defined, the email can be sent using:
 
