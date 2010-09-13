@@ -21,3 +21,4 @@ Other languages:
 * "bestnotizie":http://www.bestnotizie.com/66474/padrino-un-web-framework-in-ruby/
 * "ruby-ua":http://ruby-ua.blogspot.com/2010/04/meet-padrino-part-1.html
 * "habrahabr":http://habrahabr.ru/blogs/ruby/94911/
+* "arbousier":http://blog.arbousier.info/06-12-2010/Sinatra-Padrino-Carrierwave.html
