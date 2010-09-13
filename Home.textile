@@ -47,8 +47,7 @@ pre. blog$ padrino-gen admin
 
 p. You need to configure database settings configure/database.rb and create/migrate it:
 
-pre. blog$ padrino rake ar:create
-blog$ padrino rake ar:migrate
+pre. blog$ padrino rake ar:migrate
 
 p. Create your first admin account:
 
