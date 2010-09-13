@@ -101,6 +101,7 @@ Asset helpers are intended to help insert useful html onto a view template such 
 %head
   = stylesheet_link_tag 'layout'
   = javascript_include_tag 'application'
+  = favicon_tag 'images/favicon.png'
 %body
   ...
   = flash_tag :notice
@@ -133,6 +134,9 @@ The list of defined helpers in the 'asset helpers' category:
 * <tt>javascript_include_tag(*sources)</tt>
 ** Returns an html script tag for each of the sources provided.
 ** <tt>javascript_include_tag 'application', 'special'</tt>
+* <tt>favicon_tag(source, options={})</tt>
+** Returns a favicon tag for the header for the source specified.
+** <tt>favicon_tag 'images/favicon.ico', :type => 'image/ico'</tt>
   
 h1. Form Helpers
 
