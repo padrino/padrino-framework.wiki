@@ -6,7 +6,7 @@ p. And install only latest:
 
 pre. $ gem install bundler
 
-p. We also need extlib *or* activesupport, ActiveRecord need ActiveSupport and DataMapper ExtLib so if have one of them you don't need to install these dependencies otherwise if you will never use a orm chose one of:
+p. We also need extlib *or* activesupport, ActiveRecord need ActiveSupport and DataMapper ExtLib so if have one of them you don't need to install these dependencies otherwise if you plan to never use any of the above orm install one of:
 
 pre. $ gem install extlib
 $ gem install activesupport
