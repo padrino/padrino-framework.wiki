@@ -1,4 +1,4 @@
-h1. Controller Grouping
+h1. Grouping Routes
 
 Suppose we wanted to add routes to our Padrino application, and we want to organize a set of related routes within a more structured grouping. Padrino has the notion of a 'controller' block which can group related routes and make url generation much easier. Simply add a <tt>controllers.rb</tt> file or <tt>app/controllers</tt> folder and create a file as such:
 
