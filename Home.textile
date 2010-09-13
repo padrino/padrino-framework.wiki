@@ -1,6 +1,9 @@
-p. Before start you need to prevent problems with bundler:
+p. Before start dude to a bundle/rubyforge problem you need to remove al previous bundler version:
 
 pre. $ gem uninstall bundler -a
+
+p. And install only latest: 
+
 pre. $ gem install bundler
 
 p. Then we need to install our server handler one of (thin mongrel or webrich) for me:
