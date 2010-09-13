@@ -1,4 +1,20 @@
-p. Padrino is very very simple to use like other frameworks so open your console and type:
+p. Before start you need to prevent problems with bundler:
+
+pre. $ gem uninstall bundler -a
+pre. $ gem install bundler
+
+p. Then we need to install our server handler one of (thin mongrel or webrich) for me:
+
+pre. $ gem install thin
+
+p. We also need extlib *or* activesupport, ActiveRecord need ActiveSupport and DataMapper ExtLib so if have one of them you don't need to install these dependencies otherwise if you will never use a orm chose one of:
+
+pre. $ gem install extlib
+$ gem install activesupport
+
+p. Otherwise install both
+
+p. Now we can install padrino:
 
 pre. $ gem install padrino
 
@@ -29,6 +45,10 @@ pre. Options:
 p. A this point chose for example activerecord as engine and haml and generate your first app:
 
 pre. $ padrino-gen app blog -d activerecord -e haml
+
+p. Install all project dependencies:
+
+pre. $ bundle install
 
 p. Launch padrino server:
 
