@@ -20,24 +20,24 @@ h1. Enhanced Routing
 
 Padrino provides advanced routing definition support to make routes and url generation much easier. This routing system supports named route aliases and easy access to url paths. The benefits of this is that instead of having to hard-code route urls into every area of your application, now we can just define the urls in a single spot and then attach an alias which can be used to refer to the url throughout the application.
 
-h2. Padrino Routing
+h2. Basic Routing Aliases
 
-The routing system can be used in conjunction with controllers:
+The routing system supports named aliases by using symbols instead of strings for your routes:
 
-<pre><code># app/controllers/example.rb
-SimpleApp.controllers :example do
+<pre><code># app/app.rb
+class Demoer < Padrino::Application
   get :index do
-    # url is generated as '/example'
+    # url is generated as '/'
   end
 
   get :account, :with => :id do
-     # url is generated as '/example/account/:id' 
+     # url is generated as '/account/:id' 
      # access params[:id]
   end
 end
 </code></pre>
 
-and finally referenced anywhere in the application:
+and these routes can then be referenced anywhere in the application:
 
 <pre><code># app/views/example.haml
 = link_to "Index", url_for(:index)
@@ -46,71 +46,78 @@ and finally referenced anywhere in the application:
 
 h2. Inline Route Alias Definitions
 
-The routing plugin also supports inline route definitions in which the url and the named alias are defined together within the controller:
+The routing plugin also supports inline route definitions in which the explicit url and the named alias are both defined:
 
-<pre><code># app/controllers/example.rb
-SimpleApp.controllers do
+<pre><code># app/main.rb
+class Demoer < Padrino::Application
   get :index, :map => '/index' do
     ...
   end
 
   get :account, :map => '/the/accounts/:name/and/:id' do
-    # access params[:name] and params[:index]
+    # access params[:name] and params[:id]
   end
 end
 </code></pre>
 
-Routes defined inline this way can be accessed and treated the same way as traditional named aliases.
+Routes defined inline this way can be accessed and treated the same way as traditional named aliases:
+
+<pre><code># app/views/example.haml
+= link_to "Index Page", url_for(:index)
+= link_to "Account Page", url_for(:account, :id => 1)
+</code></pre>
 
 h2. Namespaced Route Aliases
 
-There is also support for namespaced routes which are organized into a larger grouping:
+There is also support for namespaced routes which are organized into a named controller group:
 
-<pre><code># app/controllers/example.rb
+<pre><code># app/controllers/admin.rb
 SimpleApp.controllers :admin do
-  get :show do
-    "Im /admin/show"
+  get :index do
+     # url is generated as '/admin/' 
   end
 
-  get :index, :map => "/admin/:id" do
-    "Im /admin/#{params[:id]}"
+  get :show, :map => "/admin/:id" do
+     # url is generated as "/admin/#{params[:id]}"
   end
 end
 </code></pre>
 
-You can then reference the urls using the same url_for method: 
+You can then reference these routes using the same url_for method: 
 
-<pre><code>
-<%= link_to 'admin show page', url_for(:admin_show, :id => 25) %>
-<%= link_to 'admin index page', url_for(:admin_index, :id => 25) %>
+<pre><code> # app/views/admin.haml
+<%= link_to 'admin show page', url_for(:admin, :index) %>
+<%= link_to 'admin index page', url_for(:admin, :show, :id => 25) %>
 </code></pre>
 
-If you don't want named routes you can:
+If you prefer explicit urls to named aliases, that is also supported within a specified controller group:
 
 <pre><code># app/controllers/example.rb
 SimpleApp.controllers "/admin" do
   get "/show" do
-    "Im /admin/show"
+    # url is generated as "/admin/show"
   end
 
-  get "other/:id" do
-    "Im /admin/#{params[:id]}"
+  get "/other/:id" do
+    # url is generated as "/admin/#{params[:id]}"
   end
 end
 </code></pre>
 
 h2. Named Parameters
 
-With Padrino you can use named paramaters! For Example
+With Padrino you can also specify named parameters within your route definition:
 
 <pre><code># app/controllers/example.rb
 SimpleApp.controllers :admin do
   get :show, :with => :id do
-    "Im /admin/show/#{params[:id]}"
+    # url is generated as "/admin/show/#{params[:id]}"
+    # url_for(:admin, :show, :id => 5) => "/admin/show/5"
   end
 
   get :other, with => [:id, :name]  do
-    "Im /admin/#{params[:id]}/#{params[:name]}"
+    # url is generated as "/admin/other/#{params[:id]}/#{params[:name]}"
+    # url_for(:admin, :other, :id => 5, :name => "hey") => "/admin/other/5/hey"
   end
 end
 </code></pre>
@@ -124,38 +131,41 @@ You can then reference the urls using the same url_for method:
 
 h2. Parent Resources (Nested Routes)
 
-You can create parent resources in padrino with the :parent option on the controller.
+You can specify parent resources in padrino with the :parent option on the controller:
 
 <pre><code># app/controllers/example.rb
 SimpleApp.controllers :product, :parent => :user do
   get :index do
-    "Im /user/:user_id/product"
+    # url is generated as "/user/#{params[:user_id]}/product"
+    # url_for(:product, :index, :user_id => 5) => "/user/5/product"
   end
   get :show, :with => :id do
-    "Im /user/:user_id/product/show/#{params[:id]}"
+    # url is generated as "/user/#{params[:user_id]}/product/show/#{params[:id]}"
+    # url_for(:product, :show, :user_id => 5, :id => 10) => "/user/5/product/show/10"
   end
 end
 </code></pre>
 
-If need be, parent resources can also be defined on inline routes.
+If need be the parent resource can also be specified on inline routes in addition:
 
 <pre><code># app/controllers/example.rb
 SimpleApp.controllers :product, :parent => :user do
   get :index, :parent => :project do
-    "Im /user/:user_id/project/:project_id/product"
+   # url is generated as "/user/#{params[:user_id]}/project/#{params[:product_id]}/product"
+   # url_for(:product, :index, :user_id => 5, :product_id => 8) => "/user/5/project/8/product"
   end
 end
 </code></pre>
 
+h2. Respond To Formats
 
-h2. Respond To
-
-With Padrino you can simply respond to a given format see example:
+With Padrino you can simply declare which formats a request will respond to:
 
 <pre><code># app/controllers/example.rb
 SimpleApp.controllers :admin do
   get :show, :with => :id, :respond_to => :js do
-    "Im /admin/show/#{params[:id]}.#{params[:format]}"
+    # url is generated as "/admin/show/#{params[:id]}.#{params[:format]}"
+    # url_for(:admin, :show, :id => 5, :format => :js) => "/admin/show/5.js"
   end
 
   get :other, with => [:id, :name], respond_to => [:html, :json] do
@@ -166,27 +176,33 @@ SimpleApp.controllers :admin do
   end
 end
 
-<%= link_to 'admin show page', url_for(:admin_show, :id => 25, :format => :js) %>
-<%= link_to 'admin other page', url_for(:admin_index, :id => 25, :name => :foo) %>
-<%= link_to 'admin other json page', url_for(:admin_index, :id => 25, :name => :foo, :format => :json) %>
+<%= link_to 'admin show page', url_for(:admin, show, :id => 25, :format => :js) %>
+<%= link_to 'admin other page', url_for(:admin, index, :id => 25, :name => :foo) %>
+<%= link_to 'admin other json page', url_for(:admin, index, :id => 25, :name => :foo, :format => :json) %>
 </code></pre>
 
 h1. Rendering
 
-Unlike Sinatra, Padrino support template automatic lookups such as:
+Unlike Sinatra, Padrino supports automatic template lookups such as:
 
-<pre><code># look for 'account/index.{erb,haml,...}
+<pre><code># searches for 'account/index.{erb,haml,...}
 render 'account/index'
+</code></pre>
+
+This render does not require any template engine to be specified and will choose the first one that is discovered. The existing render function works as well if an engine type should be specified:
+
+<pre><code># example.haml
+render :haml, 'account/index'
 </code></pre>
 
 h1. Layout
 
-With Padrino you can use a custom layout or disable the layout similar to rails:
+With Padrino, a custom layout can be specified or the layout can be disabled altogether:
 
 <pre><code>
 class SimpleApp < Padrino::Application
   # Disable layouts
-  disable layout
+  disable :layout
 
   # Use the layout located in views/layouts/custom.haml
   layout :custom
