@@ -1,0 +1,134 @@
+p. Padrino support full localization in:
+
+* padrino-core (date formats, time formats etc...)
+* padrino-admin (admin language, orm fields, orm errors, javascripts etc...)
+* padrino-helpers (currency, percentage, precision, duration etc...)
+
+p. For now we support the following languages:
+
+* English
+* German
+* Italian
+
+h2. Provide your translations
+
+p. Download and translate these files:
+
+* "padrino-core.yml":http://github.com/padrino/padrino-framework/raw/master/padrino-core/lib/padrino-core/locale/en.yml
+* "padrino-admin.yml":http://github.com/padrino/padrino-framework/raw/master/padrino-admin/lib/padrino-admin/locale/admin/en.yml
+* "padrino-admin-extjs.yml":http://github.com/padrino/padrino-framework/raw/master/padrino-admin/lib/padrino-admin/locale/extjs/en.yml
+* "padrino-admin-orm.yml":http://github.com/padrino/padrino-framework/raw/master/padrino-admin/lib/padrino-admin/locale/orm/en.yml
+* "padrino-helper":http://github.com/padrino/padrino-framework/raw/master/padrino-helpers/lib/padrino-helpers/locale/en.yml
+
+p. zip your files and send it to "padrinorb@gmail.com":mailto:padrinorb@gmail.org
+
+h2. How to localize your app
+
+p. The first thing that you need to do is set your locale for example append in boot.rb:
+
+pre. # config/boot.rb
+I18n.locale = :de
+
+p. All our applications by default search all _yml_ or _rb_ files in _app/locale_ so try to write in _app/locale/de.yml_ this:
+
+pre. # app/locale/de.yml
+de:
+  foo: Bar
+
+p. in your view or controller or wherever you want if you write:
+
+pre. I18n.t("foo") 
+
+p. you get
+
+pre. => "Bar"
+
+h2. Auto Localization
+
+p. By default a Padrino Application can auto set _I18n.locale_ using _param[:lang]_ so inside app.rb enable _auto_locale_:
+
+pre. # app/app.rb
+enable :auto_locale
+
+p. try to create a route like:
+
+pre. get "/:lang/foo" do
+"The I18n.locale now is #{I18n.locale}"
+end
+
+p. So if you browse for "/ru/foo" you get:
+
+pre. => The I18n.locale now is ru
+
+h2. Translate Models
+
+p. Translate models with Padrino require few seconds because we have a builtin _rake task_ for that!
+
+p. So if you have an _Account_ model with this schema:
+
+pre. create_table :accounts do |t|
+  t.string   :name
+  t.string   :surname
+  t.string   :email
+  t.string   :salt
+  t.string   :crypted_password
+  t.string   :role
+end
+
+p. and in boot.rb (or elsewhere)
+
+pre. I18n.locale = :it
+
+p. running this task
+
+pre. padrino rake locale:models
+
+p. will be created a file in /app/locale/models/account/it.yml containing:
+
+pre. it:
+  models:
+    account:
+      name: Account
+      attributes:
+        id: Id
+        name: Name
+        surname: Surname
+        email: Email
+        salt: Salt
+        crypted_password: Crypted password
+        role: Role
+
+p. that you can translate for example in:
+
+pre. it:
+  models:
+    account:
+      name: Account
+      attributes:
+        id: Id
+        name: Nome
+        surname: Cognome
+        email: Email
+        salt: Salt
+        crypted_password: Crypted password
+        role: Role
+
+p. in this way now padrino-admin use your translations for column names of grids, forms, error_messages etc...
+
+h2. Bonus
+
+p. Using _form_builder_ like:
+
+pre. -form_for :account, url(:accounts_create, :format => :js), :remote => true do |f|
+  %table
+    %tr
+      %td=f.label :name
+      %td=f.text_field :name
+    %tr
+      %td=f.label :surname
+      %td=f.text_field :surname
+    %tr
+      %td=f.label :role
+      %td=f.select :role, :options => access_control.roles
+
+p. the tag *label* translate for *you* the field name!!
