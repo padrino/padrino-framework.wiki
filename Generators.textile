@@ -42,9 +42,9 @@ This would be achieved through forking our project and reading through the code 
 
 The available components and their default options are listed below:
 
-|_. Component   |_. Default  |_. Other options                                             |
-| test                   | rspec        | bacon, shoulda, cucumber, testspec, riot   |
-| renderer           | haml          | erb                                                               |
+|_. Component   |_. Default  |_. Options                                             |
+| test                   | rspec        | bacon, shoulda, cucumber, testspec, riot, rspec   |
+| renderer           | haml          | erb, haml                                                              |
 | mock                | none         | rr, mocha                                                     |
 | script                | none         | prototype, rightjs, jquery                              |
 | orm                   | none        | mongomapper, mongoid, activerecord, datamapper, sequel, couchrest |
