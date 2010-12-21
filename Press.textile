@@ -20,6 +20,7 @@ This is just a collection of links (news, blogs, etc) that mention Padrino and n
 * "best web frameworks":http://www.webdesignish.com/the-best-web-development-frameworks.html
 * "wuit ported to padrino":http://fredwu.me/post/759061247/wuit-com-now-runs-on-padrino
 * "Tropical Software Observation":http://tech.favoritemedium.com/2010/08/initial-review-on-padrino-fast-ruby-web.html
+* "trevmex":http://trevmex.com/post/934878009/padrino-and-sequel-for-lightweight-web-apps
 
 Other languages:
 
