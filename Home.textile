@@ -1,3 +1,5 @@
 See: "http://www.padrinorb.com/guides":http://www.padrinorb.com/guides
 
 "Press and Site Mentions":https://github.com/padrino/padrino-framework/wiki/Press
+
+"Google Groups":http://groups.google.com/group/padrino
