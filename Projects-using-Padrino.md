@@ -24,3 +24,4 @@
 * [[https://github.com/padrino/padrino-recipes]] - Recipes for auto-installing various extra components into Padrino
 * [[https://github.com/padrino/padrino-contrib]] - Extra libraries that are useful for use in Padrino
 * [[https://github.com/sumskyi/padrino-haml-pagination]] - Padrino pagination templates and helper
+* [[https://github.com/achiu/ripl-padrino]] - ripl console for Padrino applications
