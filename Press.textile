@@ -29,3 +29,4 @@ Other languages:
 * "ruby-ua":http://ruby-ua.blogspot.com/2010/04/meet-padrino-part-1.html
 * "habrahabr":http://habrahabr.ru/blogs/ruby/94911/
 * "arbousier":http://blog.arbousier.info/06-12-2010/Sinatra-Padrino-Carrierwave.html
+* "udzura":http://blog.udzura.jp/2011/02/23/app-in-5-min-with-padrino-mongodb-heroku/#more-865
