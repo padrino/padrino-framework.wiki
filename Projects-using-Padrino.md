@@ -1,6 +1,19 @@
 ### Web Applications ###
 
 * [[https://github.com/bratta/fikus]] - The Simple Ruby CMS
+* [[https://github.com/pengwynn/presto]] - Padrino + NestaCMS
+* [[https://github.com/padrino/single-apps]] - Example Padrino App Configurations
+* [[https://github.com/padrino/padrino-web]] - Open-sourced padrinorb.com source code
+* [[https://github.com/cored/shopping-cart]] - The Rails old shopping cart demo ported to the Padrino framework
+* [[https://github.com/ryanfitz/pergola]] - web frontend to mongoDB
+* [[https://github.com/bookworm/DBD-notebook]] - Source code for notebook.designbreakdown.com
+* [[https://github.com/padrino/omerta]] - simple blog platform using Mongo Mapper, MongoDB and Padrino
+* [[https://github.com/udzura/haircut]] - the URL shortener with Padrino and MongoDB
+* [[https://github.com/mwlang/mashup]] - displays various RSS feeds on one page
+* [[https://github.com/pepe/padrino_questionnaire]] - Simple questionnaire application
+* [[https://github.com/pepe/me-tee]] - mall shop in padrino for home printing of t-shirts
+* [[https://github.com/philly-mac/blogdrino]] - Tiny blog system written with Padrino
+
 
 ### Web Libraries ###
 
@@ -8,3 +21,7 @@
 * [[https://github.com/andi/sinatra-simple-navigation]] - Creates a simple way to do navigation for Padrino and Sinatra
 * [[https://github.com/nu7hatch/padrino-responders]] - Awesome way to remove redundancy in your Padrino controllers
 * [[https://github.com/nu7hatch/padrino-form-errors]] - Simple way to handle errors more robustly
+* [[https://github.com/padrino/padrino-recipes]] - Recipes for auto-installing various extra components into Padrino
+* [[https://github.com/padrino/padrino-contrib]] - Extra libraries that are useful for use in Padrino
+* [[https://github.com/sumskyi/padrino-haml-pagination]] - Padrino pagination templates and helper
+* [[https://github.com/mcmire/moolah]] - A tiny money management app
