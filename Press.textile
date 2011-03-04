@@ -10,7 +10,7 @@ This is just a collection of links (news, blogs, etc) that mention Padrino and n
 * "coryodaniel":http://coryodaniel.com/index.php/tag/padrino/
 * "ivercore":http://blog.ivercore.com/2010/03/what-a-difference-a-week-makes/
 * "Ramaze vs Padrino benchmarks":http://ramblings.gibberishcode.net/archives/ramaze-vs-padrino-benchmarks/82
-* "About.com":http://ruby.about.com/od/padrino/a/1.htm
+* "About.com":http://ruby.about.com/od/padrino/Padrino.htm
 * "techhotspot":http://www.techhotspot.com/2010/05/27/rails-alternatives-ramaze-sinatra-padrino/
 * "LabNotes Stack":http://labnotes.org/2010/06/06/my-development-stack/
 * "daily-dose":http://java.dzone.com/dose/dzone-daily-dose-614-0
