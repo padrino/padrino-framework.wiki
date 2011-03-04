@@ -13,6 +13,7 @@
 * [[https://github.com/pepe/padrino_questionnaire]] - Simple questionnaire application
 * [[https://github.com/pepe/me-tee]] - mall shop in padrino for home printing of t-shirts
 * [[https://github.com/philly-mac/blogdrino]] - Tiny blog system written with Padrino
+* [[https://github.com/mcmire/moolah]] - A tiny money management app
 
 ### Web Libraries ###
 
@@ -23,4 +24,3 @@
 * [[https://github.com/padrino/padrino-recipes]] - Recipes for auto-installing various extra components into Padrino
 * [[https://github.com/padrino/padrino-contrib]] - Extra libraries that are useful for use in Padrino
 * [[https://github.com/sumskyi/padrino-haml-pagination]] - Padrino pagination templates and helper
-* [[https://github.com/mcmire/moolah]] - A tiny money management app
