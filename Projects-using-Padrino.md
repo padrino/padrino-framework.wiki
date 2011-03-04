@@ -14,7 +14,6 @@
 * [[https://github.com/pepe/me-tee]] - mall shop in padrino for home printing of t-shirts
 * [[https://github.com/philly-mac/blogdrino]] - Tiny blog system written with Padrino
 
-
 ### Web Libraries ###
 
 * [[https://github.com/jondot/padrino-warden]] - A Padrino module that provides authentication for your Padrino application
