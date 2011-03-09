@@ -1,4 +1,11 @@
-### Web Applications ###
+### People and Companies ###
+
+ * [[http://www.dynosoft.com]]
+ * [[http://bakedweb.net/portfolio/web-development]]
+ * [[http://fredwu.me/post/759061247/wuit-com-now-runs-on-padrino]]
+ * [[http://professionaldilettante.com/padrino/2010.06.20]]
+
+### Open Source Applications ###
 
 * [[https://github.com/bratta/fikus]] - The Simple Ruby CMS
 * [[https://github.com/pengwynn/presto]] - Padrino + NestaCMS
@@ -14,6 +21,7 @@
 * [[https://github.com/pepe/me-tee]] - mall shop in padrino for home printing of t-shirts
 * [[https://github.com/philly-mac/blogdrino]] - Tiny blog system written with Padrino
 * [[https://github.com/mcmire/moolah]] - A tiny money management app
+* [[https://github.com/pengwynn/fumblr]] - Stop fumbling with your Tumblr theme development 
 
 ### Web Libraries ###
 
