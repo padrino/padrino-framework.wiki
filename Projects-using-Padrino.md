@@ -10,9 +10,10 @@
 
 * [[https://github.com/bratta/fikus]] - The Simple Ruby CMS
 * [[https://github.com/pengwynn/presto]] - Padrino + NestaCMS
+* [[https://github.com/apeacox/picciotto]] - Minimalistic website framework
 * [[https://github.com/padrino/single-apps]] - Example Padrino App Configurations
 * [[https://github.com/padrino/padrino-web]] - Open-sourced padrinorb.com source code
-* [[https://github.com/cored/shopping-cart]] - The Rails old shopping cart demo ported to the Padrino framework
+* [[https://github.com/cored/shopping-cart]] - The Rails shopping cart demo ported to the Padrino framework
 * [[https://github.com/ryanfitz/pergola]] - web frontend to mongoDB
 * [[https://github.com/bookworm/DBD-notebook]] - Source code for notebook.designbreakdown.com
 * [[https://github.com/padrino/omerta]] - simple blog platform using Mongo Mapper, MongoDB and Padrino
