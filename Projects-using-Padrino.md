@@ -8,6 +8,8 @@
  * [[http://zaarly.com]]
  * [[http://edenspiekermann.com]]
  * [[http://vendder.com]]
+ * [[http://find.copan.ie/]]
+ * [[http://motive.co/#/portfolio/featured]]
 
 ### Open Source Applications ###
 
