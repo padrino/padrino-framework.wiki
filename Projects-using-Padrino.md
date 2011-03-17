@@ -1,5 +1,6 @@
 ### People and Companies ###
 
+ * [[http://www.lipsiasoft.com/portfolio]]
  * [[http://www.dynosoft.com]]
  * [[http://bakedweb.net/portfolio/web-development]]
  * [[http://fredwu.me/post/759061247/wuit-com-now-runs-on-padrino]]
