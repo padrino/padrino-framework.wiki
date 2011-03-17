@@ -33,6 +33,8 @@
 * [[https://github.com/philly-mac/blogdrino]] - Tiny blog system written with Padrino
 * [[https://github.com/mcmire/moolah]] - A tiny money management app
 * [[https://github.com/pengwynn/fumblr]] - Stop fumbling with your Tumblr theme development 
+* [[https://github.com/emachnic/ait-padrino]] - New AIT Website Using Padrino Framework
+* [[https://github.com/emachnic/Broadmac-Padrino]] - Evan Machnic's Interactive Resume and Blog
 
 ### Web Libraries ###
 
