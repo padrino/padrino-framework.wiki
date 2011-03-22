@@ -49,3 +49,4 @@
 * [[https://github.com/sumskyi/padrino-haml-pagination]] - Padrino pagination templates and helper
 * [[https://github.com/achiu/ripl-padrino]] - ripl console for Padrino applications
 * [[https://github.com/floere/view_models]] - A view model/representer solution for Padrino and Rails.
+* [[https://github.com/TweeKane/padrino-completion]] - Bash completion for Padrino
