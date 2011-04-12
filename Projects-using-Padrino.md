@@ -52,3 +52,4 @@
 * [[https://github.com/achiu/ripl-padrino]] - ripl console for Padrino applications
 * [[https://github.com/floere/view_models]] - A view model/representer solution for Padrino and Rails.
 * [[https://github.com/TweeKane/padrino-completion]] - Bash completion for Padrino
+* [[https://github.com/gerardc/vim-padrino]] - Vim support for Padrino
