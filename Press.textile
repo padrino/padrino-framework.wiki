@@ -23,6 +23,7 @@ This is just a collection of links (news, blogs, etc) that mention Padrino and n
 * "trevmex":http://trevmex.com/post/934878009/padrino-and-sequel-for-lightweight-web-apps
 * "Fikus":http://www.engineyard.com/blog/2010/fikus-deploying-padrino-to-engine-yard-appcloud
 * "Half-Decent":http://halfdecent.net/2010/08/20/installing-padrino-on-ubuntu-debian/
+* "PuddingBowl":http://mph.puddingbowl.org/2011/04/padrino/
 
 Other languages:
 
