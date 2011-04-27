@@ -24,6 +24,7 @@ This is just a collection of links (news, blogs, etc) that mention Padrino and n
 * "Fikus":http://www.engineyard.com/blog/2010/fikus-deploying-padrino-to-engine-yard-appcloud
 * "Half-Decent":http://halfdecent.net/2010/08/20/installing-padrino-on-ubuntu-debian/
 * "PuddingBowl":http://mph.puddingbowl.org/2011/04/padrino/
+* "GerardCahill":http://gerardcahill.tumblr.com/post/4535106574/vim-padrino
 
 Other languages:
 
