@@ -26,7 +26,7 @@ This is just a collection of links (news, blogs, etc) that mention Padrino and n
 * "PuddingBowl":http://mph.puddingbowl.org/2011/04/padrino/
 * "GerardCahill":http://gerardcahill.tumblr.com/post/4535106574/vim-padrino
 * "programmingzen":http://programmingzen.com/2010/06/11/padrino-a-ruby-framework-built-upon-sinatra
-* "http://mybushido.com/":http://mybushido.com/asterisk/hotel-on-rails
+* "mybushido":http://mybushido.com/asterisk/hotel-on-rails
 
 Other languages:
 
