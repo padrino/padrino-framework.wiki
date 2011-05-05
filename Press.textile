@@ -34,3 +34,5 @@ Other languages:
 * "habrahabr":http://habrahabr.ru/blogs/ruby/94911/
 * "arbousier":http://blog.arbousier.info/06-12-2010/Sinatra-Padrino-Carrierwave.html
 * "udzura":http://blog.udzura.jp/2011/02/23/app-in-5-min-with-padrino-mongodb-heroku/#more-865
+* "cyberwave":http://cyberwave.jp/nashiki/2010/06/rails-%EF%BC%8B-sinatra-%E2%89%92-padrino-%E3%81%A7%E9%81%8A%E3%81%BC%E3%81%86%EF%BC%81/
+* "blog.udzura":http://blog.udzura.jp/2011/02/23/app-in-5-min-with-padrino-mongodb-heroku/
