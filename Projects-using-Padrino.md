@@ -55,3 +55,4 @@
 * [[https://github.com/floere/view_models]] - A view model/representer solution for Padrino and Rails.
 * [[https://github.com/TweeKane/padrino-completion]] - Bash completion for Padrino
 * [[https://github.com/gerardc/vim-padrino]] - Vim support for Padrino
+* [[https://github.com/dariocravero/declarative_authorization_padrino]] Declarative Authorization for Padrino
