@@ -56,3 +56,4 @@
 * [[https://github.com/TweeKane/padrino-completion]] - Bash completion for Padrino
 * [[https://github.com/gerardc/vim-padrino]] - Vim support for Padrino
 * [[https://github.com/dariocravero/declarative_authorization_padrino]] Declarative Authorization for Padrino
+* [[https://github.com/Asquera/padrino-rpm]] New Relic RPM for Padrino
