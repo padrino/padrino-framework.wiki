@@ -18,6 +18,7 @@
  * [[http://www.funnyism.com]]
  * [[http://www.oratsouyts.com]]
  * [[http://beta.codesake.com/]]
+ * [[http://laststar.eu]]
 
 ### Open Source Applications ###
 
