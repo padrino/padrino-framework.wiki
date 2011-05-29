@@ -19,6 +19,7 @@
  * [[http://www.oratsouyts.com]]
  * [[http://beta.codesake.com/]]
  * [[http://laststar.eu]]
+ * [[http://www.smartmedia.cz]]
 
 ### Open Source Applications ###
 
