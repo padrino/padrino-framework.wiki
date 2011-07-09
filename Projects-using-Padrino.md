@@ -43,6 +43,7 @@
 * [[https://github.com/emachnic/Broadmac-Padrino]] - Evan Machnic's Interactive Resume and Blog
 * [[https://github.com/pogodan/culturephone]] - Padrino/Mongoid-powered IVR system for Edinburgh festival data, using Tropo
 * [[https://github.com/shanesveller/rift-picker]] - A Rift game tool to test out Padrino and Isotope
+* [[https://github.com/gtgames/machete]] - simple mongo+padrino driven web site engine
 
 ### Web Libraries ###
 
