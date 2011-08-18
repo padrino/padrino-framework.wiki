@@ -7,3 +7,5 @@ See: "http://www.padrinorb.com/guides":http://www.padrinorb.com/guides
 "Extensions":https://github.com/padrino/padrino-framework/wiki/Extensions
 
 [[Projects using Padrino]]
+
+[[Integrations]]
