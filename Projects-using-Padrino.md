@@ -7,7 +7,6 @@
  * [[http://professionaldilettante.com/padrino/2010.06.20]]
  * [[http://www.idyllic-software.com]]
  * [[http://broadmac.net]]
- * [[http://zaarly.com]]
  * [[http://edenspiekermann.com]]
  * [[http://vendder.com]]
  * [[http://find.copan.ie/]]
@@ -15,7 +14,6 @@
  * [[http://www.machinima.com]]
  * [[http://salin.org]]
  * [[http://3pics.me]]
- * [[http://www.funnyism.com]]
  * [[http://www.oratsouyts.com]]
  * [[http://beta.codesake.com/]]
  * [[http://laststar.eu]]
@@ -28,6 +26,7 @@
 * [[https://github.com/apeacox/picciotto]] - Minimalistic website framework
 * [[https://github.com/padrino/single-apps]] - Example Padrino App Configurations
 * [[https://github.com/padrino/padrino-web]] - Open-sourced padrinorb.com source code
+* [[https://github.com/padrino/shortener-demo]] - Example Padrino url shortener app
 * [[https://github.com/cored/shopping-cart]] - The Rails shopping cart demo ported to the Padrino framework
 * [[https://github.com/ryanfitz/pergola]] - web frontend to mongoDB
 * [[https://github.com/bookworm/DBD-notebook]] - Source code for notebook.designbreakdown.com
