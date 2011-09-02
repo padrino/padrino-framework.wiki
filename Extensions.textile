@@ -34,3 +34,6 @@ Code Highlighting:
 
 Captcha Plugin:
 * "Rack Recaptcha":http://github.com/achiu/rack-recaptcha
+
+Protect Against Web Attacks:
+* "Rack Protection":https://github.com/rkh/rack-protection
