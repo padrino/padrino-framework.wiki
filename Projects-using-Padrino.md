@@ -18,6 +18,7 @@
  * [[http://beta.codesake.com/]]
  * [[http://laststar.eu]]
  * [[http://www.smartmedia.cz]]
+ * [[http://www.qinnova.com.ar]]
 
 ### Open Source Applications ###
 
