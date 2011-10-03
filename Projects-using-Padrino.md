@@ -19,6 +19,7 @@
  * [[http://laststar.eu]]
  * [[http://www.smartmedia.cz]]
  * [[http://www.qinnova.com.ar]]
+ * [[http://www.videofy.me]] - VideofyMe helps bloggers make money with a slick video platform.
 
 ### Open Source Applications ###
 
