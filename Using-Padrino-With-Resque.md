@@ -15,3 +15,11 @@ run Rack::URLMap.new \
   "/"       => Padrino.application,
   "/resque" => Resque::Server.new
 ```
+
+You'll also want to create a Rakefile with the following:
+
+```
+require 'resque/tasks'
+```
+
+This means that you'll have to use `rake` for Resque and `padrino rake` for Padrino, but it's a start.
