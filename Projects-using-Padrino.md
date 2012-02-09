@@ -21,6 +21,7 @@
  * [[http://www.smartmedia.cz]]
  * [[http://www.qinnova.com.ar]]
  * [[http://www.videofy.me]] - VideofyMe helps bloggers make money with a slick video platform.
+ * [[http://www.skifta.com]]
 
 ### Open Source Applications ###
 
