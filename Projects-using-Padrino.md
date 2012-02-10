@@ -28,7 +28,7 @@
 * [[https://github.com/bratta/fikus]] - The Simple Ruby CMS
 * [[https://github.com/pengwynn/presto]] - Padrino + NestaCMS
 * [[https://github.com/apeacox/picciotto]] - Minimalistic website framework
-* [[https://github.com/padrino/single-apps]] - Example Padrino App Configurations
+* [[https://github.com/padrino/padrino-integration/tree/master/fixtures/single-apps]] - Example Padrino App Configurations
 * [[https://github.com/padrino/padrino-web]] - Open-sourced padrinorb.com source code
 * [[https://github.com/padrino/shortener-demo]] - Example Padrino url shortener app
 * [[https://github.com/cored/shopping-cart]] - The Rails shopping cart demo ported to the Padrino framework
