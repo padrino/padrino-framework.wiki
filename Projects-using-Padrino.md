@@ -33,7 +33,7 @@
 * [[https://github.com/padrino/shortener-demo]] - Example Padrino url shortener app
 * [[https://github.com/cored/shopping-cart]] - The Rails shopping cart demo ported to the Padrino framework
 * [[https://github.com/ryanfitz/pergola]] - web frontend to mongoDB
-* [[https://github.com/bookworm/DBD-notebook]] - Source code for notebook.designbreakdown.com
+* [[https://github.com/bookworm/dbd_notebook]] - Source code for notebook.designbreakdown.com
 * [[https://github.com/padrino/omerta]] - simple blog platform using Mongo Mapper, MongoDB and Padrino
 * [[https://github.com/udzura/haircut]] - the URL shortener with Padrino and MongoDB
 * [[https://github.com/mwlang/mashup]] - displays various RSS feeds on one page
