@@ -10,7 +10,7 @@
  * [[http://edenspiekermann.com]]
  * [[http://vendder.com]]
  * [[http://find.copan.ie/]]
- * [[http://motive.co/#/portfolio/featured]]
+ * [[http://motive.co]]
  * [[http://www.machinima.com]]
  * [[http://salin.org]]
  * [[http://3pics.me]]
