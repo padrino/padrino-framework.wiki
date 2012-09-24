@@ -8,7 +8,7 @@
  * [[http://www.idyllic-software.com]]
  * [[http://broadmac.net]]
  * [[http://edenspiekermann.com]]
- * [[http://vendder.com]]
+ * [[http://jumpseller.com]]
  * [[http://find.copan.ie/]]
  * [[http://motive.co]]
  * [[http://www.machinima.com]]
