@@ -42,7 +42,6 @@
 * [[https://github.com/mwlang/mashup]] - displays various RSS feeds on one page
 * [[https://github.com/pepe/padrino_questionnaire]] - Simple questionnaire application
 * [[https://github.com/pepe/me-tee]] - mall shop in padrino for home printing of t-shirts
-* [[https://github.com/philly-mac/blogdrino]] - Tiny blog system written with Padrino
 * [[https://github.com/mcmire/moolah]] - A tiny money management app
 * [[https://github.com/pengwynn/fumblr]] - Stop fumbling with your Tumblr theme development 
 * [[https://github.com/emachnic/ait-padrino]] - New AIT Website Using Padrino Framework
