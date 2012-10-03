@@ -13,7 +13,6 @@
  * [[http://motive.co]]
  * [[http://www.machinima.com]]
  * [[http://salin.org]]
- * [[http://3pics.me]]
  * [[http://www.oratsouyts.com]]
  * [[http://codesake.com/]]
  * [[http://www.jessewolfe.com/]]
