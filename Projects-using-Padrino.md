@@ -3,7 +3,6 @@
  * [[http://www.lipsiasoft.com/]]
  * [[http://www.dynosoft.com]]
  * [[http://bakedweb.net/portfolio/web-development]]
- * [[http://fredwu.me/post/759061247/wuit-com-now-runs-on-padrino]]
  * [[http://professionaldilettante.com/padrino/2010.06.20]]
  * [[http://www.idyllic-software.com]]
  * [[http://broadmac.net]]
