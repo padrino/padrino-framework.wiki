@@ -1,5 +1,6 @@
 ### People and Companies ###
 
+ * [[http://www.otticalisotti.com/]]
  * [[http://www.lipsiasoft.com/]]
  * [[http://www.dynosoft.com]]
  * [[http://bakedweb.net/portfolio/web-development]]
