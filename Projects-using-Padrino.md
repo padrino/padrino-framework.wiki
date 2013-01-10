@@ -24,6 +24,7 @@
  * [[http://www.headlondon.com]] - London web agency using Padrino as its main dev framework
  * [[http://www.plymouthsoftware.com]] - Web and mobile apps development in Devon, England. New company website built on Padrino.
  * [[http://action.veraisvoboda.info]] - Civil rights activism/monitoring, petitions, etc.
+ * [[http://jumpseller.com]] - Online stores
 
 ### Open Source Applications ###
 
