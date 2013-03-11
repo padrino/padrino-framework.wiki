@@ -11,3 +11,5 @@ See: "http://www.padrinorb.com/guides":http://www.padrinorb.com/guides
 [[Projects using Padrino]]
 
 [[Integrations]]
+
+[[Configuring the Logger]]
