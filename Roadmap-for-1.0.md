@@ -1,7 +1,5 @@
 Here what we plan to add in 1.0 version of Padrino
 
-* Rewrite Sinatra into `padrino-core` _(remove sinatra dependency)_
-* Port all Sinatra specs inside `padrino-core` we should ever be 100% compat with `sinatra`.
 * Rewrite Routing _(remove http_router dependency)_ [#issue-742](https://github.com/padrino/padrino-framework/issues/747)
 * Prevent mass assignments [#issue-905](https://github.com/padrino/padrino-framework/issues/905)
 * Rewrite admin with twitter-bootstrap [#ref](https://github.com/WaYdotNET/padrino-framework)
@@ -10,9 +8,10 @@ Here what we plan to add in 1.0 version of Padrino
 * Better than ever multithread support (especially with `jruby`)
 * Rewrite mailer to use less patch.
 * `Rendering` should be reused every where (ex.: inside a padrino-mailer or another gem)
-* Rewrite `reloading` logic.
+* Rewrite `reloading` logic (forked reloader).
 * Rewrite `logger`.
 * Wizard for generators
+* Easy to swap generated components (add renderer after generation)
 * Ruby 1.9+ Only
 
 ### Goals
@@ -21,7 +20,6 @@ Here what we plan to add in 1.0 version of Padrino
 * Be 100% compat with vanilla `sinatra`
 * Less dependencies
 * More robust
-* DSL or classic style
 * Multithreading by default
 * Be the faster ruby framework
 
