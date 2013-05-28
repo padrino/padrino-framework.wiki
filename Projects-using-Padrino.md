@@ -51,7 +51,7 @@
 * [[https://github.com/gtgames/machete]] - simple mongo+padrino driven web site engine
 * [[http://middlemanapp.com]] - Middleman: A Static Frontend Development Framework
 * [[https://github.com/sshaw/itunes_store_transporter_web]] - GUI for the iTunes Store’s Transporter (iTMSTransporter)
-* * [[https://github.com/bascht/hasbeen.in]] - hasbeen.in - Your geek-friendly travel site.
+* [[https://github.com/bascht/hasbeen.in]] - hasbeen.in - Your geek-friendly travel site.
 
 ### Web Libraries ###
 
