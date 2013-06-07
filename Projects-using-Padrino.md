@@ -1,7 +1,7 @@
 ### People and Companies ###
 
- * [[http://www.cokecce.com]] - Coca Cola's European bottling arm.
- * [[http://skifta.com]] - media-shifting software from Qualcomm labs.
+ * [[http://www.cokecce.com]] - Coca Cola's European bottling arm. Webby award.
+ * [[http://skifta.com]] - media-shifting software from Qualcomm labs. Stuff Magazine's Top 100 apps, Webby award for Experimental & Innovation in Mobile.
  * [[http://www.otticalisotti.com/]]
  * [[http://www.lipsiasoft.com/]]
  * [[http://www.dynosoft.com]]
