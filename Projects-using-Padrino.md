@@ -1,5 +1,7 @@
 ### People and Companies ###
 
+ * [[http://www.cokecce.com]] - Coca Cola's European bottling arm.
+ * [[http://skifta.com]] - media-shifting software from Qualcomm labs.
  * [[http://www.otticalisotti.com/]]
  * [[http://www.lipsiasoft.com/]]
  * [[http://www.dynosoft.com]]
