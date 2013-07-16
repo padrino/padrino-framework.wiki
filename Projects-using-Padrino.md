@@ -27,6 +27,7 @@
  * [[http://www.plymouthsoftware.com]] - Web and mobile apps development in Devon, England. New company website built on Padrino.
  * [[http://action.veraisvoboda.info]] - Civil rights activism/monitoring, petitions, etc.
  * [[http://www.clearhaus.com]] - Acquiring merchant services
+ * [[https://nofity.com]] - When notes meets social
 
 ### Open Source Applications ###
 
