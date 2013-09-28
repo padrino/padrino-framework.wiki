@@ -1,0 +1,12 @@
+Here's what should be in 0.12:
+
+ * [Replaces Padrino::Cache stores with Moneta](https://github.com/padrino/padrino-framework/pull/1018#issuecomment-25307875)
+ * [Drop Ruby 1.8](https://github.com/padrino/padrino-framework/pull/1414)
+ * [Use howl and remove http-router](https://github.com/padrino/padrino-framework/issues/1339)
+   * [Simplify routing syntax](https://github.com/padrino/padrino-framework/issues/747)
+ * [New website which actually uses [padrino-docs](https://github.com/padrino/padrino-docs)
+ 
+and other nice to haves:
+
+* [Enhanced admin](https://github.com/padrino/padrino-framework/issues/1153)
+* [Tasks Generator](https://github.com/padrino/padrino-framework/issues/1200)
