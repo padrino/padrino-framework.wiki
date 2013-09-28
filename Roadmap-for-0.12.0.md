@@ -1,6 +1,6 @@
 Here's what should be in 0.12:
 
- * [Drop Ruby 1.8](https://github.com/padrino/padrino-framework/pull/1414)
+ * [Drop Ruby 1.8 support](https://github.com/padrino/padrino-framework/pull/1414)
  * [Use howl and remove http-router](https://github.com/padrino/padrino-framework/issues/1339)
    * [Simplify routing syntax](https://github.com/padrino/padrino-framework/issues/747)
  * New website which actually uses [padrino-docs](https://github.com/padrino/padrino-docs)
