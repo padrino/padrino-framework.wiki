@@ -9,5 +9,5 @@ Here's what should be in 0.12:
  
 and other nice to haves:
 
-* [Enhanced admin](https://github.com/padrino/padrino-framework/issues/1153)
+* [Enhanced admin section](https://github.com/padrino/padrino-framework/issues/1153)
 * [Tasks Generator](https://github.com/padrino/padrino-framework/issues/1200)
