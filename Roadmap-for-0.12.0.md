@@ -11,4 +11,4 @@ and other nice to haves:
 
 * [Enhanced admin section](https://github.com/padrino/padrino-framework/issues/1153)
 * [x] [Tasks Generator](https://github.com/padrino/padrino-framework/issues/1200)
-  * Closed by #1424
+  * Closed by [#1424](https://github.com/padrino/padrino-framework/issues/)
