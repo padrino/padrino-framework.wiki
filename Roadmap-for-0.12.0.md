@@ -7,7 +7,7 @@ Here's what should be in 0.12:
  * [x] [Fix and refactor reloader](https://github.com/padrino/padrino-framework/issues/1427#issuecomment-25569589)
    * Closed by [#1427](https://github.com/padrino/padrino-framework/issues/1427)
  * [x] [Tasks Generator](https://github.com/padrino/padrino-framework/issues/1200)
-   * Closed by [#1424](https://github.com/padrino/padrino-framework/issues/1427)
+   * Closed by [#1424](https://github.com/padrino/padrino-framework/issues/1424)
  
 and other nice to haves:
 
