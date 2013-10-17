@@ -8,6 +8,7 @@ Here's what should be in 0.12:
    * Closed by [#1427](https://github.com/padrino/padrino-framework/issues/1427)
  * [x] [Tasks Generator](https://github.com/padrino/padrino-framework/issues/1200)
    * Closed by [#1424](https://github.com/padrino/padrino-framework/issues/1424)
+ * [ ] [Document Upgrade Guide](https://github.com/padrino/padrino-framework/issues/1464)
  
 and other nice to haves:
 
