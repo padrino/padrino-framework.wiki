@@ -3,7 +3,7 @@ Here's what should be in 0.12:
  * [Drop Ruby 1.8 support](https://github.com/padrino/padrino-framework/pull/1414)
  * New website which actually uses [padrino-docs](https://github.com/padrino/padrino-docs)
    * Updated website design
- * [Document Upgrade Guide](https://github.com/padrino/padrino-framework/issues/1464)
+ * Create [Upgrade Guide](https://github.com/padrino/padrino-framework/issues/1464)
  * [x] [Fix and refactor reloader](https://github.com/padrino/padrino-framework/issues/1427#issuecomment-25569589)
    * Closed by [#1427](https://github.com/padrino/padrino-framework/issues/1427)
  * [x] [Tasks Generator](https://github.com/padrino/padrino-framework/issues/1200)
