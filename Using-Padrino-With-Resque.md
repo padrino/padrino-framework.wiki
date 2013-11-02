@@ -1,4 +1,4 @@
-If you want to use the awesome [Resque](https://github.com/defunkt/resque) with Padrino, you only need to add `gem 'resque'` to your Gemfile and edit config.ru  like the following:
+If you want to use the awesome [Resque](https://github.com/resque/resque) with Padrino, you only need to add `gem 'resque'` to your Gemfile and edit config.ru  like the following:
 
 ```
 #!/usr/bin/env rackup
