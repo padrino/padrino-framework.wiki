@@ -1,5 +1,7 @@
 This is just a collection of links (news, blogs, etc) that mention Padrino and not directly authored by the core team:
 
+* "Cerner Tech Talk":http://www.youtube.com/watch?v=CH_a3yNbYDM (Video)
+* "O'Reilly Programming":http://programming.oreilly.com/2013/12/how-setting-aside-rails-and-picking-up-padrino-might-make-you-a-better-ruby-developer.html
 * "RubyInside":http://www.rubyinside.com/padrino-sinatra-webapp-framework-3198.html
 * "JaxEnter":http://jaxenter.com/get-more-features-for-sinatra-10789.html
 * "HackerNews":http://news.ycombinator.com/item?id=1235078
