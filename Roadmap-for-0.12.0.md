@@ -10,7 +10,7 @@ Here's what should be in 0.12:
    * Closed by [#1424](https://github.com/padrino/padrino-framework/issues/1424)
  * [x] [Replaces Padrino::Cache stores with Moneta](https://github.com/padrino/padrino-framework/pull/1018#issuecomment-25307875)
  
-and other nice to haves:
+Nice to haves (0.12.X):
 
 * [Enhanced admin section](https://github.com/padrino/padrino-framework/issues/1153)
 
