@@ -12,7 +12,6 @@ Here what we plan to add in 1.0 version of Padrino
 * Rewrite `logger`.
 * Wizard for generators
 * Easy to swap generated components (add renderer after generation)
-* Ruby 1.9+ Only
 
 ### Goals
 
