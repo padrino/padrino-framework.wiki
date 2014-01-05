@@ -9,10 +9,6 @@ Here's what should be in 0.12:
  * [x] [Tasks Generator](https://github.com/padrino/padrino-framework/issues/1200)
    * Closed by [#1424](https://github.com/padrino/padrino-framework/issues/1424)
  * [x] [Replaces Padrino::Cache stores with Moneta](https://github.com/padrino/padrino-framework/pull/1018#issuecomment-25307875)
- 
-Nice to haves (0.12.X):
-
-* [Enhanced admin section](https://github.com/padrino/padrino-framework/issues/1153)
 
 Requires Ruby 2.0 (so we might push past 0.12):
 
