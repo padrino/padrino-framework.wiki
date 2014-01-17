@@ -28,6 +28,7 @@
  * [[http://action.veraisvoboda.info]] - Civil rights activism/monitoring, petitions, etc.
  * [[http://www.clearhaus.com]] - Acquiring merchant services
  * [[https://nofity.com]] - When notes meets social
+ * [[http://landmoda.com]] - Networks for models in the world!
 
 ### Open Source Applications ###
 
