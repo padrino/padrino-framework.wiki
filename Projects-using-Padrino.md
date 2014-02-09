@@ -1,5 +1,6 @@
 ### People and Companies ###
 
+ * [[http://olympics.clearlytech.com/api-doc.html]] - unofficial olympics data api
  * [[http://www.cokecce.com]] - Coca Cola's European bottling arm. Webby award.
  * [[http://skifta.com]] - media-shifting from Qualcomm labs. Stuff Magazine's Top 100 apps, Webby for Experimental & Innovation.
  * [[http://www.otticalisotti.com/]]
