@@ -2,13 +2,13 @@ See: "http://www.padrinorb.com/guides":http://www.padrinorb.com/guides
 
 "Roadmap for 1.0":https://github.com/padrino/padrino-framework/wiki/Roadmap-for-1.0
 
-"Press and Site Mentions":https://github.com/padrino/padrino-framework/wiki/Press
+[[Press and Site Mentions|Press]]
+
+[[Projects using Padrino]]
 
 "Google Groups":http://groups.google.com/group/padrino
 
 "Extensions":https://github.com/padrino/padrino-framework/wiki/Extensions
-
-[[Projects using Padrino]]
 
 [[Integrations]]
 
