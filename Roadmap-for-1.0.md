@@ -1,4 +1,4 @@
-Here what we plan to add in 1.0 version of Padrino
+Here what we plan to add for Padrino 1.0:
 
 * [ ] [Use howl and remove http-router](https://github.com/padrino/padrino-framework/issues/1339)
    * [Simplify routing syntax](https://github.com/padrino/padrino-framework/issues/747)
@@ -13,10 +13,10 @@ Here what we plan to add in 1.0 version of Padrino
 
 ### Docs and Site
 
- * New website which actually uses [padrino-docs](https://github.com/padrino/padrino-docs)
-   * Updated website design
- * Document all the missing stuff from newer releases
-   * Keep [this issue](https://github.com/padrino/padrino-framework/issues/1137) up to date
+ * [ ] New website which actually uses [padrino-docs](https://github.com/padrino/padrino-docs)
+   * [ ] Updated website design
+ * [ ] Document all the missing stuff from newer releases
+   * [  ] Check [this issue](https://github.com/padrino/padrino-framework/issues/1137)
 
 ### Goals
 
