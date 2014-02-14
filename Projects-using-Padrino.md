@@ -5,6 +5,7 @@
  * [[http://skifta.com]] - media-shifting from Qualcomm labs. Stuff Magazine's Top 100 apps, Webby for Experimental & Innovation.
  * [[http://www.otticalisotti.com/]]
  * [[http://www.lipsiasoft.com/]]
+ * [[http://freshbsd.org]]
  * [[http://www.dynosoft.com]]
  * [[http://bakedweb.net/portfolio/web-development]]
  * [[http://professionaldilettante.com/padrino/2010.06.20]]
