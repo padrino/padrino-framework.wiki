@@ -44,7 +44,7 @@
 * [[https://github.com/ryanfitz/pergola]] - web frontend to mongoDB (inactive since 2010)
 * [[https://github.com/bookworm/dbd_notebook]] - Source code for notebook.designbreakdown.com (inactive since 2011)
 * [[https://github.com/padrino/omerta]] - simple blog platform using Mongo Mapper, MongoDB and Padrino (inactive since 2010)
-* [[https://github.com/udzura/haircut]] - the URL shortener with Padrino and MongoDB (inactive since 2010)
+* [[https://github.com/udzura/haircut]] - the URL shortener with Padrino and MongoId (inactive since 2010)
 * [[https://github.com/mwlang/mashup]] - displays various RSS feeds on one page (inactive since 2010)
 * [[https://github.com/pepe/padrino_questionnaire]] - Simple questionnaire application (inactive since 2010)
 * [[https://github.com/pepe/me-tee]] - mall shop in padrino for home printing of t-shirts (inactive since 2010)
@@ -54,7 +54,7 @@
 * [[https://github.com/emachnic/Broadmac-Padrino]] - Evan Machnic's Interactive Resume and Blog (inactive since 2010)
 * [[https://github.com/pogodan/culturephone]] - Padrino/Mongoid-powered IVR system for Edinburgh festival data, using Tropo (inactive since 2010)
 * [[https://github.com/shanesveller/rift-picker]] - A Rift game tool to test out Padrino and Isotope (inactive since 2010)
-* [[https://github.com/gtgames/machete]] - simple mongo+padrino driven web site engine (inactive since 2012)
+* [[https://github.com/gtgames/machete]] - simple mongomapper+padrino driven web site engine (inactive since 2012)
 * [[http://middlemanapp.com]] - Middleman: A Static Frontend Development Framework
 * [[https://github.com/sshaw/itunes_store_transporter_web]] - GUI for the iTunes Store’s Transporter (iTMSTransporter)
 * [[https://github.com/bascht/hasbeen.in]] - hasbeen.in - Your geek-friendly travel site.
