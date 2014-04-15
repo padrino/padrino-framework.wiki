@@ -1,4 +1,4 @@
-See: "http://www.padrinorb.com/guides":http://www.padrinorb.com/guides
+Check out our [Padrino Guides](http://www.padrinorb.com/guides) for an overview of how Padrino works.
 
 "Roadmap for 1.0":https://github.com/padrino/padrino-framework/wiki/Roadmap-for-1.0
 
