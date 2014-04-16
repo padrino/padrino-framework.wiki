@@ -1,5 +1,6 @@
 ### People and Companies ###
 
+ * [[http://tappd.in/]] - A social iOS app discovery platform (backend and API)
  * [[http://maptia.com/]] -- Maptia: A beautiful way to tell stories about places.
  * [[http://brainfeed.org/]] - Back-end for iPad app that presents educational videos for kids
  * [[http://olympics.clearlytech.com/api-doc.html]] - unofficial olympics data api
