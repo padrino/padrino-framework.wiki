@@ -2,7 +2,7 @@ Here what we plan to add for Padrino 1.0:
 
 * [ ] [Use howl and remove http-router](https://github.com/padrino/padrino-framework/issues/1339)
    * [Simplify routing syntax](https://github.com/padrino/padrino-framework/issues/747)
-* [ ] Prevent mass assignments [#issue-905](https://github.com/padrino/padrino-framework/issues/905)
+* [x] Prevent mass assignments [#issue-905](https://github.com/padrino/padrino-framework/issues/905)
 * [ ] Rewrite admin with twitter-bootstrap [#ref](https://github.com/WaYdotNET/padrino-framework)
   - [ ] [Enhanced roadmap features](https://github.com/padrino/padrino-framework/issues/1153)
 * [ ] Better than ever multithread support (especially with `jruby`)
