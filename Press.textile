@@ -7,7 +7,7 @@ This is just a collection of links (news, blogs, etc) that mention Padrino and n
 * "HackerNews":http://news.ycombinator.com/item?id=1235078
 * "Ivosabev":http://ivosabev.com/padrino-the-godfather-of-sinatra/
 * "MarkCipolla":http://markcipolla.com/code/padrino/
-* "bridgeutopiaweb":http://www.blog.bridgeutopiaweb.com/post/sinatra-gems-and-frameworks-you-should-know-about/
+* "c.kat.pe":http://c.kat.pe/post/sinatra-gems-and-frameworks-you-should-know-about/
 * "Ruby5":http://ruby5.envylabs.com/episodes/64-episode-62-march-26-2010
 * "coryodaniel":http://coryodaniel.com/index.php/tag/padrino/
 * "ivercore":http://blog.ivercore.com/2010/03/what-a-difference-a-week-makes/
