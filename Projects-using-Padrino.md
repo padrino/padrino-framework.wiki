@@ -5,7 +5,6 @@
  * [[http://brainfeed.org/]] - Back-end for iPad app that presents educational videos for kids
  * [[http://olympics.clearlytech.com/api-doc.html]] - unofficial olympics data api
  * [[http://www.cokecce.com]] - Coca Cola's European bottling arm. Webby award.
- * [[http://skifta.com]] - media-shifting from Qualcomm labs. Stuff Magazine's Top 100 apps, Webby for Experimental & Innovation.
  * [[http://www.otticalisotti.com/]]
  * [[http://www.lipsiasoft.com/]]
  * [[http://freshbsd.org]]
