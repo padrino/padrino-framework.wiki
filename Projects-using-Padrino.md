@@ -15,7 +15,6 @@
  * [[http://www.machinima.com]]
  * [[http://salin.org]]
  * [[http://codesake.com/]]
- * [[http://www.jessewolfe.com/]]
  * [[http://laststar.eu]]
  * [[http://www.smartmedia.cz]]
  * [[http://www.qinnova.com.ar]]
