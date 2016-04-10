@@ -14,7 +14,6 @@
  * [[http://jumpseller.com]] - SaaS to create online stores.
  * [[http://www.machinima.com]]
  * [[http://salin.org]]
- * [[http://www.oratsouyts.com]]
  * [[http://codesake.com/]]
  * [[http://www.jessewolfe.com/]]
  * [[http://laststar.eu]]
