@@ -42,7 +42,6 @@
 * [[https://github.com/pepe/me-tee]] - mall shop in padrino for home printing of t-shirts (inactive since 2010)
 * [[https://github.com/mcmire/moolah]] - A tiny money management app (inactive since 2009)
 * [[https://github.com/pengwynn/fumblr]] - Stop fumbling with your Tumblr theme development (inactive since 2010)
-* [[https://github.com/emachnic/ait-padrino]] - New AIT Website Using Padrino Framework (taken down)
 * [[https://github.com/emachnic/Broadmac-Padrino]] - Evan Machnic's Interactive Resume and Blog (inactive since 2010)
 * [[https://github.com/pogodan/culturephone]] - Padrino/Mongoid-powered IVR system for Edinburgh festival data, using Tropo (inactive since 2010)
 * [[https://github.com/shanesveller/rift-picker]] - A Rift game tool to test out Padrino and Isotope (inactive since 2010)
