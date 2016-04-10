@@ -18,7 +18,6 @@
  * [[http://laststar.eu]]
  * [[http://www.smartmedia.cz]]
  * [[http://www.videofy.me]] - VideofyMe helps bloggers make money with a slick video platform.
- * [[http://www.skifta.com]]
  * [[http://www.headlondon.com]] - London web agency using Padrino as its main dev framework
  * [[http://www.plymouthsoftware.com]] - Web and mobile apps development in Devon, England. New company website built on Padrino.
  * [[http://action.veraisvoboda.info]] - Civil rights activism/monitoring, petitions, etc.
