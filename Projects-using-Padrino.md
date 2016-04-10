@@ -12,7 +12,6 @@
  * [[http://broadmac.net]]
  * [[http://edenspiekermann.com]]
  * [[http://jumpseller.com]] - SaaS to create online stores.
- * [[http://find.copan.ie/]]
  * [[http://www.machinima.com]]
  * [[http://salin.org]]
  * [[http://www.oratsouyts.com]]
