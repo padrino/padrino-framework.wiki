@@ -6,7 +6,6 @@
  * [[http://olympics.clearlytech.com/api-doc.html]] - unofficial olympics data api
  * [[http://www.cokecce.com]] - Coca Cola's European bottling arm. Webby award.
  * [[http://www.otticalisotti.com/]]
- * [[http://www.lipsiasoft.com/]]
  * [[http://freshbsd.org]]
  * [[http://www.idyllic-software.com]]
  * [[http://broadmac.net]]
