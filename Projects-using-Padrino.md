@@ -43,7 +43,6 @@
 * [[https://github.com/mcmire/moolah]] - A tiny money management app (inactive since 2009)
 * [[https://github.com/pengwynn/fumblr]] - Stop fumbling with your Tumblr theme development (inactive since 2010)
 * [[https://github.com/pogodan/culturephone]] - Padrino/Mongoid-powered IVR system for Edinburgh festival data, using Tropo (inactive since 2010)
-* [[https://github.com/shanesveller/rift-picker]] - A Rift game tool to test out Padrino and Isotope (inactive since 2010)
 * [[https://github.com/gtgames/machete]] - simple mongomapper+padrino driven web site engine (inactive since 2012)
 * [[http://middlemanapp.com]] - Middleman: A Static Frontend Development Framework
 * [[https://github.com/sshaw/itunes_store_transporter_web]] - GUI for the iTunes Store’s Transporter (iTMSTransporter)
