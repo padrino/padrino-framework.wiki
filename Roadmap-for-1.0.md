@@ -1,6 +1,6 @@
 Here what we plan to add for Padrino 1.0:
 
-* [ ] [Use pendragon and remove http-router](https://github.com/padrino/padrino-framework/issues/1339)
+* [x] [Use pendragon and remove http-router](https://github.com/padrino/padrino-framework/issues/1339)
    * [Simplify routing syntax](https://github.com/padrino/padrino-framework/issues/747)
 * [x] Prevent mass assignments [#issue-905](https://github.com/padrino/padrino-framework/issues/905)
 * [ ] Rewrite admin with twitter-bootstrap [#ref](https://github.com/WaYdotNET/padrino-framework)
