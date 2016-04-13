@@ -1,1 +1,0 @@
-The development is under consideration.
