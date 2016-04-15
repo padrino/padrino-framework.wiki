@@ -1,1 +1,1 @@
-Move to <padrinorb.com/guides/introduction/press>.
+Move to <http://padrinorb.com/guides/introduction/press>.
