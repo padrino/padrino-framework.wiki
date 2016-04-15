@@ -9,5 +9,3 @@ Check out our "Padrino Guides":http://www.padrinorb.com/guides for an overview o
 "Google Groups":http://groups.google.com/group/padrino
 
 "Extensions":https://github.com/padrino/padrino-framework/wiki/Extensions
-
-[[Configuring the Logger]]
