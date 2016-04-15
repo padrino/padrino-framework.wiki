@@ -10,6 +10,4 @@ Check out our "Padrino Guides":http://www.padrinorb.com/guides for an overview o
 
 "Extensions":https://github.com/padrino/padrino-framework/wiki/Extensions
 
-[[Integrations]]
-
 [[Configuring the Logger]]
