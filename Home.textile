@@ -2,8 +2,6 @@ Check out our "Padrino Guides":http://www.padrinorb.com/guides for an overview o
 
 "Roadmap for 1.0":https://github.com/padrino/padrino-framework/wiki/Roadmap-for-1.0
 
-[[Press and Site Mentions|Press]]
-
 [[Projects using Padrino]]
 
 "Google Groups":http://groups.google.com/group/padrino
