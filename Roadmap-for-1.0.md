@@ -1,4 +1,4 @@
-Here what we plan to add for Padrino 1.0:
+Here is what we plan to add for Padrino 1.0:
 
 * [x] [Use pendragon and remove http-router](https://github.com/padrino/padrino-framework/issues/1339)
    * [Simplify routing syntax](https://github.com/padrino/padrino-framework/issues/747)
