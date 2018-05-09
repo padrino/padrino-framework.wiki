@@ -16,7 +16,7 @@ Here is what we plan to add for Padrino 1.0:
  * [x] New website which actually uses [padrino-docs](https://github.com/padrino/padrino-docs)
    * [x] Updated website design
  * [ ] Document all the missing stuff from newer releases
-   * [ ] Check [this issue](https://github.com/padrino/padrino-framework/issues/1137)
+   * [ ] Check [this issue](https://github.com/padrino/padrino-docs/issues/98)
 
 ### Goals
 
