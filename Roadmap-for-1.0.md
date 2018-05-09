@@ -4,7 +4,7 @@ Here is what we plan to add for Padrino 1.0:
    * [Simplify routing syntax](https://github.com/padrino/padrino-framework/issues/747)
 * [x] Prevent mass assignments [#issue-905](https://github.com/padrino/padrino-framework/issues/905)
 * [ ] Rewrite admin with twitter-bootstrap [#ref](https://github.com/WaYdotNET/padrino-framework)
-  - [ ] [Enhanced roadmap features](https://github.com/padrino/padrino-framework/issues/1153)
+  - [ ] [Enhanced roadmap features](https://github.com/padrino/padrino-framework/issues/1154)
 * [ ] Better than ever multithread support (especially with `jruby`)
 * [ ] Rewrite mailer to use less patch.
 * [ ] `Rendering` should be reused every where (ex.: inside a padrino-mailer or another gem)
