@@ -1,1 +1,1 @@
-Move to <http://padrinorb.com/guides/introduction/examples>.
+Feel free to ad your page/project here. We will then put it on <http://padrinorb.com/guides/introduction/examples/>
