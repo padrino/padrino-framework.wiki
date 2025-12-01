@@ -26,7 +26,7 @@ Here is what we plan to add for Padrino 1.0:
 
 ### Ideas? Thoughts?
 
-* Support only Ruby 2.0 (mri,jruby,rbx etc...)
-* 2.0 coding style
+* [x] Support only Ruby 3.4 (mri,jruby,rbx etc...)
+* [x] Ruby 3.0 coding style
 
 Feel free to add yours here.
