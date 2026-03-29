@@ -1,6 +1,4 @@
-## Padrino 1.0 - 2026 Edition
-
-# Roadmap for 1.0
+# Roadmap for Padrino 1.0 - 2026 Edition
 
 *Updated March 2026 — replaces the original 2013 roadmap*
 
