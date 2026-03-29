@@ -2,6 +2,8 @@
 
 *Updated March 2026 — replaces the original 2013 roadmap*
 
+See [[Detailed 1.0 Analysis 2026]] for full details.
+
 Padrino 1.0 represents a stable, modern, production-ready release. The core framework (routing, rendering, reloading, logger) is already solid. What remains is cleanup, a real auth story, and admin modernization.
 
 ## Core
