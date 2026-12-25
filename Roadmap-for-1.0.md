@@ -1,8 +1,10 @@
 # Roadmap for Padrino 1.0 - 2026 Edition
 
-*Updated March 2026 — replaces the original 2013 roadmap*
+*Written in March 2026, replacing the original 2013 roadmap; checked against what has merged on 25 December 2026.*
 
-See [[Detailed 1.0 Analysis 2026]] for full details.
+**The current plan is in the issues: [Roadmap to 1.0: overview](https://github.com/padrino/padrino-framework/issues/2449), with a checklist for each area.** This page keeps the March list.
+
+See [[Detailed 1.0 Analysis 2026]] for the analysis behind it.
 
 Padrino 1.0 represents a stable, modern, production-ready release. The core framework (routing, rendering, reloading, logger) is already solid. What remains is cleanup, a real auth story, and admin modernization.
 
@@ -16,42 +18,42 @@ Padrino 1.0 represents a stable, modern, production-ready release. The core fram
 - [x] Sinatra 4 and Rack 3 compatibility
 - [x] Ruby 4.0 compatibility
 - [x] Rubocop compliance and code modernization
-- [ ] Extract `Padrino::Auth` from admin into a reusable module
-- [ ] Add token-based auth option for API apps
-- [ ] Document auth integration paths (OmniAuth, rodauth, JWT)
-- [ ] Simplify controller routing syntax ([#747](https://github.com/padrino/padrino-framework/issues/747))
-- [ ] API surface review — deprecate dead settings/methods before semver lock
+- [x] Extract `Padrino::Auth` from admin into a reusable module ([#2522](https://github.com/padrino/padrino-framework/pull/2522))
+- [x] Token-based auth for API apps, as a guide ([docs#218](https://github.com/padrino/padrino-docs/pull/218))
+- [x] Document auth integration paths (OmniAuth, Rodauth, JWT) ([docs#218](https://github.com/padrino/padrino-docs/pull/218), [docs#220](https://github.com/padrino/padrino-docs/pull/220), [docs#230](https://github.com/padrino/padrino-docs/pull/230))
+- Not planned: simplify controller routing syntax ([#747](https://github.com/padrino/padrino-framework/issues/747)); the short form `get :name, '/path'` already works
+- [x] API surface review: dead settings and methods deprecated in 0.19 and removed on master ([#2555](https://github.com/padrino/padrino-framework/pull/2555), [#2641](https://github.com/padrino/padrino-framework/pull/2641), [#2642](https://github.com/padrino/padrino-framework/pull/2642), [#2648](https://github.com/padrino/padrino-framework/pull/2648))
 
 ## Admin
 
 - [x] Bootstrap-based admin with CRUD generation
 - [x] Role-based access control DSL
 - [x] Account model with BCrypt (11 ORM variants)
-- [ ] Upgrade Bootstrap 3 → Bootstrap 5
-- [ ] Drop LESS and CoffeeScript
-- [ ] Modernize login views and Account generator
-- [ ] Fix admin locale issue ([#2242](https://github.com/padrino/padrino-framework/issues/2242))
+- [ ] Upgrade Bootstrap 3 → Bootstrap 5 (3.4.1 since 0.18: [#2401](https://github.com/padrino/padrino-framework/pull/2401))
+- [x] Drop LESS and CoffeeScript ([#2401](https://github.com/padrino/padrino-framework/pull/2401))
+- [ ] Modernize login views and Account generator (the Account generator is done: [#2496](https://github.com/padrino/padrino-framework/pull/2496))
+- [x] Fix admin locale issue ([#2242](https://github.com/padrino/padrino-framework/issues/2242))
 
 ## Generators
 
 - [x] Support for `--api`, `--tiny`, `--lean` project modes
 - [x] HTTP server selection (Puma, etc.)
-- [ ] Remove dead JS libraries (Dojo, Prototype, MooTools, Ext Core)
-- [ ] Remove Compass stylesheet support
-- [ ] Prune unmaintained ORM adapters (Mongomatic, Ripple, etc.)
+- [x] Remove dead JS libraries (Dojo, Prototype, MooTools, Ext Core) ([#2324](https://github.com/padrino/padrino-framework/pull/2324), [#2508](https://github.com/padrino/padrino-framework/pull/2508))
+- [x] Remove Compass stylesheet support ([#2324](https://github.com/padrino/padrino-framework/pull/2324))
+- [x] Prune unmaintained ORM adapters; Active Record, Sequel and Mongoid remain ([#2320](https://github.com/padrino/padrino-framework/pull/2320), [#2324](https://github.com/padrino/padrino-framework/pull/2324), [#2402](https://github.com/padrino/padrino-framework/pull/2402), [#2410](https://github.com/padrino/padrino-framework/pull/2410))
 
 ## Compatibility
 
 - [x] Sinatra 4, Rack 3, Ruby 3.x/4.0, JRuby
-- [ ] Bump minimum Ruby to 3.1+ (2.7 is EOL)
+- Changed: the minimum Ruby follows Sinatra's, today 2.7.8
 
 ## Docs and Site
 
 - [x] New website at padrinorb.com
-- [ ] Update docs for 0.16.x features (ParamsProtection, Rack 3, Sinatra 4)
-- [ ] Auth guide (session-based, token-based, third-party integration)
+- [x] Update docs for 0.16.x features (ParamsProtection, Rack 3, Sinatra 4) ([docs#214](https://github.com/padrino/padrino-docs/pull/214), [docs#223](https://github.com/padrino/padrino-docs/pull/223))
+- [x] Auth guides (session-based, token-based, third-party integration) ([docs#218](https://github.com/padrino/padrino-docs/pull/218), [docs#219](https://github.com/padrino/padrino-docs/pull/219), [docs#220](https://github.com/padrino/padrino-docs/pull/220), [docs#230](https://github.com/padrino/padrino-docs/pull/230))
 - [ ] Migration guide from 0.15.x → 1.0
-- [ ] Triage and close stale issues
+- [x] Triage and close stale issues
 
 ## Goals
 
@@ -59,7 +61,7 @@ Padrino 1.0 represents a stable, modern, production-ready release. The core fram
 - More robust (Sinatra 4 + Rack 3 + Ruby 4.0 — already there)
 - Coherent auth story out of the box
 - Be the fastest lightweight Ruby framework (publish benchmarks)
-- Support only Ruby 3.1+ (MRI, JRuby)
+- Support every Ruby that Sinatra supports, from 2.7.8 to 4.0, and JRuby
 
 ## What's Out of Scope
 

@@ -1,5 +1,7 @@
 # Padrino 1.0 Roadmap — Fresh Audit (March 2026)
 
+> A snapshot from March 2026, kept as written. Much of it has shipped since; the current plan and its progress are in [Roadmap to 1.0: overview](https://github.com/padrino/padrino-framework/issues/2449).
+
 A modern look at what's really remaining for an official 1.0 release, revisiting the original roadmap from 2013-2017 against today's codebase (v0.16.1).
 
 ---
